@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-11-29T00:59:28.967Z",
- "declared_total": 101,
+ "generated_at": "2026-11-29T05:39:24.824Z",
+ "declared_total": 100,
  "jobs": [
   {
    "id": "17350209",
@@ -535,13 +535,6 @@
    "posted": "2026-11-12T00:00:00.000Z",
    "title": "Commercial Sales Leadership Development Associate - Aerospace",
    "url": "https://parkercareers.ttcportals.com/jobs/18478760-commercial-sales-leadership-development-associate-aerospace"
-  },
-  {
-   "id": "18479598",
-   "location": "RAVENNA, OH, United States",
-   "posted": "2026-11-13T00:00:00.000Z",
-   "title": "Engineering Intern",
-   "url": "https://parkercareers.ttcportals.com/jobs/18479598-engineering-intern"
   },
   {
    "id": "18480257",
