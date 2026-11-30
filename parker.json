@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-11-30T00:19:21.036Z",
- "declared_total": 100,
+ "generated_at": "2026-11-30T05:49:21.660Z",
+ "declared_total": 99,
  "jobs": [
   {
    "id": "17350209",
@@ -213,13 +213,6 @@
    "posted": "2026-10-05T00:00:00.000Z",
    "title": "Supply Chain Intern, Trade Compliance",
    "url": "https://parkercareers.ttcportals.com/jobs/18312685-supply-chain-intern-trade-compliance"
-  },
-  {
-   "id": "18354896",
-   "location": "COLUMBUS, OH, United States",
-   "posted": "2026-10-13T00:00:00.000Z",
-   "title": "Spring 2027 Accounting Intern",
-   "url": "https://parkercareers.ttcportals.com/jobs/18354896-spring-2027-accounting-intern"
   },
   {
    "id": "18369443",
