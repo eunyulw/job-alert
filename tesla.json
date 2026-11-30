@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-11-27T23:59:12.861Z",
- "board_total": 8475,
+ "generated_at": "2026-11-30T16:29:11.826Z",
+ "board_total": 8499,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1451,12 +1451,6 @@
   },
   {
    "department": "Engineering & Information Technology",
-   "id": "282774",
-   "location": "Fremont, California",
-   "title": "Internship, Software Engineer, IT Apps (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
    "id": "282777",
    "location": "Palo Alto, California",
    "title": "Internship, Audio Visual Technician, Infrastructure Engineering (Winter/Spring 2027)"
@@ -2258,12 +2252,6 @@
    "id": "285384",
    "location": "Padova, Padova",
    "title": "Service Technician Traineeship - Padova"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "285385",
-   "location": "Firenze, Toscana",
-   "title": "Service Technician Traineeship - Florence"
   },
   {
    "department": "People",
@@ -3538,6 +3526,12 @@
    "title": "Testing and Balancing Engineer Internship – Technical Services (m/f/d) Gigafactory Berlin-Brandenburg"
   },
   {
+   "department": "Energy - Solar & Storage",
+   "id": "290986",
+   "location": "Amsterdam, Noord-holland",
+   "title": "Trading Analyst Internship - Autobidder Operations"
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "290994",
    "location": "Prüm, Rhineland-palatinate",
@@ -3586,10 +3580,22 @@
    "title": "Internship, Robotics Audio DSP Engineer, Optimus (Summer 2027)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "291460",
+   "department": "Construction & Facilities",
+   "id": "291442",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Business Development, External Infrastructure Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Construction & Facilities",
+   "id": "291443",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Public Policy Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Manufacturing",
+   "id": "291480",
    "location": "Prüm, Rhineland-palatinate",
-   "title": "Praktikum Enterprise Architecture & Engineering (m/w/d)"
+   "title": "Einstiegsqualifizierung Konstruktionsmechanik"
   }
  ]
 }
