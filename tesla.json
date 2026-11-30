@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T16:29:11.826Z",
- "board_total": 8499,
+ "generated_at": "2026-11-30T18:35:54.051Z",
+ "board_total": 8480,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -550,24 +550,6 @@
    "title": "Internship, Automation Development & Tooling Engineer (Winter/Spring 2027) "
   },
   {
-   "department": "Design",
-   "id": "279014",
-   "location": "Austin, Texas",
-   "title": "Internship, Design Quality, Design Studio (Winter/Spring 2027)"
-  },
-  {
-   "department": "Design",
-   "id": "279018",
-   "location": "Hawthorne, California",
-   "title": "Internship, Human Factors & Ergonomics, Design Studio (Winter/Spring 2027)"
-  },
-  {
-   "department": "Design",
-   "id": "279022",
-   "location": "Austin, Texas",
-   "title": "Internship, Soft Trim & Seat Design, Design Studio (Winter/Spring 2027)"
-  },
-  {
    "department": "Tesla SI",
    "id": "279111",
    "location": "Bengaluru Urban, Ka",
@@ -653,27 +635,9 @@
   },
   {
    "department": "Engineering & Information Technology",
-   "id": "279752",
-   "location": "Palo Alto, California",
-   "title": " Internship, Electronic Design Engineer, Radio Frequency (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
    "id": "279760",
    "location": "Palo Alto, California",
    "title": "Internship, Electronic Design Engineer, Electronic Systems (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "279763",
-   "location": "Palo Alto, California",
-   "title": "Internship, Engineering Automation Software Engineer, Vehicle Engineering (Winter/Spring 2027)   "
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "279766",
-   "location": "Palo Alto, California",
-   "title": " Internship, Systems Architecture & Integration Engineer, LV Architecture (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -3134,12 +3098,6 @@
    "id": "289583",
    "location": "Berlin, Be",
    "title": "Cell Abuse Testing Engineer Internship, Berlin Tesla Engineering Center (m/w/d)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "289737",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Audio Visual Support Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Operations & Business Support",
