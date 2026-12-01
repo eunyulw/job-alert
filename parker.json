@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-11-30T15:49:30.262Z",
- "declared_total": 98,
+ "generated_at": "2026-12-01T14:36:36.564Z",
+ "declared_total": 100,
  "jobs": [
   {
    "id": "17350209",
@@ -168,9 +168,9 @@
   {
    "id": "18277105",
    "location": "MINERAL WELLS, TX, United States",
-   "posted": "2026-09-24T00:00:00.000Z",
-   "title": "Fall Intern EHS",
-   "url": "https://parkercareers.ttcportals.com/jobs/18277105-fall-intern-ehs"
+   "posted": "2026-11-30T00:00:00.000Z",
+   "title": "Spring EHS Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18277105-spring-ehs-intern"
   },
   {
    "id": "18300599",
@@ -558,13 +558,6 @@
    "url": "https://parkercareers.ttcportals.com/jobs/18492110-operations-management-associate-oma"
   },
   {
-   "id": "18495581",
-   "location": "GLENDALE, AZ, United States",
-   "posted": "2026-11-18T00:00:00.000Z",
-   "title": "Finance & Accounting Internship",
-   "url": "https://parkercareers.ttcportals.com/jobs/18495581-finance-and-accounting-internship"
-  },
-  {
    "id": "18495843",
    "location": "NORTH HOLLYWOOD, CA, United States",
    "posted": "2026-11-18T00:00:00.000Z",
@@ -612,13 +605,6 @@
    "posted": "2026-11-19T00:00:00.000Z",
    "title": "Applications Engineering Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18500158-applications-engineering-intern"
-  },
-  {
-   "id": "18500545",
-   "location": "Irvine, CA, United States",
-   "posted": "2026-11-19T00:00:00.000Z",
-   "title": "Structural Analysis Engineering Intern - Summer 2027",
-   "url": "https://parkercareers.ttcportals.com/jobs/18500545-structural-analysis-engineering-intern-summer-2027"
   },
   {
    "id": "18500546",
@@ -689,6 +675,34 @@
    "posted": "2026-11-30T00:00:00.000Z",
    "title": "Lean Intern - Summer 2027",
    "url": "https://parkercareers.ttcportals.com/jobs/18526227-lean-intern-summer-2027"
+  },
+  {
+   "id": "18527183",
+   "location": "MENTOR, OH, United States",
+   "posted": "2026-11-30T00:00:00.000Z",
+   "title": "Information Technology (IT) Internship - Summer 2027",
+   "url": "https://parkercareers.ttcportals.com/jobs/18527183-information-technology-it-internship-summer-2027"
+  },
+  {
+   "id": "18527186",
+   "location": "MENTOR, OH, United States",
+   "posted": "2026-11-30T00:00:00.000Z",
+   "title": "Engineering Analysis Co-op - Summer & Fall 2027",
+   "url": "https://parkercareers.ttcportals.com/jobs/18527186-engineering-analysis-co-op-summer-and-fall-2027"
+  },
+  {
+   "id": "18528964",
+   "location": "IRVINE, CA, United States",
+   "posted": "2026-11-30T00:00:00.000Z",
+   "title": "Quality Intern - Military Flight Controls Division: Irvine, CA",
+   "url": "https://parkercareers.ttcportals.com/jobs/18528964-quality-intern-military-flight-controls-division-irvine-ca"
+  },
+  {
+   "id": "18530331",
+   "location": "METAMORA, OH, United States",
+   "posted": "2026-12-01T00:00:00.000Z",
+   "title": "Intern Lean Manufacturing (Spring 2027)",
+   "url": "https://parkercareers.ttcportals.com/jobs/18530331-intern-lean-manufacturing-spring-2027"
   }
  ]
 }
