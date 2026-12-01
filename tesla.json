@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T16:05:59.288Z",
- "board_total": 8426,
+ "generated_at": "2026-12-01T16:25:58.721Z",
+ "board_total": 8423,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2270,18 +2270,6 @@
    "id": "286085",
    "location": "Palo Alto, California",
    "title": "Internship, Data Analyst, People Products (Winter/Spring 2027)"
-  },
-  {
-   "department": "Terafab",
-   "id": "286099",
-   "location": "Austin, Texas",
-   "title": "Internship, Process Engineer, Lithography, Terafab (Winter/Spring 2027)  "
-  },
-  {
-   "department": "Terafab",
-   "id": "286101",
-   "location": "Austin, Texas",
-   "title": "Internship, Process Engineer, Metal Deposition, Terafab (Winter/Spring 2027) "
   },
   {
    "department": "Vehicle Software",
