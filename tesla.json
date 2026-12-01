@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-11-30T18:35:54.051Z",
- "board_total": 8480,
+ "generated_at": "2026-12-01T12:35:55.342Z",
+ "board_total": 8460,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -767,12 +767,6 @@
   },
   {
    "department": "Engineering & Information Technology",
-   "id": "280390",
-   "location": "Markham, Ontario",
-   "title": "Internship, Technical Program Manager, Cell Manufacturing (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
    "id": "280392",
    "location": "San Diego, California",
    "title": " Internship, Electrical Engineer, Cell Manufacturing (Winter/Spring 2027)"
@@ -908,12 +902,6 @@
    "id": "281188",
    "location": "Rosenberg, Texas",
    "title": "START Service Technician (Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "281219",
-   "location": "Palo Alto, California",
-   "title": "Internship, Cell Engineer, Cell Engineering (Winter/Spring 2027) "
   },
   {
    "department": "Tesla SI",
@@ -1274,12 +1262,6 @@
    "id": "282246",
    "location": "Palo Alto, California",
    "title": "Internship, Software Validation Engineer, Vehicle Firmware (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "282248",
-   "location": "Palo Alto, California",
-   "title": "Internship, Embedded Software Engineer, Steering, Chassis Systems (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -1918,12 +1900,6 @@
    "title": "Internship, Immigration Specialist (Winter/Spring 2027)"
   },
   {
-   "department": "Finance",
-   "id": "284749",
-   "location": "Draper, Utah",
-   "title": "Internship, Payroll (Winter/Spring 2027)"
-  },
-  {
    "department": "Engineering & Information Technology",
    "id": "284753",
    "location": "Fremont, California",
@@ -2204,12 +2180,6 @@
    "id": "285297",
    "location": "Hayward, California",
    "title": "Internship, Indirect Tax Counsel (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "285356",
-   "location": "Garbutt, Queensland",
-   "title": "Apprentice Vehicle Technician, Townsville | January 2027 Intake "
   },
   {
    "department": "Vehicle Service",
@@ -3190,12 +3160,6 @@
    "title": "B2B Customer Journey Manager Internship"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "290144",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Factory Planning Intelligence - Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
    "department": "Vehicle Service",
    "id": "290174",
    "location": "Denver, Colorado",
@@ -3379,7 +3343,7 @@
    "department": "Engineering & Information Technology",
    "id": "290846",
    "location": "Grünheide (mark), Brandenburg",
-   "title": "Factory Layout Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+   "title": "Vehicle System Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Vehicle Service",
@@ -3538,6 +3502,12 @@
    "title": "Internship, Robotics Audio DSP Engineer, Optimus (Summer 2027)"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "291292",
+   "location": "Palo Alto, California",
+   "title": " Internship, Design & Materials Engineering, Cell Engineering (Winter/Spring 2027)"
+  },
+  {
    "department": "Construction & Facilities",
    "id": "291442",
    "location": "Grünheide (mark), Brandenburg",
@@ -3548,6 +3518,12 @@
    "id": "291443",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Public Policy Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Construction & Facilities",
+   "id": "291454",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "SCADA & Industrial Automation Internship"
   },
   {
    "department": "Manufacturing",
