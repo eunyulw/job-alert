@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T12:35:55.342Z",
- "board_total": 8460,
+ "generated_at": "2026-12-01T12:46:00.865Z",
+ "board_total": 8459,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3524,12 +3524,6 @@
    "id": "291454",
    "location": "Grünheide (mark), Brandenburg",
    "title": "SCADA & Industrial Automation Internship"
-  },
-  {
-   "department": "Manufacturing",
-   "id": "291480",
-   "location": "Prüm, Rhineland-palatinate",
-   "title": "Einstiegsqualifizierung Konstruktionsmechanik"
   }
  ]
 }
