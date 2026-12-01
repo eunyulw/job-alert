@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T13:25:59.520Z",
- "board_total": 8425,
+ "generated_at": "2026-12-01T16:05:59.288Z",
+ "board_total": 8426,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2222,12 +2222,6 @@
    "id": "285617",
    "location": "Dornbirn",
    "title": "Lehrstelle als Kraftfahrzeugtechniker inkl. Hochvolttechnik (m/w/d) - Dornbirn"
-  },
-  {
-   "department": "Terafab",
-   "id": "285641",
-   "location": "Austin, Texas",
-   "title": "Internship, Process Engineer, Dielectric Deposition, Terafab (Winter/Spring 2027)  "
   },
   {
    "department": "Vehicle Service",
