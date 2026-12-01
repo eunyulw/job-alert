@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T12:46:00.865Z",
- "board_total": 8459,
+ "generated_at": "2026-12-01T13:25:59.520Z",
+ "board_total": 8425,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -530,12 +530,6 @@
    "id": "278666",
    "location": "Prüm, Rhineland-palatinate",
    "title": " Ausbildungsintegriertes duales Studium Elektrotechnik, Schwerpunkt Automatisierungstechnik (m/w/d)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "278668",
-   "location": "Prüm, Rhineland-palatinate",
-   "title": "Ausbildungsintegriertes duales Studium Maschinenbau (m/w/d) - Schwerpunkt Konstruktion"
   },
   {
    "department": "Supply Chain",
