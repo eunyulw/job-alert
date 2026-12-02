@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-01T16:25:58.721Z",
- "board_total": 8423,
+ "generated_at": "2026-12-02T13:05:57.546Z",
+ "board_total": 8414,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -86,18 +86,6 @@
    "id": "263950",
    "location": "Cyberjaya, Selangor",
    "title": "Service Apprentice"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "266152",
-   "location": "Berlin, Be",
-   "title": "Technical Program Manager Intern, Battery Engineering, Berlin Tesla Engineering Center (m/f/d)"
-  },
-  {
-   "department": "Sales & Customer Support",
-   "id": "266322",
-   "location": "Saint-ouen-sur-seine, Ile-de-france",
-   "title": "Stagiaire en Marketing & Communication - Marketing & Communications Intern (H/F) - St Ouen"
   },
   {
    "department": "People",
@@ -538,12 +526,6 @@
    "title": "Construction Procurement Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "278963",
-   "location": "Elgin, Illinois",
-   "title": "Internship, Automation Development & Tooling Engineer (Winter/Spring 2027) "
-  },
-  {
    "department": "Tesla SI",
    "id": "279111",
    "location": "Bengaluru Urban, Ka",
@@ -614,18 +596,6 @@
    "id": "279698",
    "location": "Reutlingen, Baden-württemberg",
    "title": "Ausbildung Technisches Produktdesign - Fachrichtung Maschinen- und Anlagenkonstruktion (m/w/d)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "279742",
-   "location": "Austin, Texas",
-   "title": "Internship, Mechanical Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "279743",
-   "location": "Austin, Texas",
-   "title": "Internship, Electrical Engineer, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -710,12 +680,6 @@
    "id": "279979",
    "location": "Burlingame, California",
    "title": "Internship, Service Technician Trainee (Fall 2026)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280090",
-   "location": "Fremont, California",
-   "title": "Internship, Quality Engineer, Manufacturing (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -910,12 +874,6 @@
    "title": "Internship, Software Engineer, Maps & Navigation Validation (Winter/Spring 2027)"
   },
   {
-   "department": "Energy Engineering",
-   "id": "281457",
-   "location": "Hayward, California",
-   "title": "Internship, Electrical Engineer, Energy Service Tooling (Winter/Spring 2027)"
-  },
-  {
    "department": "Engineering & Information Technology",
    "id": "281462",
    "location": "Fremont, California",
@@ -944,12 +902,6 @@
    "id": "281482",
    "location": "Fremont, California",
    "title": "Internship, Site Reliability Engineer, Infrastructure Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "281552",
-   "location": "Berlin, Be",
-   "title": "Electrical/Electronic Launch Design Engineering Internship, Battery Engineering, Berlin Tesla Engineering Center (m/f/d)"
   },
   {
    "department": "Vehicle Software",
@@ -1282,12 +1234,6 @@
    "title": "Internship, Integration Engineer, Access Control Systems (Winter/Spring 2027)"
   },
   {
-   "department": "Sales & Customer Support",
-   "id": "282261",
-   "location": "Old Bridge, New Jersey",
-   "title": "Internship, Program Manager, North America Service Field Management (Winter/Spring 2027)"
-  },
-  {
    "department": "Vehicle Software",
    "id": "282264",
    "location": "Palo Alto, California",
@@ -1340,12 +1286,6 @@
    "id": "282342",
    "location": "Palo Alto, California",
    "title": "Internship, Software Integration Engineer, Optimus (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "282451",
-   "location": "Palo Alto, California",
-   "title": "Internship, Cost Reduction, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "People",
@@ -1460,12 +1400,6 @@
    "id": "283220",
    "location": "Palo Alto, California",
    "title": "Internship, Content Integration Engineer, Vehicle Firmware (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "283259",
-   "location": "Palo Alto, California",
-   "title": "Internship, Electrical Engineer, Project Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Manufacturing",
@@ -1774,24 +1708,6 @@
    "title": "Internship, Robotics Modeling & Simulation Engineer, Optimus (Winter/Spring 2027)"
   },
   {
-   "department": "Finance",
-   "id": "284439",
-   "location": "Sparks, Nevada",
-   "title": "Internship, FP&A & Business Operations (Summer 2027)"
-  },
-  {
-   "department": "Finance",
-   "id": "284442",
-   "location": "Palo Alto, California",
-   "title": "Internship, FP&A & Business Operations (Summer 2027)"
-  },
-  {
-   "department": "Finance",
-   "id": "284443",
-   "location": "Austin, Texas",
-   "title": "Internship, FP&A & Business Operations (Summer 2027)"
-  },
-  {
    "department": "People",
    "id": "284446",
    "location": "Brookshire, Texas",
@@ -1828,12 +1744,6 @@
    "title": "Internship, Robotics Mechanical Design Engineer, Optimus (Winter/Spring 2027)"
   },
   {
-   "department": "Tesla SI",
-   "id": "284593",
-   "location": "Palo Alto, California",
-   "title": "Internship, Robotics Electrical Design Engineer, Tactile Sensing, Optimus (Winter/Spring 2027)"
-  },
-  {
    "department": "Sales & Customer Support",
    "id": "284605",
    "location": "Oakville, Ontario",
@@ -1844,12 +1754,6 @@
    "id": "284643",
    "location": "Fremont, California",
    "title": "Internship, Compliance Test Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "284646",
-   "location": "Washington, District Of Columbia",
-   "title": "Internship, EV Charging & Energy Public Policy (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -1970,12 +1874,6 @@
    "id": "284872",
    "location": "Palo Alto, California",
    "title": "Internship, Power Systems Studies Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "284875",
-   "location": "Palo Alto, California",
-   "title": "Internship, Power Systems Modeling , Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -2513,12 +2411,6 @@
   },
   {
    "department": "Engineering & Information Technology",
-   "id": "287545",
-   "location": "Fremont, California",
-   "title": "Logistics Industrial Engineer Intern, Cell Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
    "id": "287597",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Industrial Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
@@ -2582,12 +2474,6 @@
    "id": "287928",
    "location": "Sunnyvale, California",
    "title": "Engineering Technician Program Trainee "
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "287982",
-   "location": "Palo Alto, California",
-   "title": "Internship, Data Engineer, Energy (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -3412,6 +3298,12 @@
    "title": "Quality Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
+   "department": "Energy - Solar & Storage",
+   "id": "290979",
+   "location": "Amsterdam, Noord-holland",
+   "title": "Product Engineering Internship, Industrial Energy Products"
+  },
+  {
    "department": "Construction & Facilities",
    "id": "290981",
    "location": "Grünheide (mark), Brandenburg",
@@ -3442,10 +3334,22 @@
    "title": "Architecture and Integrated Planning Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "291060",
+   "location": "Fremont, California",
+   "title": "Internship, Vehicle Manufacturing Engineering (Summer 2027)"
+  },
+  {
    "department": "Vehicle Service",
    "id": "291094",
    "location": "Parramatta, Nsw",
    "title": "Apprentice Vehicle Technician, Parramatta | January 2027 Intake "
+  },
+  {
+   "department": "Operations & Business Support",
+   "id": "291113",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Project Engineering Internship  (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Energy - Solar & Storage",
@@ -3500,6 +3404,186 @@
    "id": "291454",
    "location": "Grünheide (mark), Brandenburg",
    "title": "SCADA & Industrial Automation Internship"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291533",
+   "location": "Fremont, California",
+   "title": "Internship, Powertrain & Energy Products, Manufacturing Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291537",
+   "location": "Elgin, Illinois",
+   "title": "Internship, Automation Development & Tooling Engineer (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291547",
+   "location": "Sparks, Nevada",
+   "title": "Internship, Powertrain, Manufacturing Automation Controls Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291550",
+   "location": "Fremont, California",
+   "title": "Internship, Mechanical Test Engineer, Vehicle Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291555",
+   "location": "Fremont, California",
+   "title": "Internship, Electrical Test Engineer, Vehicle Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291556",
+   "location": "Palo Alto, California",
+   "title": "Internship, Hardware Validation Engineer, Optimus (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291557",
+   "location": "Palo Alto, California",
+   "title": "Internship, Thermal Modeling Engineer, Product Safety Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291564",
+   "location": "Palo Alto, California",
+   "title": "Internship, Analysis Engineer, Battery Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291586",
+   "location": "Palo Alto, California",
+   "title": "Internship, Electrical Design Engineer, Battery Electronics (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291599",
+   "location": "Palo Alto, California",
+   "title": "Internship, Abuse Testing & Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291604",
+   "location": "Palo Alto, California",
+   "title": "Internship, Electrical Engineer, Manufacturing Test (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291605",
+   "location": "Palo Alto, California",
+   "title": "Internship, Mechanical Design Engineer, Lubrication & Thermal, Drive Systems (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291608",
+   "location": "Palo Alto, California",
+   "title": "Internship, Mechanical Design Engineer, High Voltage Distribution (Summer 2027) "
+  },
+  {
+   "department": "Design",
+   "id": "291619",
+   "location": "Austin, Texas",
+   "title": "Internship, Soft Trim & Seat Design, Design Studio (Summer 2027)"
+  },
+  {
+   "department": "Design",
+   "id": "291620",
+   "location": "Hawthorne, California",
+   "title": "Internship, Interior Vehicle Design, Design Studio (Summer 2027) "
+  },
+  {
+   "department": "Design",
+   "id": "291621",
+   "location": "Hawthorne, California",
+   "title": " Internship, Digital Modeling, Design Studio (Summer 2027)"
+  },
+  {
+   "department": "Design",
+   "id": "291624",
+   "location": "Austin, Texas",
+   "title": "Internship, Architecture, Design Studio (Summer 2027) "
+  },
+  {
+   "department": "Design",
+   "id": "291626",
+   "location": "Fremont, California",
+   "title": "Internship, UX Design, Design Studio (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291627",
+   "location": "Fremont, California",
+   "title": "Internship, Analysis Engineer, Vehicle Engineering  (Summer 2027)"
+  },
+  {
+   "department": "Design",
+   "id": "291629",
+   "location": "Hawthorne, California",
+   "title": "Internship, Human Factors & Ergonomics, Design Studio (Summer 2027)"
+  },
+  {
+   "department": "Design",
+   "id": "291630",
+   "location": "Hawthorne, California",
+   "title": "Internship, Industrial Design, Design Studio (Summer 2027)"
+  },
+  {
+   "department": "Design",
+   "id": "291631",
+   "location": "Hawthorne, California",
+   "title": "Internship, CMF Design, Design Studio (Summer 2027)"
+  },
+  {
+   "department": "Design",
+   "id": "291632",
+   "location": "Fremont, California",
+   "title": "Internship, CMF Mastering, Design Studio (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291633",
+   "location": "Palo Alto, California",
+   "title": "Internship, Mechanical Design Engineer, Chassis Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291635",
+   "location": "Fremont, California",
+   "title": "Internship, Mechanical Design Engineer, Thermal Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291638",
+   "location": "Palo Alto, California",
+   "title": "Internship, Hardware Validation Engineer, Optimus (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291706",
+   "location": "Palo Alto, California",
+   "title": "Internship, Manufacturing Test Engineering, Software (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291709",
+   "location": "Fremont, California",
+   "title": "Internship, Launch Test Engineer, Manufacturing Testing (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291712",
+   "location": "Richmond Hill, Ontario",
+   "title": "Internship, Electrical Engineer, Manufacturing Test (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291715",
+   "location": "Palo Alto, California",
+   "title": "Internship, Mechanical Design Engineer, Automated Test Equipment (Summer 2027)"
   }
  ]
 }
