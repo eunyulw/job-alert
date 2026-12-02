@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T13:05:57.546Z",
- "board_total": 8414,
+ "generated_at": "2026-12-02T21:45:59.814Z",
+ "board_total": 8387,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -598,12 +598,6 @@
    "title": "Ausbildung Technisches Produktdesign - Fachrichtung Maschinen- und Anlagenkonstruktion (m/w/d)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "279760",
-   "location": "Palo Alto, California",
-   "title": "Internship, Electronic Design Engineer, Electronic Systems (Winter/Spring 2027)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "279835",
    "location": "Laval, Quebec",
@@ -755,12 +749,6 @@
   },
   {
    "department": "Engineering & Information Technology",
-   "id": "280826",
-   "location": "Fremont, California",
-   "title": "Internship, Equipment or Process Engineer, Manufacturing (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
    "id": "280967",
    "location": "Fremont, California",
    "title": "Internship, Materials Engineering (Winter/Spring 2027)"
@@ -794,12 +782,6 @@
    "id": "281099",
    "location": "Palo Alto, California",
    "title": " Internship, Fullstack Software Engineer, Fleetnet (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "281113",
-   "location": "Palo Alto, California",
-   "title": "Internship, Electromagnetic Compatibility Engineer (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
@@ -1744,12 +1726,6 @@
    "title": "Internship, Robotics Mechanical Design Engineer, Optimus (Winter/Spring 2027)"
   },
   {
-   "department": "Sales & Customer Support",
-   "id": "284605",
-   "location": "Oakville, Ontario",
-   "title": "Internship, Project Manager, Sales & Delivery (Winter/Spring 2027)"
-  },
-  {
    "department": "Energy Engineering",
    "id": "284643",
    "location": "Fremont, California",
@@ -2023,7 +1999,7 @@
    "department": "Tesla SI",
    "id": "285120",
    "location": "Palo Alto, California",
-   "title": "Internship, SI Hardware Signal & Power Integrity Engineer, SI Hardware (Winter/Spring 2027)"
+   "title": "Internship, SI Hardware Signal & Power Integrity Engineer, SI Hardware (Summer 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -3455,6 +3431,12 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "291570",
+   "location": "Palo Alto, California",
+   "title": "Internship, Electronic Design Engineer, Electronic Systems, Vehicle Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "291586",
    "location": "Palo Alto, California",
    "title": "Internship, Electrical Design Engineer, Battery Electronics (Summer 2027) "
@@ -3584,6 +3566,18 @@
    "id": "291715",
    "location": "Palo Alto, California",
    "title": "Internship, Mechanical Design Engineer, Automated Test Equipment (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291767",
+   "location": "Palo Alto, California",
+   "title": "Internship, CAE Engineer, Drive Systems (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291769",
+   "location": "Palo Alto, California",
+   "title": "Internship, Mechanical Engineer, Tribology, Drive Systems (Summer 2027) "
   }
  ]
 }
