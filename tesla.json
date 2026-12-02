@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T21:45:59.814Z",
- "board_total": 8387,
+ "generated_at": "2026-12-02T22:15:59.208Z",
+ "board_total": 8389,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1166,12 +1166,6 @@
    "id": "281838",
    "location": "Solihull",
    "title": "Trainee Automotive Mechanic / Service Technician – Solihull"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "281921",
-   "location": "Palo Alto, California",
-   "title": "Internship, Vehicle Software Engineer, Diagnostic User Interface (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
