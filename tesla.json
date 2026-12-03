@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-02T22:15:59.208Z",
- "board_total": 8389,
+ "generated_at": "2026-12-03T18:11:49.797Z",
+ "board_total": 8399,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -256,12 +256,6 @@
    "title": "Ausbildung Fachkraft für Lagerlogistik (m/w/d)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "277525",
-   "location": "Fremont, California",
-   "title": "Internship, Controls Engineer, Manufacturing (Winter/Spring 2027)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "277713",
    "location": "Oakleigh South",
@@ -359,18 +353,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "278466",
-   "location": "Auckland, Auckland",
-   "title": "Apprentice Vehicle Technician, Auckland | January 2027 Intake "
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "278467",
-   "location": "Wellington",
-   "title": "Apprentice Vehicle Technician, Wellington | January 2027 Intake "
-  },
-  {
-   "department": "Vehicle Service",
    "id": "278468",
    "location": "Christchurch, Canterbury",
    "title": "Apprentice Vehicle Technician, Christchurch | January 2027 Intake "
@@ -386,12 +368,6 @@
    "id": "278482",
    "location": "Neutraubling, Bavaria",
    "title": "Ausbildung Mechatronik (m/w/d)"
-  },
-  {
-   "department": "Manufacturing",
-   "id": "278488",
-   "location": "Neutraubling, Bavaria",
-   "title": "Ausbildung Industriemechanik (m/w/d)"
   },
   {
    "department": "Manufacturing",
@@ -670,12 +646,6 @@
    "title": "Real Estate Internship (m/w/d)"
   },
   {
-   "department": "Vehicle Service",
-   "id": "279979",
-   "location": "Burlingame, California",
-   "title": "Internship, Service Technician Trainee (Fall 2026)"
-  },
-  {
    "department": "Engineering & Information Technology",
    "id": "280192",
    "location": "Fremont, California",
@@ -746,12 +716,6 @@
    "id": "280820",
    "location": "Fremont, California",
    "title": "Internship, Fullstack Engineer, Applications Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280967",
-   "location": "Fremont, California",
-   "title": "Internship, Materials Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Manufacturing",
@@ -2044,6 +2008,12 @@
    "title": "Internship, Indirect Tax Counsel (Winter/Spring 2027)"
   },
   {
+   "department": "Vehicle Software",
+   "id": "285317",
+   "location": "Palo Alto, California",
+   "title": "Internship, Product Security Engineer (Summer 2027)"
+  },
+  {
    "department": "Vehicle Service",
    "id": "285384",
    "location": "Padova, Padova",
@@ -3167,12 +3137,6 @@
   },
   {
    "department": "Manufacturing",
-   "id": "290842",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Material Planning Internship (m/w/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Engineering & Information Technology",
    "id": "290846",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Vehicle System Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
@@ -3376,6 +3340,12 @@
    "title": "SCADA & Industrial Automation Internship"
   },
   {
+   "department": "Supply Chain",
+   "id": "291457",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "SNPI Project Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "291533",
    "location": "Fremont, California",
@@ -3428,6 +3398,18 @@
    "id": "291570",
    "location": "Palo Alto, California",
    "title": "Internship, Electronic Design Engineer, Electronic Systems, Vehicle Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291578",
+   "location": "Louisville, Colorado",
+   "title": "Internship, Cell Materials Engineer, Cell Engineering (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291584",
+   "location": "Palo Alto, California",
+   "title": "Internship, Cell Engineer, Cell Engineering (Summer 2027) "
   },
   {
    "department": "Engineering & Information Technology",
@@ -3572,6 +3554,84 @@
    "id": "291769",
    "location": "Palo Alto, California",
    "title": "Internship, Mechanical Engineer, Tribology, Drive Systems (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291829",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Dual Master Business Administration and Engineering, Specialization in Automotive Management (M.Eng.) (m/w/d) – Gigafactory Berlin Brandenburg  "
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291896",
+   "location": "Pensacola, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291902",
+   "location": "Glendale, Arizona",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291904",
+   "location": "Tempe, Arizona",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291905",
+   "location": "West Palm Beach, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291906",
+   "location": "Phoenix, Arizona",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291908",
+   "location": "Delray Beach, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291909",
+   "location": "Merritt Island, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291910",
+   "location": "Eatonville, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291913",
+   "location": "Las Vegas, Nevada",
+   "title": "Internship, Service Technician Trainee, Las Vegas West (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291914",
+   "location": "Las Vegas, Nevada",
+   "title": "Internship, Service Technician Trainee, Las Vegas East (Winter 2027)"
+  },
+  {
+   "department": "People",
+   "id": "291924",
+   "location": "Austin, Texas",
+   "title": "University Recruiter, Terafab"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291927",
+   "location": "Cyberjaya, Selangor",
+   "title": "Internship, Aftersales Data & Systems"
   }
  ]
 }
