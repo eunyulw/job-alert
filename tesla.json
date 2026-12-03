@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T18:11:49.797Z",
- "board_total": 8399,
+ "generated_at": "2026-12-03T21:41:49.126Z",
+ "board_total": 8381,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -740,12 +740,6 @@
    "id": "281097",
    "location": "Palo Alto, California",
    "title": "Next Gen Internship, Software Engineer, Vehicle Software (Summer 2027)"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "281099",
-   "location": "Palo Alto, California",
-   "title": " Internship, Fullstack Software Engineer, Fleetnet (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
@@ -1502,12 +1496,6 @@
    "id": "283950",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer Opticaster, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "284003",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineering, People Products (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
