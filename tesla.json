@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T21:41:49.126Z",
- "board_total": 8381,
+ "generated_at": "2026-12-04T06:01:50.211Z",
+ "board_total": 8429,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -314,12 +314,6 @@
    "id": "278121",
    "location": "Mumbai Suburban, Maharashtra",
    "title": "Management Trainee - South"
-  },
-  {
-   "department": "Supply Chain",
-   "id": "278389",
-   "location": "Fremont, California",
-   "title": "Internship, Packaging Engineer, Supply Chain (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -3292,6 +3286,24 @@
    "title": "Energy Team Technical Project Management Internship"
   },
   {
+   "department": "Vehicle Service",
+   "id": "291182",
+   "location": "Cincinnati, Ohio",
+   "title": "Pathway to START Program (Spring 2027) "
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291195",
+   "location": "Houston, Texas",
+   "title": "Pathway to START Program (Spring 2027) "
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291203",
+   "location": "Raleigh, North Carolina",
+   "title": "Pathway to START Program (Spring 2027) "
+  },
+  {
    "department": "Tesla SI",
    "id": "291226",
    "location": "Palo Alto, California",
@@ -3545,9 +3557,21 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "291771",
+   "location": "Fremont, California",
+   "title": "Internship, Safety Engineer, Product Safety Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "291829",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Dual Master Business Administration and Engineering, Specialization in Automotive Management (M.Eng.) (m/w/d) – Gigafactory Berlin Brandenburg  "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291830",
+   "location": "Austin, Texas",
+   "title": "Internship, Software Engineer, Robotaxi (Summer 2027) "
   },
   {
    "department": "Vehicle Service",
@@ -3620,6 +3644,48 @@
    "id": "291927",
    "location": "Cyberjaya, Selangor",
    "title": "Internship, Aftersales Data & Systems"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291991",
+   "location": "New Orleans, Louisiana",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291994",
+   "location": "Brandon, Mississippi",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292055",
+   "location": "Fort Lauderdale, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292078",
+   "location": "Miami, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292080",
+   "location": "Doral, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292081",
+   "location": "Opa-locka, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292083",
+   "location": "Miami Gardens, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   }
  ]
 }
