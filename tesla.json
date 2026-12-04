@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T20:21:50.095Z",
- "board_total": 8462,
+ "generated_at": "2026-12-04T20:41:48.678Z",
+ "board_total": 8465,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3704,6 +3704,12 @@
    "id": "292169",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Controls Design Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "292179",
+   "location": "Palo Alto, California",
+   "title": "Internship, Product Support Engineer, Service Engineering (Summer 2027)"
   },
   {
    "department": "Engineering & Information Technology",
