@@ -88,7 +88,10 @@ def render(runtime: Path, *, mode: str) -> dict[str, Any]:
         "RunAtLoad": True,
         "KeepAlive": True,
         "ThrottleInterval": RESTART_THROTTLE_SECONDS,
-        "ProcessType": "Background",
+        # Not "Background": launchd then runs the agent darwinbg, its disk reads throttled to the
+        # lowest tier. Every SQLite page read stalled the event loop, so requests sat queued and
+        # Lever reads took 35s instead of 1.3s (2026-12-04). Standard is launchd's default.
+        "ProcessType": "Standard",
         "StandardOutPath": str(stdout),
         "StandardErrorPath": str(stderr),
     }

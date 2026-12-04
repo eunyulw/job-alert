@@ -58,7 +58,8 @@ def test_the_agent_restarts_after_failures_without_spinning() -> None:
     assert agent["KeepAlive"] is True
     # A refused LIVE gate exits 2 at once; launchd must not relaunch it every ten seconds.
     assert agent["ThrottleInterval"] >= 300
-    assert agent["ProcessType"] == "Background"
+    # Background throttles the agent's disk reads, which stalled every collection behind SQLite.
+    assert agent["ProcessType"] == "Standard"
 
 
 def test_the_agent_can_find_homebrew_tools_and_logs_in_the_runtime() -> None:
