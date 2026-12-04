@@ -117,6 +117,11 @@ OBSERVATION_RETENTION = timedelta(hours=1)
 #: How long a graceful shutdown waits for the collections already in flight.
 SHUTDOWN_GRACE_SECONDS = 30.0
 
+#: The shortest gap between two openings-page writes a changed board asks for; a heartbeat writes
+#: it regardless. One write re-filters every active job (about 20 seconds for 118k jobs on the
+#: laptop, 2026-12-04), so writing after every changed cycle kept the process busy most of the time.
+OPENINGS_MIN_INTERVAL = timedelta(minutes=5)
+
 #: When the daily digest is sent, in the local time of the report's timezone.
 DIGEST_HOUR = 18
 DIGEST_MINUTE = 0
@@ -280,6 +285,7 @@ class Scheduler:
         digest_hour: int = DIGEST_HOUR,
         digest_minute: int = DIGEST_MINUTE,
         timezone: str = CHICAGO_TIMEZONE,
+        health_alerts: bool = True,
     ) -> None:
         if wake_interval_seconds <= 0:
             raise ValueError(f"wake_interval_seconds must be positive, got {wake_interval_seconds}")
@@ -298,6 +304,8 @@ class Scheduler:
         self._pause_callable = pause
         self._logger = logger
         self._alert_url = alert_url
+        # Whether health incidents and recoveries are pushed; they are logged and stored either way.
+        self._health_alerts = health_alerts
         self._digest_report_path = digest_report_path
         self._openings_page_path = openings_page_path
         self._filters = tuple(filters)
@@ -305,6 +313,7 @@ class Scheduler:
         # The page is written on the first wake, after any cycle that changed the board, and on
         # every heartbeat, so it is never more than five minutes stale.
         self._openings_dirty = True
+        self._openings_written_at: datetime | None = None
         self._wake_interval_seconds = float(wake_interval_seconds)
         self._heartbeat_interval_seconds = float(heartbeat_interval_seconds)
         self._digest_hour = digest_hour
@@ -390,8 +399,8 @@ class Scheduler:
             await self.heartbeat(now=moment) if moment >= self._next_heartbeat_at else None
         )
         digest = await self.send_digest(now=moment) if moment >= self._next_digest_at else None
-        if self._openings_dirty or heartbeat is not None:
-            self._write_openings(moment)
+        if heartbeat is not None or (self._openings_dirty and self._openings_due(moment)):
+            await self._write_openings(moment)
         return WakeReport(
             now=moment,
             dispatched=tuple(source.id for source in due if source.id not in in_flight),
@@ -401,15 +410,46 @@ class Scheduler:
             digest=digest,
         )
 
-    def _write_openings(self, moment: datetime) -> None:
-        """Rewrite the openings page; a failure is logged, never fatal to the loop."""
+    def _openings_due(self, moment: datetime) -> bool:
+        """Whether enough time has passed since the last write for a changed board to ask again."""
+        written = self._openings_written_at
+        return written is None or moment - written >= OPENINGS_MIN_INTERVAL
+
+    async def _write_openings(self, moment: datetime) -> None:
+        """Rewrite the openings pages off the event loop; a failure is logged, never fatal.
+
+        Building the page re-filters every active job, which is seconds of pure Python and SQLite
+        work. Run on the loop's own thread it stalled every request in flight until they timed out,
+        so it runs in a worker thread on its own read-only connection while collections go on.
+        """
         self._openings_dirty = False
+        self._openings_written_at = moment
         if self._openings_page_path is None:
             return
+        database = self._repository.path
+        if database is None:  # an unnamed database: only this connection can read it
+            self._write_pages(self._repository, self._openings_page_path, moment)
+            return
+        await asyncio.to_thread(self._write_pages_from, database, self._openings_page_path, moment)
+
+    def _write_pages_from(self, database: Path, page: Path, moment: datetime) -> None:
+        """Open a read-only connection for this thread and write both pages with it."""
+        try:
+            repository = Repository.open_read_only(database)
+        except Exception as exc:
+            self._log(f"openings page not written: {type(exc).__name__}: {exc}")
+            return
+        try:
+            self._write_pages(repository, page, moment)
+        finally:
+            repository.close()
+
+    def _write_pages(self, repository: Repository, page: Path, moment: datetime) -> None:
+        """Write the openings page and the last-24-hours page beside it."""
         try:
             write_openings_page(
-                self._openings_page_path,
-                self._repository,
+                page,
+                repository,
                 sources=self._sources,
                 filters=self._filters,
                 companies=self._companies,
@@ -419,8 +459,8 @@ class Scheduler:
             self._log(f"openings page not written: {type(exc).__name__}: {exc}")
         try:
             write_recent_page(
-                self._openings_page_path.with_name(RECENT_PAGE_NAME),
-                self._repository,
+                page.with_name(RECENT_PAGE_NAME),
+                repository,
                 filters=self._filters,
                 companies=self._companies,
                 now=moment,
@@ -634,8 +674,8 @@ class Scheduler:
     # ------------------------------------------------------------------ notices and helpers
 
     async def _push_health(self, events: Sequence[HealthEvent]) -> None:
-        """Push health events through the notifier, when one was configured."""
-        if self._notifier is None:
+        """Push health events through the notifier, unless none was given or pushes are off."""
+        if self._notifier is None or not self._health_alerts:
             return
         await send_health_events(
             self._notifier, events, source_urls=self._source_urls, alert_url=self._alert_url

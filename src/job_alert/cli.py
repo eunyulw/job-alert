@@ -433,6 +433,8 @@ def _build_service(
     config: AppConfig,
     fetcher: HttpFetcher,
     notifier: Notifier | None,
+    *,
+    health_alerts: bool = True,
 ) -> JobAlertService:
     """The collection service every operator command drives."""
     return JobAlertService(
@@ -442,6 +444,7 @@ def _build_service(
         filters=config.filters,
         companies=config.companies,
         notifier=notifier,
+        health_alerts=health_alerts,
     )
 
 
@@ -808,6 +811,13 @@ def run_monitor(
         Path,
         typer.Option("--openings-page", help="HTML page of matching openings, kept current"),
     ] = DEFAULT_OPENINGS_PATH,
+    health_alerts: Annotated[
+        bool,
+        typer.Option(
+            "--health-alerts/--no-health-alerts",
+            help="Push 'Source failing' and 'Source recovered' notices; they are logged either way",
+        ),
+    ] = True,
 ) -> None:
     """Run the scheduler until it is stopped.
 
@@ -825,7 +835,9 @@ def run_monitor(
     notifier = build_notifier(provider) if mode is RunMode.LIVE else None
     repository = _open_repository(db)
     fetcher = HttpFetcher()
-    service = _build_service(repository, app_config, fetcher, notifier)
+    service = _build_service(
+        repository, app_config, fetcher, notifier, health_alerts=health_alerts
+    )
     scheduler = Scheduler(
         repository,
         sources=app_config.sources,
@@ -839,6 +851,7 @@ def run_monitor(
         openings_page_path=openings_page,
         filters=app_config.filters,
         logger=lambda line: typer.secho(line, err=True),
+        health_alerts=health_alerts,
     )
     stop_after = None if stop_after_minutes is None else stop_after_minutes * 60
     report = asyncio.run(

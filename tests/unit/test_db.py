@@ -256,6 +256,29 @@ def test_initialize_is_idempotent_and_finish_run_rejects_unknown_run(tmp_path: P
             repo.finish_run(run_id, RunOutcome.COMPLETE, datetime(2026, 9, 18, tzinfo=UTC))
 
 
+def test_initialize_indexes_the_lookups_every_cycle_and_heartbeat_make(tmp_path: Path) -> None:
+    with Repository.open(tmp_path / "state.sqlite3") as repo:
+        repo.initialize()
+        repo.initialize()
+    connection = sqlite3.connect(tmp_path / "state.sqlite3")
+    try:
+        plan = " ".join(
+            str(row[3])
+            for row in connection.execute(
+                "EXPLAIN QUERY PLAN SELECT 1 FROM notification_event_links WHERE event_id = ?", (1,)
+            )
+        )
+        indexes = {
+            str(row[0])
+            for row in connection.execute("SELECT name FROM sqlite_master WHERE type = 'index'")
+        }
+    finally:
+        connection.close()
+    # Without the index, asking whether one event was answered scanned every link.
+    assert "notification_event_links_event" in plan
+    assert "poll_runs_source" in indexes
+
+
 def test_upsert_observations_requires_matching_run_source(tmp_path: Path) -> None:
     with Repository.open(tmp_path / "state.sqlite3") as repo:
         repo.initialize()

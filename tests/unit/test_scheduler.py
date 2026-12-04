@@ -324,6 +324,25 @@ async def test_the_heartbeat_opens_exactly_one_incident_for_a_stale_source(
     assert len(notifier.messages) == 1
 
 
+async def test_with_health_alerts_off_the_heartbeat_opens_the_incident_silently(
+    tmp_path: Path,
+) -> None:
+    repository = open_repository(tmp_path)
+    source = make_source("acme-a", host="a", interval=5)
+    record_complete(repository, source, at=NOW - staleness_threshold(5) - timedelta(minutes=1))
+    notifier = RecordingNotifier()
+    scheduler = build_scheduler(
+        repository, [source], RecordingService(), notifier=notifier, health_alerts=False
+    )
+
+    opened = await scheduler.heartbeat(now=NOW)
+
+    assert len(opened.incidents) == 1
+    assert notifier.messages == []
+    state = repository.source_health(source.id)
+    assert state is not None and state.health_alert_open is True
+
+
 async def test_the_heartbeat_emits_the_recovery_a_crashed_cycle_never_recorded(
     tmp_path: Path,
 ) -> None:
@@ -778,6 +797,31 @@ async def test_a_wake_writes_the_openings_page_and_only_again_when_due(tmp_path:
     # Nothing changed and no heartbeat is due, so the next wake leaves the page alone.
     await scheduler.wake(now=NOW + timedelta(seconds=30))
     assert not page.exists()
+    await scheduler.wait_for_idle()
+
+
+async def test_a_changed_board_rewrites_the_page_at_most_every_five_minutes(
+    tmp_path: Path,
+) -> None:
+    repository = open_repository(tmp_path)
+    page = tmp_path / "reports" / "openings.html"
+    source = make_source("acme-fresh", host="a")
+    record_complete(repository, source, at=NOW - timedelta(minutes=1))
+    scheduler = build_scheduler(
+        repository, [source], RecordingService(), openings_page_path=page
+    )
+    await scheduler.wake(now=NOW)
+    assert page.exists()
+    page.unlink()
+
+    # A cycle changed the board a minute later: too soon for another write.
+    scheduler._openings_dirty = True
+    await scheduler.wake(now=NOW + timedelta(minutes=1))
+    assert not page.exists()
+
+    # Five minutes after the last write the change is written, from a worker thread's connection.
+    await scheduler.wake(now=NOW + timedelta(minutes=5))
+    assert page.read_text(encoding="utf-8").startswith("<!doctype html>")
     await scheduler.wait_for_idle()
 
 

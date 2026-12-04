@@ -300,7 +300,7 @@ class ServiceHarness:
         self.service = self.build()
         router.get(ENDPOINT).mock(side_effect=self.adapter.respond)
 
-    def build(self) -> JobAlertService:
+    def build(self, *, health_alerts: bool = True) -> JobAlertService:
         """A service over the harness's durable state, adapter, notifier, and clock."""
         return JobAlertService(
             self.repo,
@@ -310,6 +310,7 @@ class ServiceHarness:
             companies=[self.company],
             notifier=self.notifier,
             clock=self.clock,
+            health_alerts=health_alerts,
         )
 
     def set_filters(self, filters: Sequence[FilterConfig]) -> None:

@@ -83,6 +83,13 @@ def test_ambiguous_locations_are_unknown(text: str) -> None:
     assert location_country(text) is None
 
 
+@pytest.mark.parametrize("text", [",", " , ", ",,", "; ,"])
+def test_a_label_of_only_separators_is_unknown_rather_than_an_error(text: str) -> None:
+    # Two freehire postings carried the location ",": the IndexError it raised failed every
+    # openings-page write on the laptop (2026-12-04).
+    assert location_country(text) is None
+
+
 def test_a_bare_city_places_a_posting_but_never_overrides_a_stated_country() -> None:
     # Filters read "San Francisco" as the US; adapters still append a country the provider states.
     assert location_country("San Francisco") == "us"

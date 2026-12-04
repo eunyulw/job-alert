@@ -331,6 +331,7 @@ class JobAlertService:
         group_window_seconds: int = DEFAULT_GROUP_WINDOW_SECONDS,
         max_uncertain_retries: int = DEFAULT_MAX_UNCERTAIN_RETRIES,
         clock: Callable[[], datetime] = _utcnow,
+        health_alerts: bool = True,
     ) -> None:
         if close_after < 1:
             raise ValueError(f"close_after must be at least 1, got {close_after}")
@@ -347,6 +348,8 @@ class JobAlertService:
         }
         self._company_names = {company.id: company.name for company in companies}
         self._notifier = notifier
+        # Whether source incidents and recoveries are pushed; they are recorded either way.
+        self._health_alerts = health_alerts
         self._close_after = close_after
         self._group_window_seconds = group_window_seconds
         self._max_uncertain_retries = max_uncertain_retries
@@ -525,7 +528,7 @@ class JobAlertService:
         goes through the same notifier the alerts do. The link on the message is the source endpoint
         the event is about.
         """
-        if mode is not RunMode.LIVE or self._notifier is None:
+        if mode is not RunMode.LIVE or self._notifier is None or not self._health_alerts:
             return
         for event in events:
             await self._notifier.send(
@@ -916,12 +919,14 @@ class JobAlertService:
         if mode is RunMode.BASELINE:
             return [], ()
 
-        announced = self._repository.announced_dedupe_keys()
         claimed: set[str] = set()
         events: list[JobEvent] = []
         suppressed: list[str] = []
         candidates = [(key, JobEventType.NEW) for key in diff.new]
         candidates.extend((key, JobEventType.REOPENED) for key in diff.reopened)
+        # The lookup reads every active job, so it is only paid when there is something to check:
+        # most collections find nothing new, and each one used to block the event loop for it.
+        announced = self._repository.announced_dedupe_keys() if candidates else {}
         for key, event_type in sorted(candidates):
             job = jobs_by_key[key]
             represented = announced.get(job.dedupe_key, frozenset()) - {key}

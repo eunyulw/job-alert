@@ -570,9 +570,12 @@ LIMIT 1
 class Repository:
     """Transactional SQLite state store for poll runs, jobs, events, and notifications."""
 
-    def __init__(self, connection: sqlite3.Connection) -> None:
+    def __init__(self, connection: sqlite3.Connection, *, path: Path | None = None) -> None:
         self._connection = connection
         self._depth = 0
+        #: The database file, when the repository was opened from one, so a worker thread can open
+        #: its own connection (a sqlite3 connection belongs to the thread that made it).
+        self.path = path
 
     @classmethod
     def open(cls, path: str | Path) -> Repository:
@@ -581,7 +584,7 @@ class Repository:
         connection = sqlite3.connect(database, isolation_level=None, timeout=30.0)
         connection.row_factory = sqlite3.Row
         connection.execute("PRAGMA foreign_keys = ON")
-        return cls(connection)
+        return cls(connection, path=database)
 
     @classmethod
     def open_read_only(cls, path: str | Path) -> Repository:
@@ -599,7 +602,7 @@ class Repository:
             f"{database.resolve().as_uri()}?mode=ro", uri=True, isolation_level=None, timeout=30.0
         )
         connection.row_factory = sqlite3.Row
-        return cls(connection)
+        return cls(connection, path=database)
 
     def close(self) -> None:
         self._connection.close()

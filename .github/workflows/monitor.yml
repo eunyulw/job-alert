@@ -6,8 +6,9 @@
 # Actions cache; if the cache is ever evicted, the next run starts fresh and the first complete
 # snapshot of each source seeds silently instead of announcing every open posting.
 #
-# Alerts go to ntfy (secrets NTFY_TOPIC_URL and NTFY_ACCESS_TOKEN). The openings page is pushed to
-# the gh-pages branch every 10 minutes and served by GitHub Pages.
+# Alerts go to ntfy (secrets NTFY_TOPIC_URL and NTFY_ACCESS_TOKEN). Only job alerts and the daily
+# digest reach the phone: "Source failing/recovered" notices are logged and stored, not pushed.
+# The openings page is pushed to the gh-pages branch every 10 minutes and served by GitHub Pages.
 name: monitor
 
 on:
@@ -81,7 +82,8 @@ jobs:
             --db "$STATE_DIR/job-alert.sqlite3" \
             --digest-report "$SITE_DIR/daily-digest.md" \
             --openings-page "$SITE_DIR/index.html" \
-            --stop-after-minutes 50 &
+            --stop-after-minutes 50 \
+            --no-health-alerts &
           monitor=$!
           elapsed=0
           while kill -0 "$monitor" 2>/dev/null; do

@@ -1039,3 +1039,31 @@ async def test_a_live_incident_is_pushed_once_and_its_recovery_too(
     assert state is not None
     assert state.health_alert_open is False
     assert state.consecutive_failures == 0
+
+
+@pytest.mark.asyncio
+async def test_with_health_alerts_off_an_incident_is_recorded_but_never_pushed(
+    service_harness: ServiceHarness,
+) -> None:
+    """The phone runs with --no-health-alerts: failing and recovered are kept, not sent."""
+    service_harness.service = service_harness.build(health_alerts=False)
+    service_harness.adapter.set_fixture("challenge")
+    events = []
+    for _ in range(3):
+        failed = await service_harness.service.collect_source(
+            service_harness.source, mode=RunMode.LIVE
+        )
+        events.extend(failed.health_events)
+    assert [event.kind for event in events] == [HealthEventKind.SOURCE_FAILURE]
+    state = service_harness.repo.source_health(service_harness.source.id)
+    assert state is not None and state.health_alert_open is True
+
+    service_harness.adapter.set_fixture("two-jobs")
+    recovered = await service_harness.service.collect_source(
+        service_harness.source, mode=RunMode.LIVE
+    )
+    assert [event.kind for event in recovered.health_events] == [
+        HealthEventKind.SOURCE_RECOVERY
+    ]
+    titles = [message.title for message in service_harness.notifier.messages]
+    assert not [title for title in titles if title.startswith("Source")]

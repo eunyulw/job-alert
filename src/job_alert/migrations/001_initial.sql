@@ -133,3 +133,14 @@ ALTER TABLE source_state ADD COLUMN first_failure_at TEXT;
 ALTER TABLE source_state ADD COLUMN last_error TEXT;
 ALTER TABLE source_state ADD COLUMN health_opened_at TEXT;
 ALTER TABLE source_state ADD COLUMN health_reason TEXT;
+
+-- Indexes added after the first release; IF NOT EXISTS builds them once on an existing file.
+-- notification_event_links is keyed (attempt, event), so asking whether an event was answered
+-- scanned the whole table once per event: the five-minute retry pass took minutes on the laptop
+-- (2026-12-04, 119k links), blocking the event loop until every request timed out.
+CREATE INDEX IF NOT EXISTS notification_event_links_event
+ON notification_event_links(event_id);
+
+-- A source's latest complete run is read on every collection.
+CREATE INDEX IF NOT EXISTS poll_runs_source
+ON poll_runs(source_id, outcome);

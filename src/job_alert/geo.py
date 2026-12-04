@@ -168,6 +168,8 @@ def _place_country(place: str, *, bare_cities: bool) -> str | None:
     if remote and remote.group(1).upper() in US_STATE_CODES:
         return "us"
     parts = [part.strip() for part in text.split(",") if part.strip()]
+    if not parts:
+        return None  # nothing but separators, such as ",": no place is named
     if any(part.casefold() in OTHER_COUNTRIES for part in parts) or (
         text.split()[0].casefold() in OTHER_COUNTRIES
     ):
