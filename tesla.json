@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T16:01:51.370Z",
- "board_total": 8447,
+ "generated_at": "2026-12-04T16:41:50.268Z",
+ "board_total": 8452,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3710,6 +3710,12 @@
    "id": "292083",
    "location": "Miami Gardens, Florida",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Construction & Facilities",
+   "id": "292169",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Controls Design Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   }
  ]
 }
