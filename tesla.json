@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T06:01:50.211Z",
- "board_total": 8429,
+ "generated_at": "2026-12-04T16:01:51.370Z",
+ "board_total": 8447,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2116,12 +2116,6 @@
    "title": "Stagiaire Immobilier - West / Real Estate Intern - West (H/F) - Saint-Ouen"
   },
   {
-   "department": "Charging",
-   "id": "286345",
-   "location": "Tilburg, Noord-brabant",
-   "title": "Equipment and Assembly Flow Coordinator, Supercharger Internship "
-  },
-  {
    "department": "Vehicle Service",
    "id": "286371",
    "location": "Glen Allen, Virginia",
@@ -2306,12 +2300,6 @@
    "id": "287458",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Controls Design Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "287478",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Production Engineering Internship, Battery Manufacturing (m/f/d) – Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Engineering & Information Technology",
@@ -3562,6 +3550,18 @@
    "title": "Internship, Safety Engineer, Product Safety Engineering (Summer 2027)"
   },
   {
+   "department": "Construction & Facilities",
+   "id": "291800",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Project Management Internship in Mechanical Construction  (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Construction & Facilities",
+   "id": "291828",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Electrical & Controls Site Management Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "291829",
    "location": "Grünheide (mark), Brandenburg",
@@ -3646,6 +3646,12 @@
    "title": "Internship, Aftersales Data & Systems"
   },
   {
+   "department": "Manufacturing",
+   "id": "291969",
+   "location": "Reutlingen, Baden-württemberg",
+   "title": "Abschlussarbeit (Bachelor/Master) – Zerspanung & Digitalisierung (m/w/d)"
+  },
+  {
    "department": "Vehicle Service",
    "id": "291991",
    "location": "New Orleans, Louisiana",
@@ -3656,6 +3662,24 @@
    "id": "291994",
    "location": "Brandon, Mississippi",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292049",
+   "location": "Ottawa, Ontario",
+   "title": "Internship, Service Technician Trainee (Winter 2027) "
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292050",
+   "location": "Montreal, Quebec",
+   "title": "Stage, Technicien de Service (Hiver 2027) | Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292052",
+   "location": "Kirkland, Quebec",
+   "title": "Stage, Technicien de Service (Hiver 2027) | Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
