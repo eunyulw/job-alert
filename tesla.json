@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T16:41:50.268Z",
- "board_total": 8452,
+ "generated_at": "2026-12-04T18:31:48.224Z",
+ "board_total": 8455,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1874,12 +1874,6 @@
    "id": "285012",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Recruiting Internship, Active Sourcing (m/w/d) – Gigafactory Berlin-Brandenburg "
-  },
-  {
-   "department": "Operations & Business Support",
-   "id": "285035",
-   "location": "Fremont, California",
-   "title": "Internship, Project Manager, Service Campaigns & Compliance (Winter/Spring 2027) "
   },
   {
    "department": "Energy Engineering",
