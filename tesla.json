@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-04T18:31:48.224Z",
- "board_total": 8455,
+ "generated_at": "2026-12-04T20:21:50.095Z",
+ "board_total": 8462,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1978,12 +1978,6 @@
    "title": "Internship, Data Engineer, Data Engineering & Business Intelligence (Winter/Spring2027)"
   },
   {
-   "department": "Finance",
-   "id": "285297",
-   "location": "Hayward, California",
-   "title": "Internship, Indirect Tax Counsel (Winter/Spring 2027)"
-  },
-  {
    "department": "Vehicle Software",
    "id": "285317",
    "location": "Palo Alto, California",
@@ -3710,6 +3704,18 @@
    "id": "292169",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Controls Design Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292180",
+   "location": "Palo Alto, California",
+   "title": "Internship, Power Electronics Engineer, Drive Inverter (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292191",
+   "location": "Palo Alto, California",
+   "title": "Internship, Drive Systems Engineering, Fault Response (Summer 2027)"
   }
  ]
 }
