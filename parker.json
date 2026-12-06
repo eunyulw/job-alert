@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-01T14:36:36.564Z",
- "declared_total": 100,
+ "generated_at": "2026-12-06T03:41:57.882Z",
+ "declared_total": 105,
  "jobs": [
   {
    "id": "17350209",
@@ -82,6 +82,13 @@
    "url": "https://parkercareers.ttcportals.com/jobs/18117887-corporate-supply-chain-intern-year-round"
   },
   {
+   "id": "18172532",
+   "location": "DEVENS, MA, United States",
+   "posted": "2026-12-03T00:00:00.000Z",
+   "title": "Intern Lean Operations",
+   "url": "https://parkercareers.ttcportals.com/jobs/18172532-intern-lean-operations"
+  },
+  {
    "id": "18215253",
    "location": "ELYRIA, OH, United States",
    "posted": "2026-09-08T00:00:00.000Z",
@@ -126,16 +133,9 @@
   {
    "id": "18229623",
    "location": "FORT WORTH, TX, United States",
-   "posted": "2026-11-20T00:00:00.000Z",
+   "posted": "2026-12-03T00:00:00.000Z",
    "title": "Product Design Engineering Co-Op - Aerospace January-August 2027",
    "url": "https://parkercareers.ttcportals.com/jobs/18229623-product-design-engineering-co-op-aerospace-january-august-2027"
-  },
-  {
-   "id": "18231765",
-   "location": "CLEVELAND, OH, United States",
-   "posted": "2026-09-11T00:00:00.000Z",
-   "title": "Accounting Intern (Northeast Ohio Locations) - Summer 2027",
-   "url": "https://parkercareers.ttcportals.com/jobs/18231765-accounting-intern-northeast-ohio-locations-summer-2027"
   },
   {
    "id": "18239892",
@@ -147,7 +147,7 @@
   {
    "id": "18252804",
    "location": "FORT WORTH, TX, United States",
-   "posted": "2026-11-20T00:00:00.000Z",
+   "posted": "2026-12-03T00:00:00.000Z",
    "title": "Manufacturing Engineer Intern - Aerospace",
    "url": "https://parkercareers.ttcportals.com/jobs/18252804-manufacturing-engineer-intern-aerospace"
   },
@@ -285,39 +285,11 @@
    "url": "https://parkercareers.ttcportals.com/jobs/18417240-spring-slash-summer-engineering-intern"
   },
   {
-   "id": "18422192",
-   "location": "IRVINE, CA, United States",
-   "posted": "2026-10-29T00:00:00.000Z",
-   "title": "Engineer Intern - Military Flight Controls Division",
-   "url": "https://parkercareers.ttcportals.com/jobs/18422192-engineer-intern-military-flight-controls-division"
-  },
-  {
-   "id": "18422193",
-   "location": "IRVINE, CA, United States",
-   "posted": "2026-10-29T00:00:00.000Z",
-   "title": "Engineer Intern - Military Flight Controls Division",
-   "url": "https://parkercareers.ttcportals.com/jobs/18422193-engineer-intern-military-flight-controls-division"
-  },
-  {
-   "id": "18422195",
-   "location": "IRVINE, CA, United States",
-   "posted": "2026-10-29T00:00:00.000Z",
-   "title": "Manufacturing Engineer Intern - Military Flight Controls Division",
-   "url": "https://parkercareers.ttcportals.com/jobs/18422195-manufacturing-engineer-intern-military-flight-controls-division"
-  },
-  {
    "id": "18422198",
    "location": "MARYSVILLE, OH, United States",
    "posted": "2026-10-29T00:00:00.000Z",
    "title": "Finance & Accounting Summer 2027 Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18422198-finance-and-accounting-summer-2027-intern"
-  },
-  {
-   "id": "18424902",
-   "location": "GREENEVILLE, TN, United States",
-   "posted": "2026-10-29T00:00:00.000Z",
-   "title": "Intern Manufacturing Eng",
-   "url": "https://parkercareers.ttcportals.com/jobs/18424902-intern-manufacturing-eng"
   },
   {
    "id": "18425664",
@@ -663,6 +635,13 @@
    "url": "https://parkercareers.ttcportals.com/jobs/18511177-supply-chain-co-op-2027"
   },
   {
+   "id": "18512905",
+   "location": "CLEVELAND, OH, United States",
+   "posted": "2026-12-02T00:00:00.000Z",
+   "title": "2027 Corporate Summer Internship Program - Engineering",
+   "url": "https://parkercareers.ttcportals.com/jobs/18512905-2027-corporate-summer-internship-program-engineering"
+  },
+  {
    "id": "18516651",
    "location": "SAN DIEGO, CA, United States",
    "posted": "2026-11-25T00:00:00.000Z",
@@ -679,9 +658,9 @@
   {
    "id": "18527183",
    "location": "MENTOR, OH, United States",
-   "posted": "2026-11-30T00:00:00.000Z",
-   "title": "Information Technology (IT) Internship - Summer 2027",
-   "url": "https://parkercareers.ttcportals.com/jobs/18527183-information-technology-it-internship-summer-2027"
+   "posted": "2026-12-01T00:00:00.000Z",
+   "title": "Information Technology (IT) Internship - Summer 2027 (Mentor, OH)",
+   "url": "https://parkercareers.ttcportals.com/jobs/18527183-information-technology-it-internship-summer-2027-mentor-oh"
   },
   {
    "id": "18527186",
@@ -693,7 +672,7 @@
   {
    "id": "18528964",
    "location": "IRVINE, CA, United States",
-   "posted": "2026-11-30T00:00:00.000Z",
+   "posted": "2026-12-02T00:00:00.000Z",
    "title": "Quality Intern - Military Flight Controls Division: Irvine, CA",
    "url": "https://parkercareers.ttcportals.com/jobs/18528964-quality-intern-military-flight-controls-division-irvine-ca"
   },
@@ -703,6 +682,62 @@
    "posted": "2026-12-01T00:00:00.000Z",
    "title": "Intern Lean Manufacturing (Spring 2027)",
    "url": "https://parkercareers.ttcportals.com/jobs/18530331-intern-lean-manufacturing-spring-2027"
+  },
+  {
+   "id": "18532773",
+   "location": "OXNARD, CA, United States",
+   "posted": "2026-12-01T00:00:00.000Z",
+   "title": "Intern Finance & Accounting",
+   "url": "https://parkercareers.ttcportals.com/jobs/18532773-intern-finance-and-accounting"
+  },
+  {
+   "id": "18533104",
+   "location": "OTSEGO, MI, United States",
+   "posted": "2026-12-01T00:00:00.000Z",
+   "title": "Accounting Intern Program- Summer 2027-FSC",
+   "url": "https://parkercareers.ttcportals.com/jobs/18533104-accounting-intern-program-summer-2027-fsc"
+  },
+  {
+   "id": "18533105",
+   "location": "OTSEGO, MI, United States",
+   "posted": "2026-12-01T00:00:00.000Z",
+   "title": "Engineering Intern- FSC",
+   "url": "https://parkercareers.ttcportals.com/jobs/18533105-engineering-intern-fsc"
+  },
+  {
+   "id": "18534263",
+   "location": "KEARNEY, NE, United States",
+   "posted": "2026-12-01T00:00:00.000Z",
+   "title": "Quality Engineering Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18534263-quality-engineering-intern"
+  },
+  {
+   "id": "18541847",
+   "location": "DEVENS, MA, United States",
+   "posted": "2026-12-03T00:00:00.000Z",
+   "title": "University Intern, Lean Operations",
+   "url": "https://parkercareers.ttcportals.com/jobs/18541847-university-intern-lean-operations"
+  },
+  {
+   "id": "18542209",
+   "location": "Akron, OH, United States",
+   "posted": "2026-12-03T00:00:00.000Z",
+   "title": "Intern Finance & Accounting",
+   "url": "https://parkercareers.ttcportals.com/jobs/18542209-intern-finance-and-accounting"
+  },
+  {
+   "id": "18544331",
+   "location": "JEFFERSONVILLE, IN, United States",
+   "posted": "2026-12-03T00:00:00.000Z",
+   "title": "Intern Product Development",
+   "url": "https://parkercareers.ttcportals.com/jobs/18544331-intern-product-development"
+  },
+  {
+   "id": "18544332",
+   "location": "JEFFERSONVILLE, IN, United States",
+   "posted": "2026-12-03T00:00:00.000Z",
+   "title": "Intern Quality",
+   "url": "https://parkercareers.ttcportals.com/jobs/18544332-intern-quality"
   }
  ]
 }
