@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-05T02:11:49.282Z",
- "board_total": 8465,
+ "generated_at": "2026-12-06T06:21:50.069Z",
+ "board_total": 8459,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3262,24 +3262,6 @@
    "title": "Energy Team Technical Project Management Internship"
   },
   {
-   "department": "Vehicle Service",
-   "id": "291182",
-   "location": "Cincinnati, Ohio",
-   "title": "Pathway to START Program (Spring 2027) "
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "291195",
-   "location": "Houston, Texas",
-   "title": "Pathway to START Program (Spring 2027) "
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "291203",
-   "location": "Raleigh, North Carolina",
-   "title": "Pathway to START Program (Spring 2027) "
-  },
-  {
    "department": "Tesla SI",
    "id": "291226",
    "location": "Palo Alto, California",
@@ -3563,26 +3545,8 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "291902",
-   "location": "Glendale, Arizona",
-   "title": "Internship, Service Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "291904",
-   "location": "Tempe, Arizona",
-   "title": "Internship, Service Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "291905",
    "location": "West Palm Beach, Florida",
-   "title": "Internship, Service Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "291906",
-   "location": "Phoenix, Arizona",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
