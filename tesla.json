@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T22:41:49.972Z",
- "board_total": 8422,
+ "generated_at": "2026-12-07T23:21:50.935Z",
+ "board_total": 8417,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2527,12 +2527,6 @@
    "department": "Vehicle Service",
    "id": "289211",
    "location": "Carle Place, New York",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289213",
-   "location": "North Brunswick Township, New Jersey",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
