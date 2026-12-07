@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T21:11:50.116Z",
- "board_total": 8439,
+ "generated_at": "2026-12-07T21:31:49.296Z",
+ "board_total": 8444,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2525,12 +2525,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "289021",
-   "location": "San Bernardino, California",
-   "title": " Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "289027",
    "location": "Temecula, California",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
@@ -2665,12 +2659,6 @@
    "department": "Vehicle Service",
    "id": "289223",
    "location": "Tempe, Arizona",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289224",
-   "location": "Eden Prairie, Minnesota",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
@@ -3733,6 +3721,36 @@
    "department": "Vehicle Service",
    "id": "292274",
    "location": "Fremont, California",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292302",
+   "location": "Mechanicsburg, Pennsylvania",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292303",
+   "location": "Whitehall, Pennsylvania",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292304",
+   "location": "Warminster, Pennsylvania",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292305",
+   "location": "King Of Prussia, Pennsylvania",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292306",
+   "location": "Wilmington, Delaware",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
