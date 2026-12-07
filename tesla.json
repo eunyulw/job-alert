@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T18:01:48.215Z",
- "board_total": 8426,
+ "generated_at": "2026-12-07T20:11:48.901Z",
+ "board_total": 8436,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1702,12 +1702,6 @@
    "title": "Internship, SI Hardware Silicon Validation Engineer, SI Hardware (Winter/Spring 2027)"
   },
   {
-   "department": "Tesla SI",
-   "id": "284822",
-   "location": "Palo Alto, California",
-   "title": "Internship, Robotics Technical Program Manager, Optimus Hardware (Winter/Spring 2027)"
-  },
-  {
    "department": "Energy Engineering",
    "id": "284864",
    "location": "Palo Alto, California",
@@ -3118,6 +3112,12 @@
    "title": "Architecture and Integrated Planning Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
+   "department": "Vehicle Service",
+   "id": "291001",
+   "location": "Chicago, Illinois",
+   "title": "Pathway to START Program (Spring 2027) "
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "291060",
    "location": "Fremont, California",
@@ -3152,6 +3152,30 @@
    "id": "291127",
    "location": "Amsterdam, Noord-holland",
    "title": "Energy Team Technical Project Management Internship"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291182",
+   "location": "Cincinnati, Ohio",
+   "title": "Pathway to START Program (Spring 2027) "
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291195",
+   "location": "Houston, Texas",
+   "title": "Pathway to START Program (Spring 2027) "
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291200",
+   "location": "Seattle, Washington",
+   "title": "Pathway to START Program (Spring 2027) "
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291203",
+   "location": "Raleigh, North Carolina",
+   "title": "Pathway to START Program (Spring 2027) "
   },
   {
    "department": "Tesla SI",
@@ -3644,6 +3668,12 @@
    "id": "292180",
    "location": "Palo Alto, California",
    "title": "Internship, Power Electronics Engineer, Drive Inverter (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292185",
+   "location": "Palo Alto, California",
+   "title": "Internship, Mechanical Design Engineer, Drive Inverter (Summer 2027)"
   },
   {
    "department": "Engineering & Information Technology",
