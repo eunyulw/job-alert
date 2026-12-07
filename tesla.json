@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T21:31:49.296Z",
- "board_total": 8444,
+ "generated_at": "2026-12-07T22:21:48.935Z",
+ "board_total": 8426,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1288,22 +1288,10 @@
    "title": "Internship, Field Quality Engineer, Energy Engineering (Winter/Spring 2027)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "283387",
-   "location": "Palo Alto, California",
-   "title": "Internship, Thermal System Modeling Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "283393",
    "location": "San Jose, California",
    "title": "START Service Technician (Winter 2027) "
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "283396",
-   "location": "Palo Alto, California",
-   "title": "Internship, System Integration & Test Automation Engineer, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Energy Engineering",
@@ -1330,18 +1318,6 @@
    "title": "Optimus Data Analysis Internship"
   },
   {
-   "department": "Energy Engineering",
-   "id": "283620",
-   "location": "Palo Alto, California",
-   "title": "Internship, Thermal Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "283630",
-   "location": "Buffalo, New York",
-   "title": "Internship, Factory Firmware Integration Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
    "department": "Tesla SI",
    "id": "283634",
    "location": "Langley, British Columbia",
@@ -1354,22 +1330,10 @@
    "title": "Internship, Robotics Test Automation Engineer, Optimus (Winter/Spring 2027)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "283672",
-   "location": "Palo Alto, California",
-   "title": "Internship, Electrical Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
    "department": "People",
    "id": "283674",
    "location": "Palo Alto, California",
    "title": "Internship, Technical Program Management, People Products (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "283675",
-   "location": "Palo Alto, California",
-   "title": "Internship, Radio Frequency Engineer, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Energy Engineering",
@@ -1388,12 +1352,6 @@
    "id": "283711",
    "location": "Saint-ouen-sur-seine, Ile-de-france",
    "title": "Stage - Concepteur de projet de recharge / Charging Project Designer, Intern (H/F) - Saint-Ouen"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "283816",
-   "location": "Palo Alto, California",
-   "title": "Internship, System Controls Engineer, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -1439,21 +1397,9 @@
   },
   {
    "department": "Energy Engineering",
-   "id": "284020",
-   "location": "Palo Alto, California",
-   "title": "Internship, Mechanical Design Engineer, Residential Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
    "id": "284026",
    "location": "Palo Alto, California",
    "title": "Internship, System Integration & Test Automation Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "284031",
-   "location": "Palo Alto, California",
-   "title": "Internship, System Test Engineer, Off Board Vehicle Charging, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -1466,12 +1412,6 @@
    "id": "284041",
    "location": "Red Hill, Queensland",
    "title": "Apprentice Vehicle Technician, Red Hill | January 2027 Intake "
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "284126",
-   "location": "Palo Alto, California",
-   "title": "Internship, Reliability Electronics Design Engineer, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Energy Engineering",
@@ -1514,18 +1454,6 @@
    "id": "284278",
    "location": "Palo Alto, California",
    "title": "Internship, Reliability Test Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "284286",
-   "location": "Palo Alto, California",
-   "title": "Internship, Supercharger SIL Test Infrastructure Software Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "284343",
-   "location": "Palo Alto, California",
-   "title": "Internship, Mechanical Design Engineer, Vehicle Power Electronics, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Manufacturing",
@@ -1799,12 +1727,6 @@
   },
   {
    "department": "Energy Engineering",
-   "id": "285054",
-   "location": "Palo Alto, California",
-   "title": "Internship, Thermal Design Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
    "id": "285057",
    "location": "Palo Alto, California",
    "title": "Internship, Thermofluids Analyst Engineer, Energy Engineering (Winter/Spring 2027)"
@@ -1882,18 +1804,6 @@
    "title": "Internship, Data Engineer, Applications Engineering (Winter/Spring 2027)"
   },
   {
-   "department": "Energy Engineering",
-   "id": "285202",
-   "location": "Palo Alto, California",
-   "title": "Internship, Commercial UI Software Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "285203",
-   "location": "Palo Alto, California",
-   "title": "Internship, Mechanical Design Engineer, Energy Infrastructure Power Electronics, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
    "department": "Engineering & Information Technology",
    "id": "285291",
    "location": "Fremont, California",
@@ -1922,12 +1832,6 @@
    "id": "285460",
    "location": "Austin, Texas",
    "title": "Internship, Recruiting Coordinator (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "285508",
-   "location": "Palo Alto, California",
-   "title": "Internship, Distributed Systems Software Engineer, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -2732,12 +2636,6 @@
    "id": "289780",
    "location": "Austin, Texas",
    "title": "Internship, HR Compliance (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "289796",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Operations & Business Support",
