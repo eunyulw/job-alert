@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T17:11:50.147Z",
- "board_total": 8437,
+ "generated_at": "2026-12-07T18:01:48.215Z",
+ "board_total": 8426,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -286,12 +286,6 @@
    "title": "Wastewater Treatment Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
-   "department": "Construction & Facilities",
-   "id": "277799",
-   "location": "Austin, Texas",
-   "title": "Internship, Architecture & Structural Engineer, Infrastructure (Winter/Spring 2027)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "277856",
    "location": "Aalborg",
@@ -500,12 +494,6 @@
    "id": "279112",
    "location": "Bengaluru Urban, Ka",
    "title": "ASIC RTL Design Intern"
-  },
-  {
-   "department": "Manufacturing",
-   "id": "279314",
-   "location": "Sparks, Nevada",
-   "title": "Internship, Instructional Design, Manufacturing (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -1121,12 +1109,6 @@
   },
   {
    "department": "Vehicle Software",
-   "id": "282253",
-   "location": "Palo Alto, California",
-   "title": "Internship, Technical Project Manager, Chassis Controls, Vehicle Software (Winter/Spring 2026)"
-  },
-  {
-   "department": "Vehicle Software",
    "id": "282258",
    "location": "Palo Alto, California",
    "title": "Internship, Integration Engineer, Access Control Systems (Winter/Spring 2027)"
@@ -1264,12 +1246,6 @@
    "title": "Internship, Robotics Physics Modeling Engineer, Model Based Design, Optimus (Winter/Spring 2027)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "283138",
-   "location": "Palo Alto, California",
-   "title": "Internship, Data Engineer, Fleet Analytics (Winter/Spring 2027)"
-  },
-  {
    "department": "Energy Engineering",
    "id": "283156",
    "location": "Palo Alto, California",
@@ -1280,12 +1256,6 @@
    "id": "283200",
    "location": "Mumbai, Mh",
    "title": "Service Trainee"
-  },
-  {
-   "department": "Construction & Facilities",
-   "id": "283214",
-   "location": "Austin, Texas",
-   "title": "Internship, Factory Engineering, Infrastructure (Winter/Spring 2027)"
   },
   {
    "department": "Manufacturing",
@@ -2456,12 +2426,6 @@
    "id": "288975",
    "location": "Saarbrücken",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Saarbrücken"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "288977",
-   "location": "Ottersberg",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Bremen"
   },
   {
    "department": "Vehicle Service",
