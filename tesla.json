@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T16:41:49.371Z",
- "board_total": 8447,
+ "generated_at": "2026-12-07T17:11:50.147Z",
+ "board_total": 8437,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1109,12 +1109,6 @@
   },
   {
    "department": "Vehicle Software",
-   "id": "282241",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Integration Engineer, High Voltage Systems (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
    "id": "282246",
    "location": "Palo Alto, California",
    "title": "Internship, Software Validation Engineer, Vehicle Firmware (Winter/Spring 2027)"
@@ -1228,12 +1222,6 @@
    "title": "Trainee Automotive Mechanic / Service Technician – Park Royal"
   },
   {
-   "department": "Vehicle Software",
-   "id": "282754",
-   "location": "Palo Alto, California",
-   "title": "Technical Program Management Intern, Fleet Operations (Winter/Spring 2027)"
-  },
-  {
    "department": "Engineering & Information Technology",
    "id": "282777",
    "location": "Palo Alto, California",
@@ -1298,12 +1286,6 @@
    "id": "283214",
    "location": "Austin, Texas",
    "title": "Internship, Factory Engineering, Infrastructure (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "283220",
-   "location": "Palo Alto, California",
-   "title": "Internship, Content Integration Engineer, Vehicle Firmware (Winter/Spring 2027)"
   },
   {
    "department": "Manufacturing",
@@ -3073,7 +3055,7 @@
    "department": "Vehicle Service",
    "id": "290881",
    "location": "Burbank, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
