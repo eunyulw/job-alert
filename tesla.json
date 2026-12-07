@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T22:21:48.935Z",
- "board_total": 8426,
+ "generated_at": "2026-12-07T22:41:49.972Z",
+ "board_total": 8422,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3650,6 +3650,12 @@
    "id": "292306",
    "location": "Wilmington, Delaware",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292309",
+   "location": "Palo Alto, California",
+   "title": "Internship, Technical Program Manager, Vehicle Engineering (Summer 2027)"
   },
   {
    "department": "Sales & Customer Support",
