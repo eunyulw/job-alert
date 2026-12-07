@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T20:11:48.901Z",
- "board_total": 8436,
+ "generated_at": "2026-12-07T21:11:50.116Z",
+ "board_total": 8439,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3710,6 +3710,30 @@
    "id": "292211",
    "location": "El Paso, Texas",
    "title": "Internship, Service Technician Trainee (Spring 2026)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292271",
+   "location": "Vallejo, California",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292272",
+   "location": "Dublin, California",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292273",
+   "location": "Santa Rosa, California",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292274",
+   "location": "Fremont, California",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Sales & Customer Support",
