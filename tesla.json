@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T16:21:48.907Z",
- "board_total": 8448,
+ "generated_at": "2026-12-07T16:41:49.371Z",
+ "board_total": 8447,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -500,12 +500,6 @@
    "id": "279112",
    "location": "Bengaluru Urban, Ka",
    "title": "ASIC RTL Design Intern"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "279313",
-   "location": "Fremont, California",
-   "title": "Internship, Industrial Engineer, Manufacturing (Winter/Spring 2027)"
   },
   {
    "department": "Manufacturing",
@@ -1112,12 +1106,6 @@
    "id": "281838",
    "location": "Solihull",
    "title": "Trainee Automotive Mechanic / Service Technician – Solihull"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "282227",
-   "location": "Palo Alto, California",
-   "title": "Internship, Embedded Software Engineer, High Voltage Systems (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -2434,12 +2422,6 @@
    "title": "Service Tooling Engineer Internship"
   },
   {
-   "department": "Vehicle Service",
-   "id": "288804",
-   "location": "Kesselsdorf, Sachsen",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Dresden"
-  },
-  {
    "department": "Engineering & Information Technology",
    "id": "288805",
    "location": "Palo Alto, California",
@@ -3557,8 +3539,26 @@
   },
   {
    "department": "Vehicle Service",
+   "id": "291902",
+   "location": "Glendale, Arizona",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291904",
+   "location": "Tempe, Arizona",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
    "id": "291905",
    "location": "West Palm Beach, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291906",
+   "location": "Phoenix, Arizona",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
