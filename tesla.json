@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-07T02:41:48.600Z",
- "board_total": 8458,
+ "generated_at": "2026-12-07T16:21:48.907Z",
+ "board_total": 8448,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1145,12 +1145,6 @@
   },
   {
    "department": "Vehicle Software",
-   "id": "282255",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, Torque Path & Chassis Controls (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
    "id": "282258",
    "location": "Palo Alto, California",
    "title": "Internship, Integration Engineer, Access Control Systems (Winter/Spring 2027)"
@@ -2272,12 +2266,6 @@
    "title": "Internship, Product Management, Megapack Services (Winter/Spring 2027)"
   },
   {
-   "department": "Construction & Facilities",
-   "id": "287458",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Controls Design Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
    "department": "Engineering & Information Technology",
    "id": "287480",
    "location": "East Attica Regional Unit",
@@ -2288,12 +2276,6 @@
    "id": "287481",
    "location": "East Attica Regional Unit",
    "title": "Optimus Motor Design Internship"
-  },
-  {
-   "department": "Environmental, Health, Safety & Security",
-   "id": "287488",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Plant Environmental Control Engineering Internship, Battery Pack & Drive Unit (m/f/d) – Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Engineering & Information Technology",
@@ -2489,12 +2471,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "288969",
-   "location": "Düsseldorf, Nrw",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Düsseldorf"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "288971",
    "location": "Mannheim",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Mannheim"
@@ -2588,6 +2564,12 @@
    "id": "289001",
    "location": "Freiburg Im Breisgau",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Freiburg"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "289003",
+   "location": "Heilbronn, Baden-wuerttemberg",
+   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Heilbronn"
   },
   {
    "department": "Vehicle Service",
@@ -2792,12 +2774,6 @@
    "id": "289434",
    "location": "Berlin, Be",
    "title": "Exterior & Lighting Engineering Internship (m/w/d)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "289458",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Tesla SI",
@@ -3268,6 +3244,12 @@
    "title": " Internship, Design & Materials Engineering, Cell Engineering (Winter/Spring 2027)"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "291430",
+   "location": "Berlin, Be",
+   "title": "Internship Mechanical Design Engineer - Battery Structures (m/w/d)"
+  },
+  {
    "department": "Construction & Facilities",
    "id": "291442",
    "location": "Grünheide (mark), Brandenburg",
@@ -3278,6 +3260,12 @@
    "id": "291443",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Public Policy Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291447",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Data Analytics Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Construction & Facilities",
@@ -3335,6 +3323,12 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "291562",
+   "location": "Palo Alto, California",
+   "title": "Internship, Mechanical Design Engineer, Battery Engineering (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "291564",
    "location": "Palo Alto, California",
    "title": "Internship, Analysis Engineer, Battery Engineering (Summer 2027)"
@@ -3347,9 +3341,21 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "291574",
+   "location": "Palo Alto, California",
+   "title": "Internship, Technical Program Manager, Battery Engineering (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "291578",
    "location": "Louisville, Colorado",
    "title": "Internship, Cell Materials Engineer, Cell Engineering (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291579",
+   "location": "Palo Alto, California",
+   "title": "Internship, Technical Program Manager, Drive Unit (Summer 2027) "
   },
   {
    "department": "Engineering & Information Technology",
@@ -3362,6 +3368,18 @@
    "id": "291586",
    "location": "Palo Alto, California",
    "title": "Internship, Electrical Design Engineer, Battery Electronics (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291595",
+   "location": "Sparks, Nevada",
+   "title": "Internship, Reliability Engineer, Cell Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291597",
+   "location": "Fremont, California",
+   "title": "Internship, Mechanical Design Engineer, Occupant Safety & Restraints (Summer 2027) "
   },
   {
    "department": "Engineering & Information Technology",
@@ -3485,6 +3503,12 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "291745",
+   "location": "Fremont, California",
+   "title": "Internship, Mechanical Design Engineer, Airbag & Steering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "291767",
    "location": "Palo Alto, California",
    "title": "Internship, CAE Engineer, Drive Systems (Summer 2027) "
@@ -3580,6 +3604,12 @@
    "title": "Internship, Aftersales Data & Systems"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "291965",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Technical Program Management Praktikum, New Product Introduction Vehicle (m/w/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
    "department": "Manufacturing",
    "id": "291969",
    "location": "Reutlingen, Baden-württemberg",
@@ -3646,6 +3676,12 @@
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
+   "department": "Vehicle Service",
+   "id": "292125",
+   "location": "Providence, Rhode Island",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
    "department": "Construction & Facilities",
    "id": "292169",
    "location": "Grünheide (mark), Brandenburg",
@@ -3698,6 +3734,12 @@
    "id": "292211",
    "location": "El Paso, Texas",
    "title": "Internship, Service Technician Trainee (Spring 2026)"
+  },
+  {
+   "department": "Sales & Customer Support",
+   "id": "292313",
+   "location": "Alexandria, New South Wales",
+   "title": "Cadet Tesla Advisor (Entry-Level), Sydney"
   }
  ]
 }
