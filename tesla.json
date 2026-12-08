@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T18:21:49.880Z",
- "board_total": 8423,
+ "generated_at": "2026-12-08T18:41:49.724Z",
+ "board_total": 8422,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2726,12 +2726,6 @@
    "id": "290546",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Operations & Business Support",
-   "id": "290548",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Ausbildung Industriekaufleute (m/w/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "People",
