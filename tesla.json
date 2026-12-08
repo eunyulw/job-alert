@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T18:41:49.724Z",
- "board_total": 8422,
+ "generated_at": "2026-12-08T19:21:49.466Z",
+ "board_total": 8419,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2030,12 +2030,6 @@
    "id": "287202",
    "location": "Duiven, Gelderland",
    "title": "Service Technician Apprenticeship – Arnhem - Duiven"
-  },
-  {
-   "department": "People",
-   "id": "287285",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "HR Data Analytics - Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Engineering & Information Technology",
