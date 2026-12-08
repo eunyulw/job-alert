@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T01:01:48.518Z",
- "board_total": 8408,
+ "generated_at": "2026-12-08T10:31:48.787Z",
+ "board_total": 8406,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2164,12 +2164,6 @@
    "title": "Apprentice Vehicle Technician, Alexandria | January 2027 Intake "
   },
   {
-   "department": "Vehicle Service",
-   "id": "287992",
-   "location": "Chatswood, New South Wales",
-   "title": "Apprentice Vehicle Technician, Chatswood | January 2027 Intake "
-  },
-  {
    "department": "People",
    "id": "288030",
    "location": "Grünheide (mark), Brandenburg",
@@ -2702,6 +2696,12 @@
    "id": "290306",
    "location": "Freiburg Im Breisgau",
    "title": "Controls Engineering Internship – Power Electronics (m/f/d)"
+  },
+  {
+   "department": "Energy Engineering",
+   "id": "290307",
+   "location": "Freiburg Im Breisgau",
+   "title": "Firmware Engineering Internship – Power Electronics (m/f/d)"
   },
   {
    "department": "Tesla SI",
