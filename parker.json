@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-06T03:41:57.882Z",
- "declared_total": 105,
+ "generated_at": "2026-12-08T07:32:00.142Z",
+ "declared_total": 103,
  "jobs": [
   {
    "id": "17350209",
@@ -28,7 +28,7 @@
   {
    "id": "17984974",
    "location": "Cleveland, OH, United States",
-   "posted": "2026-08-24T00:00:00.000Z",
+   "posted": "2026-12-07T00:00:00.000Z",
    "title": "EHS LDA",
    "url": "https://parkercareers.ttcportals.com/jobs/17984974-ehs-lda"
   },
@@ -80,13 +80,6 @@
    "posted": "2026-09-24T00:00:00.000Z",
    "title": "Corporate Supply Chain Intern (Year-Round)",
    "url": "https://parkercareers.ttcportals.com/jobs/18117887-corporate-supply-chain-intern-year-round"
-  },
-  {
-   "id": "18172532",
-   "location": "DEVENS, MA, United States",
-   "posted": "2026-12-03T00:00:00.000Z",
-   "title": "Intern Lean Operations",
-   "url": "https://parkercareers.ttcportals.com/jobs/18172532-intern-lean-operations"
   },
   {
    "id": "18215253",
@@ -157,13 +150,6 @@
    "posted": "2026-09-23T00:00:00.000Z",
    "title": "Associate Quality Engineer",
    "url": "https://parkercareers.ttcportals.com/jobs/18273164-associate-quality-engineer"
-  },
-  {
-   "id": "18276666",
-   "location": "CLEVELAND, OH, United States",
-   "posted": "2026-10-02T00:00:00.000Z",
-   "title": "Corporate HR Intern (Year-Round)",
-   "url": "https://parkercareers.ttcportals.com/jobs/18276666-corporate-hr-intern-year-round"
   },
   {
    "id": "18277105",
@@ -311,13 +297,6 @@
    "posted": "2026-10-30T00:00:00.000Z",
    "title": "Manufacturing Engineering Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18428609-manufacturing-engineering-intern"
-  },
-  {
-   "id": "18428871",
-   "location": "MONCKS CORNER, SC, United States",
-   "posted": "2026-10-30T00:00:00.000Z",
-   "title": "Environmental, Health, & Safety Intern",
-   "url": "https://parkercareers.ttcportals.com/jobs/18428871-environmental-health-and-safety-intern"
   },
   {
    "id": "18431496",
@@ -738,6 +717,13 @@
    "posted": "2026-12-03T00:00:00.000Z",
    "title": "Intern Quality",
    "url": "https://parkercareers.ttcportals.com/jobs/18544332-intern-quality"
+  },
+  {
+   "id": "18554357",
+   "location": "GLENDALE, AZ, United States",
+   "posted": "2026-12-07T00:00:00.000Z",
+   "title": "Manufacturing Engineer Internship",
+   "url": "https://parkercareers.ttcportals.com/jobs/18554357-manufacturing-engineer-internship"
   }
  ]
 }
