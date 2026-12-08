@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T10:31:48.787Z",
- "board_total": 8406,
+ "generated_at": "2026-12-08T17:21:50.126Z",
+ "board_total": 8407,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -250,12 +250,6 @@
    "title": "Ausbildung Industriemechanik (m/w/d) "
   },
   {
-   "department": "Operations & Business Support",
-   "id": "277251",
-   "location": "Prüm, Rhineland-palatinate",
-   "title": "Ausbildung Fachkraft für Lagerlogistik (m/w/d)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "277713",
    "location": "Oakleigh South",
@@ -476,6 +470,12 @@
    "id": "278666",
    "location": "Prüm, Rhineland-palatinate",
    "title": " Ausbildungsintegriertes duales Studium Elektrotechnik, Schwerpunkt Automatisierungstechnik (m/w/d)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "278803",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Supply Chain",
@@ -704,6 +704,12 @@
    "id": "281027",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Schülerpraktikum im September 2027 (m/w/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "281033",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Systems & Data Engineering Internship, Intralogistics (m/w/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Vehicle Software",
@@ -1118,12 +1124,6 @@
    "id": "282264",
    "location": "Palo Alto, California",
    "title": "Internship, Thermal Controls Engineer, Vehicle Controls (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "282265",
-   "location": "Palo Alto, California",
-   "title": "Internship, Vehicle Dynamics Controls Engineer, Vehicle Controls (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -2120,12 +2120,6 @@
    "id": "287750",
    "location": "Grünheide (mark), Brandenburg",
    "title": "QC Electrical Internship (m/w/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Construction & Facilities",
-   "id": "287753",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Intern Quality Coordinator (m/w/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Construction & Facilities",
@@ -3440,6 +3434,12 @@
    "id": "291969",
    "location": "Reutlingen, Baden-württemberg",
    "title": "Abschlussarbeit (Bachelor/Master) – Zerspanung & Digitalisierung (m/w/d)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291975",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Mechanical Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Vehicle Service",
