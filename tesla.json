@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T21:31:45.983Z",
- "board_total": 8420,
+ "generated_at": "2026-12-08T22:11:49.620Z",
+ "board_total": 8424,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1196,6 +1196,12 @@
    "id": "282649",
    "location": "London",
    "title": "Trainee Automotive Mechanic / Service Technician – Park Royal"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "282774",
+   "location": "Fremont, California",
+   "title": "Internship, Software Engineer, IT Apps (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
