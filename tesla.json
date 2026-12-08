@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T23:01:52.548Z",
- "board_total": 8423,
+ "generated_at": "2026-12-08T23:11:50.780Z",
+ "board_total": 8445,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3334,6 +3334,18 @@
    "title": "Internship, Safety Engineer, Product Safety Engineering (Summer 2027)"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "291784",
+   "location": "Hawthorne, California",
+   "title": "Internship, Aerodynamics Engineering, New Programs Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291785",
+   "location": "Fremont, California",
+   "title": "Internship, Firmware Engineer, New Programs Engineering (Summer 2027)"
+  },
+  {
    "department": "Construction & Facilities",
    "id": "291800",
    "location": "Grünheide (mark), Brandenburg",
@@ -3650,6 +3662,42 @@
    "id": "292388",
    "location": "Palo Alto, California",
    "title": "Internship, Product Support Engineer, Service Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292501",
+   "location": "Palo Alto, California",
+   "title": "Internship, Vehicle Performance Modeling, New Programs Engineering (Summer 2027)"
+  },
+  {
+   "department": "Design",
+   "id": "292505",
+   "location": "Hawthorne, California",
+   "title": "Internship, Designer, Visualization, Design Studio (Summer 2027)"
+  },
+  {
+   "department": "Design",
+   "id": "292506",
+   "location": "Hawthorne, California",
+   "title": "Internship, Digital Content, Design Studio (Summer 2027)"
+  },
+  {
+   "department": "Design",
+   "id": "292507",
+   "location": "Fremont, California",
+   "title": "Internship, Automotive Photographer & Retoucher, Design Studio (Winter/Spring 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292510",
+   "location": "Palo Alto, California",
+   "title": "Internship, Mechanical Design Engineer, Structures, Drive Systems (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "292511",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Automated Diagnostics Intern (Summer 2027)"
   }
  ]
 }
