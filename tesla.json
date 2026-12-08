@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T23:11:50.780Z",
- "board_total": 8445,
+ "generated_at": "2026-12-08T23:31:54.406Z",
+ "board_total": 8460,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1712,12 +1712,6 @@
    "id": "285076",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, SI Hardware Infrastructure (Winter/Spring 2027) "
-  },
-  {
-   "department": "Tesla SI",
-   "id": "285084",
-   "location": "Palo Alto, California",
-   "title": "Internship, Embedded Software Engineer, Silicon Development (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
