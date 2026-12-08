@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T17:21:50.126Z",
- "board_total": 8407,
+ "generated_at": "2026-12-08T18:21:49.880Z",
+ "board_total": 8423,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2032,12 +2032,6 @@
    "title": "Service Technician Apprenticeship – Arnhem - Duiven"
   },
   {
-   "department": "Finance",
-   "id": "287224",
-   "location": "Hayward, California",
-   "title": "Internship, Global Trade (Winter/Spring 2027)"
-  },
-  {
    "department": "People",
    "id": "287285",
    "location": "Grünheide (mark), Brandenburg",
@@ -3131,6 +3125,12 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "291563",
+   "location": "Palo Alto, California",
+   "title": " Internship, Audio Electronic Design Engineer, Vehicle Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "291564",
    "location": "Palo Alto, California",
    "title": "Internship, Analysis Engineer, Battery Engineering (Summer 2027)"
@@ -3143,9 +3143,21 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "291573",
+   "location": "Palo Alto, California",
+   "title": " Internship, Systems Architecture Engineer, LV Architecture (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "291574",
    "location": "Palo Alto, California",
    "title": "Internship, Technical Program Manager, Battery Engineering (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291577",
+   "location": "Palo Alto, California",
+   "title": "Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027)   "
   },
   {
    "department": "Engineering & Information Technology",
@@ -3206,6 +3218,12 @@
    "id": "291608",
    "location": "Palo Alto, California",
    "title": "Internship, Mechanical Design Engineer, High Voltage Distribution (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "291611",
+   "location": "Palo Alto, California",
+   "title": "Internship, Mechanical Design Engineer, Integration, Dimensional Analysis & Craftsmanship, Vehicle Engineering (Summer 2027)"
   },
   {
    "department": "Design",
