@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T20:21:53.626Z",
- "board_total": 8427,
+ "generated_at": "2026-12-08T21:31:45.983Z",
+ "board_total": 8420,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -650,12 +650,6 @@
    "id": "280290",
    "location": "Fremont, California",
    "title": "Internship, Technical Program Manager, Cell Manufacturing (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280389",
-   "location": "Markham, Ontario",
-   "title": " Internship, Mechanical Engineer, Cell Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
