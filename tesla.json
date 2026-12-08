@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T19:21:49.466Z",
- "board_total": 8419,
+ "generated_at": "2026-12-08T20:21:53.626Z",
+ "board_total": 8427,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3638,6 +3638,12 @@
    "id": "292313",
    "location": "Alexandria, New South Wales",
    "title": "Cadet Tesla Advisor (Entry-Level), Sydney"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "292388",
+   "location": "Palo Alto, California",
+   "title": "Internship, Product Support Engineer, Service Engineering (Summer 2027)"
   }
  ]
 }
