@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-08T07:32:00.142Z",
+ "generated_at": "2026-12-08T17:43:23.284Z",
  "declared_total": 103,
  "jobs": [
   {
@@ -406,7 +406,7 @@
   {
    "id": "18469149",
    "location": "MENTOR, OH, United States",
-   "posted": "2026-11-10T00:00:00.000Z",
+   "posted": "2026-12-08T00:00:00.000Z",
    "title": "Summer Engineering Internship (Multiple Functional Tracks) - Summer 2027",
    "url": "https://parkercareers.ttcportals.com/jobs/18469149-summer-engineering-internship-multiple-functional-tracks-summer-2027"
   },
@@ -651,7 +651,7 @@
   {
    "id": "18528964",
    "location": "IRVINE, CA, United States",
-   "posted": "2026-12-02T00:00:00.000Z",
+   "posted": "2026-12-08T00:00:00.000Z",
    "title": "Quality Intern - Military Flight Controls Division: Irvine, CA",
    "url": "https://parkercareers.ttcportals.com/jobs/18528964-quality-intern-military-flight-controls-division-irvine-ca"
   },
