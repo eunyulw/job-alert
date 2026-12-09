@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T16:31:48.846Z",
- "board_total": 8462,
+ "generated_at": "2026-12-09T18:32:55.111Z",
+ "board_total": 8480,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -614,18 +614,6 @@
    "id": "280192",
    "location": "Fremont, California",
    "title": " Internship, Chemical Engineer, Cell Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280285",
-   "location": "Austin, Texas",
-   "title": "Internship, Controls & Software Automation Engineer, Cell Manufacturing (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280286",
-   "location": "Austin, Texas",
-   "title": "Internship, Engineer, Cell Manufacturing (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -3644,6 +3632,60 @@
    "id": "292511",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, Automated Diagnostics Intern (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292535",
+   "location": "Ann Arbor, Michigan",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292536",
+   "location": "West Bloomfield Township, Michigan",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292538",
+   "location": "Grand Rapids, Michigan",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292540",
+   "location": "Golden Valley, Minnesota",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292542",
+   "location": "Lake Elmo, Minnesota",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292543",
+   "location": "Milwaukee, Wisconsin",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292544",
+   "location": "Madison, Wisconsin",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292545",
+   "location": "Salem, Oregon",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292546",
+   "location": "Vancouver, Washington",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
