@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T23:31:54.406Z",
- "board_total": 8460,
+ "generated_at": "2026-12-09T16:01:49.918Z",
+ "board_total": 8466,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1828,12 +1828,6 @@
    "title": "Lehrstelle als Kraftfahrzeugtechniker inkl. Hochvolttechnik (m/w/d) - Dornbirn"
   },
   {
-   "department": "Vehicle Service",
-   "id": "285723",
-   "location": "Hengelo",
-   "title": "Service Technician Apprenticeship – Hengelo"
-  },
-  {
    "department": "Vehicle Software",
    "id": "285777",
    "location": "Palo Alto, California",
@@ -2015,12 +2009,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "287201",
-   "location": "Roermond",
-   "title": "Service Technician Apprenticeship - Roermond"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "287202",
    "location": "Duiven, Gelderland",
    "title": "Service Technician Apprenticeship – Arnhem - Duiven"
@@ -2084,12 +2072,6 @@
    "id": "287709",
    "location": "Melbourne, Vic",
    "title": "Industrial Product Engineering Intern, Megapack, Energy"
-  },
-  {
-   "department": "Supply Chain",
-   "id": "287724",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Inbound Transports Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Energy - Solar & Storage",
@@ -2618,12 +2600,6 @@
    "id": "289978",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Production Planning & Control Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Construction & Facilities",
-   "id": "289986",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Engineering Operations & Process Support Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Operations & Business Support",
@@ -3520,12 +3496,6 @@
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
-   "department": "Construction & Facilities",
-   "id": "292169",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Controls Design Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
    "department": "Vehicle Software",
    "id": "292179",
    "location": "Palo Alto, California",
@@ -3692,6 +3662,18 @@
    "id": "292511",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, Automated Diagnostics Intern (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292547",
+   "location": "Sarasota, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292548",
+   "location": "Tampa, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   }
  ]
 }
