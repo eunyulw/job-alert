@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T20:01:48.811Z",
- "board_total": 8470,
+ "generated_at": "2026-12-09T20:31:49.082Z",
+ "board_total": 8467,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -614,12 +614,6 @@
    "id": "280192",
    "location": "Fremont, California",
    "title": " Internship, Chemical Engineer, Cell Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280288",
-   "location": "Hutto, Texas",
-   "title": " Internship, Materials Engineer, Cell Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
