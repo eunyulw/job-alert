@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T18:32:55.111Z",
- "board_total": 8480,
+ "generated_at": "2026-12-09T20:01:48.811Z",
+ "board_total": 8470,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3697,6 +3697,18 @@
    "department": "Vehicle Service",
    "id": "292548",
    "location": "Tampa, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292549",
+   "location": "Wesley Chapel, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292550",
+   "location": "Saint Petersburg, Florida",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   }
  ]
