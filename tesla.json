@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T16:21:49.458Z",
+ "generated_at": "2026-12-09T16:31:48.846Z",
  "board_total": 8462,
  "internships": [
   {
@@ -3320,12 +3320,6 @@
    "id": "291829",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Dual Master Business Administration and Engineering, Specialization in Automotive Management (M.Eng.) (m/w/d) – Gigafactory Berlin Brandenburg  "
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "291830",
-   "location": "Austin, Texas",
-   "title": "Internship, Software Engineer, Robotaxi (Summer 2027) "
   },
   {
    "department": "Vehicle Service",
