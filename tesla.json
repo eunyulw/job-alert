@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T16:01:49.918Z",
- "board_total": 8466,
+ "generated_at": "2026-12-09T16:21:49.458Z",
+ "board_total": 8462,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -470,12 +470,6 @@
    "id": "278666",
    "location": "Prüm, Rhineland-palatinate",
    "title": " Ausbildungsintegriertes duales Studium Elektrotechnik, Schwerpunkt Automatisierungstechnik (m/w/d)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "278803",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Supply Chain",
@@ -2234,12 +2228,6 @@
    "id": "288971",
    "location": "Mannheim",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Mannheim"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "288972",
-   "location": "Frankfurt Am Main",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Frankfurt"
   },
   {
    "department": "Vehicle Service",
