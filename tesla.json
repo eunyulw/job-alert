@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T20:31:49.082Z",
+ "generated_at": "2026-12-09T21:40:44.478Z",
  "board_total": 8467,
  "internships": [
   {
@@ -608,36 +608,6 @@
    "id": "279877",
    "location": "Berlin",
    "title": "Real Estate Internship (m/w/d)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280192",
-   "location": "Fremont, California",
-   "title": " Internship, Chemical Engineer, Cell Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280289",
-   "location": "Fremont, California",
-   "title": " Internship, Mechanical Engineer, Cell Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280290",
-   "location": "Fremont, California",
-   "title": "Internship, Technical Program Manager, Cell Manufacturing (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280392",
-   "location": "San Diego, California",
-   "title": " Internship, Electrical Engineer, Cell Manufacturing (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "280393",
-   "location": "Richmond Hill, Ontario",
-   "title": " Internship, Mechanical Design Engineer, Cell Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -2963,12 +2933,6 @@
   },
   {
    "department": "Engineering & Information Technology",
-   "id": "291292",
-   "location": "Palo Alto, California",
-   "title": " Internship, Design & Materials Engineering, Cell Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
    "id": "291430",
    "location": "Berlin, Be",
    "title": "Internship Mechanical Design Engineer - Battery Structures (m/w/d)"
@@ -3593,6 +3557,12 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "292482",
+   "location": "Fremont, California",
+   "title": "Internship, Electromagnetic Compatibility (EMC) Engineer, Electronic Devices, Vehicle Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "292501",
    "location": "Palo Alto, California",
    "title": "Internship, Vehicle Performance Modeling, New Programs Engineering (Summer 2027)"
@@ -3704,6 +3674,12 @@
    "id": "292550",
    "location": "Saint Petersburg, Florida",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292617",
+   "location": "Palo Alto, California",
+   "title": "Internship, Cell Engineer, Cell Development (Summer 2027)"
   }
  ]
 }
