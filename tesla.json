@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T03:11:49.229Z",
- "board_total": 8462,
+ "generated_at": "2026-12-10T16:41:52.317Z",
+ "board_total": 8433,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -80,12 +80,6 @@
    "id": "263119",
    "location": "Tromso",
    "title": "Service Technician Apprentice - Bodø"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "263950",
-   "location": "Cyberjaya, Selangor",
-   "title": "Service Apprentice"
   },
   {
    "department": "People",
@@ -248,6 +242,12 @@
    "id": "277249",
    "location": "Prüm, Rhineland-palatinate",
    "title": "Ausbildung Industriemechanik (m/w/d) "
+  },
+  {
+   "department": "Manufacturing",
+   "id": "277253",
+   "location": "Neutraubling, Bavaria",
+   "title": " Ausbildung Elektronik für Betriebstechnik (m/w/d)"
   },
   {
    "department": "Vehicle Service",
@@ -512,12 +512,6 @@
    "id": "279586",
    "location": "Grünheide (mark), Brandenburg",
    "title": "HR Business Partner Werkstudent (m/w/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "279687",
-   "location": "Cyberjaya, Selangor",
-   "title": "Service Apprentice"
   },
   {
    "department": "Engineering & Information Technology",
@@ -1768,6 +1762,12 @@
    "title": "Lehrstelle als Kraftfahrzeugtechniker inkl. Hochvolttechnik (m/w/d) - Dornbirn"
   },
   {
+   "department": "Vehicle Service",
+   "id": "285723",
+   "location": "Hengelo",
+   "title": "Service Technician Apprenticeship – Hengelo"
+  },
+  {
    "department": "Vehicle Software",
    "id": "285777",
    "location": "Palo Alto, California",
@@ -2002,12 +2002,6 @@
    "title": "Optimus Motor Design Internship"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "287597",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Industrial Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
    "department": "Energy Engineering",
    "id": "287709",
    "location": "Melbourne, Vic",
@@ -2186,24 +2180,6 @@
    "id": "288975",
    "location": "Saarbrücken",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Saarbrücken"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "288979",
-   "location": "Gettorf",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Kiel"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "288981",
-   "location": "Bielefeld, Nrw",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Bielefeld"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "288983",
-   "location": "Hannover",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Hannover"
   },
   {
    "department": "Vehicle Service",
@@ -2434,6 +2410,12 @@
    "title": "Exterior & Lighting Engineering Internship (m/w/d)"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "289458",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
    "department": "Tesla SI",
    "id": "289478",
    "location": "Palo Alto, California",
@@ -2554,6 +2536,12 @@
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
+   "department": "Manufacturing",
+   "id": "290211",
+   "location": "Stafford, Texas",
+   "title": "Spring 2027, Manufacturing Development Program, Houston City College "
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "290283",
    "location": "Neutraubling, Bavaria",
@@ -2623,25 +2611,25 @@
    "department": "Vehicle Service",
    "id": "290597",
    "location": "Upland, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290598",
    "location": "Montebello, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290599",
    "location": "West Covina, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290601",
    "location": "Riverside, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Construction & Facilities",
@@ -3187,7 +3175,7 @@
    "department": "Engineering & Information Technology",
    "id": "291668",
    "location": "East Attica Regional Unit",
-   "title": "Robitcs Simulation Internship"
+   "title": "Robotics Physics Simulation Internship"
   },
   {
    "department": "Engineering & Information Technology",
@@ -3457,31 +3445,31 @@
    "department": "Vehicle Service",
    "id": "292200",
    "location": "Austin, Texas",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "292203",
    "location": "San Antonio, Texas",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "292206",
    "location": "Austin, Texas",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "292210",
    "location": "Austin, Texas",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "292211",
    "location": "El Paso, Texas",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -3680,6 +3668,18 @@
    "id": "292550",
    "location": "Saint Petersburg, Florida",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292573",
+   "location": "Den Haag",
+   "title": "Service Technician Apprenticeship - Den Haag"
+  },
+  {
+   "department": "Operations & Business Support",
+   "id": "292591",
+   "location": "Prüm, Rhineland-palatinate",
+   "title": "Werkstudent Fertigung (m/w/d)"
   },
   {
    "department": "Engineering & Information Technology",
