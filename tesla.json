@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T21:40:44.478Z",
- "board_total": 8467,
+ "generated_at": "2026-12-10T03:11:49.229Z",
+ "board_total": 8462,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1288,12 +1288,6 @@
    "title": "Stage - Concepteur de projet de recharge / Charging Project Designer, Intern (H/F) - Saint-Ouen"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "283824",
-   "location": "Fremont, California",
-   "title": " Internship, Mechanical Engineer, Cell Engineering (Winter/Spring 2027)"
-  },
-  {
    "department": "Energy - Solar & Storage",
    "id": "283841",
    "location": "Palo Alto, California",
@@ -2333,12 +2327,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "289089",
-   "location": "Raleigh, North Carolina",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "289090",
    "location": "Dallas, Texas",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
@@ -2395,12 +2383,6 @@
    "department": "Vehicle Service",
    "id": "289211",
    "location": "Carle Place, New York",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289215",
-   "location": "Denver, Colorado",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
@@ -2933,6 +2915,12 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "291372",
+   "location": "Athens",
+   "title": "Software Engineering Internship - Motor and Robotic Actuator Design"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "291430",
    "location": "Berlin, Be",
    "title": "Internship Mechanical Design Engineer - Battery Structures (m/w/d)"
@@ -3197,6 +3185,12 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "291668",
+   "location": "East Attica Regional Unit",
+   "title": "Robitcs Simulation Internship"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "291706",
    "location": "Palo Alto, California",
    "title": "Internship, Manufacturing Test Engineering, Software (Summer 2027)"
@@ -3418,6 +3412,18 @@
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
+   "department": "Supply Chain",
+   "id": "292122",
+   "location": "Fremont, California",
+   "title": "Internship, Supply Chain (Summer 2027)"
+  },
+  {
+   "department": "Supply Chain",
+   "id": "292124",
+   "location": "Fremont, California",
+   "title": "Internship, Engineering, Supply Chain (Summer 2027)"
+  },
+  {
    "department": "Vehicle Service",
    "id": "292125",
    "location": "Providence, Rhode Island",
@@ -3559,7 +3565,7 @@
    "department": "Engineering & Information Technology",
    "id": "292482",
    "location": "Fremont, California",
-   "title": "Internship, Electromagnetic Compatibility (EMC) Engineer, Electronic Devices, Vehicle Engineering (Summer 2027)"
+   "title": "Internship, Electromagnetic Compatibility Engineer, Electronic Devices, Vehicle Engineering (Summer 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -3583,7 +3589,7 @@
    "department": "Design",
    "id": "292507",
    "location": "Fremont, California",
-   "title": "Internship, Automotive Photographer & Retoucher, Design Studio (Winter/Spring 2027)"
+   "title": "Internship, Automotive Photographer & Retoucher, Design Studio (Summer 2027)"
   },
   {
    "department": "Engineering & Information Technology",
