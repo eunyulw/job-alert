@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T17:21:52.456Z",
- "board_total": 8456,
+ "generated_at": "2026-12-10T20:21:51.140Z",
+ "board_total": 8475,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2036,12 +2036,6 @@
    "id": "287883",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Mechanical Design HVAC/Plumbing Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "287928",
-   "location": "Sunnyvale, California",
-   "title": "Engineering Technician Program Trainee "
   },
   {
    "department": "Vehicle Service",
