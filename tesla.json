@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T20:21:51.140Z",
- "board_total": 8475,
+ "generated_at": "2026-12-10T21:51:48.582Z",
+ "board_total": 8468,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1058,12 +1058,6 @@
    "id": "282266",
    "location": "Palo Alto, California",
    "title": "Internship, Motor Controls Engineer, Vehicle Controls (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "282282",
-   "location": "Austin, Texas",
-   "title": "Internship, Mechanical Engineer, Global Body Repair Business & Technical Operations (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
