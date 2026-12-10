@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T16:41:52.317Z",
- "board_total": 8433,
+ "generated_at": "2026-12-10T17:21:52.456Z",
+ "board_total": 8456,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -344,12 +344,6 @@
    "id": "278482",
    "location": "Neutraubling, Bavaria",
    "title": "Ausbildung Mechatronik (m/w/d)"
-  },
-  {
-   "department": "Manufacturing",
-   "id": "278489",
-   "location": "Neutraubling, Bavaria",
-   "title": "Ausbildung Zerspanungsmechanik (m/w/d)"
   },
   {
    "department": "Manufacturing",
@@ -3250,6 +3244,12 @@
    "title": "Dual Master Business Administration and Engineering, Specialization in Automotive Management (M.Eng.) (m/w/d) – Gigafactory Berlin Brandenburg  "
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "291830",
+   "location": "Austin, Texas",
+   "title": "Internship, Software Engineer, Robotaxi (Summer 2027) "
+  },
+  {
    "department": "Vehicle Service",
    "id": "291896",
    "location": "Pensacola, Florida",
@@ -3686,6 +3686,24 @@
    "id": "292617",
    "location": "Palo Alto, California",
    "title": "Internship, Cell Engineer, Cell Development (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "292625",
+   "location": "Palo Alto, California",
+   "title": "Technical Program Management Intern, Fleet Operations (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292644",
+   "location": "Richmond Hill, Ontario",
+   "title": " Internship, Mechanical Design Engineer, Cell Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292647",
+   "location": "Markham, Ontario",
+   "title": "Internship, Material Planning, Cell Manufacturing (Summer 2027) "
   }
  ]
 }
