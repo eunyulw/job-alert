@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T22:41:50.593Z",
- "board_total": 8534,
+ "generated_at": "2026-12-11T23:11:50.223Z",
+ "board_total": 8530,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1648,18 +1648,6 @@
    "title": "Internship, People Content, Writer & Coordinator (Winter/Spring 2027)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "285179",
-   "location": "Fremont, California",
-   "title": "Internship, Data Engineer, Applications Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "285291",
-   "location": "Fremont, California",
-   "title": "Internship, Data Engineer, Data Engineering & Business Intelligence (Winter/Spring2027)"
-  },
-  {
    "department": "Vehicle Software",
    "id": "285317",
    "location": "Palo Alto, California",
@@ -2767,12 +2755,6 @@
    "department": "Vehicle Service",
    "id": "291182",
    "location": "Cincinnati, Ohio",
-   "title": "Pathway to START Program (Spring 2027) "
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "291195",
-   "location": "Houston, Texas",
    "title": "Pathway to START Program (Spring 2027) "
   },
   {
