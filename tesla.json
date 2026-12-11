@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T17:11:50.943Z",
- "board_total": 8511,
+ "generated_at": "2026-12-11T17:31:49.712Z",
+ "board_total": 8514,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1646,12 +1646,6 @@
    "id": "285144",
    "location": "Austin, Texas",
    "title": "Internship, People Content, Writer & Coordinator (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "285153",
-   "location": "Palo Alto, California",
-   "title": "Internship, Embedded Software Engineer, Vehicle Suspension (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
