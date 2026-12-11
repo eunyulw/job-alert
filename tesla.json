@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T17:31:49.712Z",
- "board_total": 8514,
+ "generated_at": "2026-12-11T17:51:49.157Z",
+ "board_total": 8513,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1844,12 +1844,6 @@
    "id": "286768",
    "location": "Amsterdam, Noord-holland",
    "title": "Power Systems Modeling Internship"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "286900",
-   "location": "Verona",
-   "title": "Service Technician Traineeship - Verona"
   },
   {
    "department": "Vehicle Service",
