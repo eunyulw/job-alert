@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T05:01:49.275Z",
- "board_total": 8470,
+ "generated_at": "2026-12-11T12:21:49.011Z",
+ "board_total": 8478,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -344,6 +344,12 @@
    "id": "278482",
    "location": "Neutraubling, Bavaria",
    "title": "Ausbildung Mechatronik (m/w/d)"
+  },
+  {
+   "department": "Manufacturing",
+   "id": "278489",
+   "location": "Neutraubling, Bavaria",
+   "title": "Ausbildung Zerspanungsmechanik (m/w/d)"
   },
   {
    "department": "Manufacturing",
@@ -2093,12 +2099,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "288806",
-   "location": "Leipzig",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Leipzig"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "288843",
    "location": "Long Beach, California",
    "title": "START Collision Technician (Summer 2027)"
@@ -2528,12 +2528,6 @@
    "id": "290512",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Energy Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Supply Chain",
-   "id": "290536",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Supply Chain Planner Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "People",
