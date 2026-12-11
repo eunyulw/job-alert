@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T12:21:49.011Z",
- "board_total": 8478,
+ "generated_at": "2026-12-11T14:51:49.946Z",
+ "board_total": 8490,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2129,12 +2129,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "288975",
-   "location": "Saarbrücken",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Saarbrücken"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "288984",
    "location": "Magdeburg, Sachsen-anhalt",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Magdeburg"
@@ -2162,12 +2156,6 @@
    "id": "288996",
    "location": "Nürnberg, Bavaria",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Nürnberg"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "288997",
-   "location": "Fürth, Bayern",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Fürth"
   },
   {
    "department": "Vehicle Service",
@@ -3644,6 +3632,12 @@
    "id": "292647",
    "location": "Markham, Ontario",
    "title": "Internship, Material Planning, Cell Manufacturing (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292795",
+   "location": "Palo Alto, California",
+   "title": "Internship, Engineering & Operations, Robotaxi (Summer 2027) "
   }
  ]
 }
