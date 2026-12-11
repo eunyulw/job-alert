@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T21:51:48.582Z",
- "board_total": 8468,
+ "generated_at": "2026-12-11T01:51:48.773Z",
+ "board_total": 8470,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -737,12 +737,6 @@
   },
   {
    "department": "Engineering & Information Technology",
-   "id": "281476",
-   "location": "Fremont, California",
-   "title": "Internship, Network Engineer, Infrastructure Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
    "id": "281482",
    "location": "Fremont, California",
    "title": "Internship, Site Reliability Engineer, Infrastructure Engineering (Winter/Spring 2027)"
@@ -1132,12 +1126,6 @@
    "title": "Internship, Software Engineer, IT Apps (Winter/Spring 2027)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "282777",
-   "location": "Palo Alto, California",
-   "title": "Internship, Audio Visual Technician, Infrastructure Engineering (Winter/Spring 2027)"
-  },
-  {
    "department": "Tesla SI",
    "id": "282825",
    "location": "Palo Alto, California",
@@ -1408,12 +1396,6 @@
    "title": "Internship, Solar Hardware Engineer, PV Cell, Energy Engineering (Winter/Spring 2027)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "284490",
-   "location": "Fremont, California",
-   "title": "Internship, IT Support Technician, Infrastructure Engineering (Winter/Spring 2027)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "284509",
    "location": "White Plains, New York",
@@ -1570,22 +1552,10 @@
    "title": "Internship, HR & People Teams (Winter/Spring 2027)"
   },
   {
-   "department": "Vehicle Service",
-   "id": "284896",
-   "location": "Albany, New York",
-   "title": "Internship, Service Technician Trainee (Fall 2026)"
-  },
-  {
    "department": "People",
    "id": "284898",
    "location": "Brookshire, Texas",
    "title": "Internship, HR & People Teams (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "284907",
-   "location": "Nesconset, New York",
-   "title": "Internship, Service Technician Trainee (Fall 2026)"
   },
   {
    "department": "People",
@@ -2267,12 +2237,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "289047",
-   "location": "Fort Lauderdale, Florida",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "289049",
    "location": "Orlando, Florida",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
@@ -2743,19 +2707,19 @@
    "department": "Vehicle Service",
    "id": "290903",
    "location": "Encinitas, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290906",
    "location": "San Diego, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290909",
    "location": "San Diego, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Sales & Customer Support",
