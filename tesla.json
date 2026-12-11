@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T02:31:49.247Z",
- "board_total": 8467,
+ "generated_at": "2026-12-11T05:01:49.275Z",
+ "board_total": 8470,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3632,6 +3632,12 @@
    "id": "292625",
    "location": "Palo Alto, California",
    "title": "Technical Program Management Intern, Fleet Operations (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292627",
+   "location": "Fremont, California",
+   "title": "Internship, Thermal R&D, Thermal Engineering (Summer 2027)"
   },
   {
    "department": "Engineering & Information Technology",
