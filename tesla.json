@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T17:01:50.338Z",
- "board_total": 8509,
+ "generated_at": "2026-12-11T17:11:50.943Z",
+ "board_total": 8511,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -992,12 +992,6 @@
    "id": "281832",
    "location": "Exeter",
    "title": "Trainee Automotive Mechanic / Service Technician – Exeter"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "281833",
-   "location": "Winchester",
-   "title": "Trainee Automotive Mechanic / Service Technician – Winchester"
   },
   {
    "department": "Vehicle Service",
