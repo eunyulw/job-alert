@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T18:21:50.883Z",
- "board_total": 8516,
+ "generated_at": "2026-12-11T22:41:50.593Z",
+ "board_total": 8534,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3608,6 +3608,12 @@
    "id": "292795",
    "location": "Palo Alto, California",
    "title": "Internship, Engineering & Operations, Robotaxi (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292887",
+   "location": "Fremont, California",
+   "title": "Internship, Launch Engineer, Manufacturing (Summer 2027)"
   }
  ]
 }
