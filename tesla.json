@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T01:51:48.773Z",
- "board_total": 8470,
+ "generated_at": "2026-12-11T02:31:49.247Z",
+ "board_total": 8467,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3248,18 +3248,6 @@
    "id": "291910",
    "location": "Eatonville, Florida",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "291913",
-   "location": "Las Vegas, Nevada",
-   "title": "Internship, Service Technician Trainee, Las Vegas West (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "291914",
-   "location": "Las Vegas, Nevada",
-   "title": "Internship, Service Technician Trainee, Las Vegas East (Winter 2027)"
   },
   {
    "department": "People",
