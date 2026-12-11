@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T14:51:49.946Z",
- "board_total": 8490,
+ "generated_at": "2026-12-11T17:01:50.338Z",
+ "board_total": 8509,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1214,12 +1214,6 @@
    "id": "283426",
    "location": "Fremont, California",
    "title": "Internship, Manufacturing Electrical Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "283447",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Integration Engineer, Factory Firmware Team (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
