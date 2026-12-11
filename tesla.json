@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T17:51:49.157Z",
- "board_total": 8513,
+ "generated_at": "2026-12-11T18:21:50.883Z",
+ "board_total": 8516,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2635,12 +2635,6 @@
    "department": "Vehicle Service",
    "id": "290892",
    "location": "North Hollywood, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "290893",
-   "location": "Thousand Oaks, California",
    "title": "Internship, Service Technician Trainee (Spring 2026)"
   },
   {
