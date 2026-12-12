@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-12T00:01:52.213Z",
- "board_total": 8540,
+ "generated_at": "2026-12-12T01:11:49.695Z",
+ "board_total": 8541,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1232,12 +1232,6 @@
    "id": "283635",
    "location": "Langley, British Columbia",
    "title": "Internship, Robotics Test Automation Engineer, Optimus (Winter/Spring 2027)"
-  },
-  {
-   "department": "People",
-   "id": "283674",
-   "location": "Palo Alto, California",
-   "title": "Internship, Technical Program Management, People Products (Winter/Spring 2027)"
   },
   {
    "department": "Supply Chain",
