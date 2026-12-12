@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-11T23:11:50.223Z",
- "board_total": 8530,
+ "generated_at": "2026-12-12T00:01:52.213Z",
+ "board_total": 8540,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3586,10 +3586,34 @@
    "title": "Internship, Material Planning, Cell Manufacturing (Summer 2027) "
   },
   {
+   "department": "Vehicle Software",
+   "id": "292723",
+   "location": "Palo Alto, California",
+   "title": "Internship, Thermal Controls Engineer, Vehicle Controls (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292724",
+   "location": "Fremont, California",
+   "title": "Internship, Product Engineer, Applications Engineering (Summer 2027)"
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "292795",
    "location": "Palo Alto, California",
    "title": "Internship, Engineering & Operations, Robotaxi (Summer 2027) "
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292874",
+   "location": "Portland, Oregon",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292875",
+   "location": "Meridian, Idaho",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Engineering & Information Technology",
