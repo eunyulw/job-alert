@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T12:31:48.542Z",
- "board_total": 8534,
+ "generated_at": "2026-12-13T23:31:48.498Z",
+ "board_total": 8529,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1718,12 +1718,6 @@
    "id": "285801",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, Build & Simulation Platform (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "285872",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Stamping Process Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Supply Chain",
