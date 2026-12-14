@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T22:21:48.088Z",
- "board_total": 8497,
+ "generated_at": "2026-12-14T22:51:47.711Z",
+ "board_total": 8498,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -488,18 +488,6 @@
    "id": "279112",
    "location": "Bengaluru Urban, Ka",
    "title": "ASIC RTL Design Intern"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "279421",
-   "location": "Milwaukee, Wisconsin",
-   "title": "Internship, Service Technician Trainee (Fall 2026)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "279422",
-   "location": "Madison, Wisconsin",
-   "title": "Internship, Service Technician Trainee (Fall 2026)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -1958,12 +1946,6 @@
    "id": "288380",
    "location": "Carle Place, New York",
    "title": "START Service Technician (Spring 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "288406",
-   "location": "Mount Kisco, New York",
-   "title": "Internship, Service Technician Trainee (Fall 2026)"
   },
   {
    "department": "Engineering & Information Technology",
