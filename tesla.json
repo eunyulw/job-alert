@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T06:41:49.984Z",
+ "generated_at": "2026-12-14T15:41:48.155Z",
  "board_total": 8533,
  "internships": [
   {
@@ -1189,7 +1189,7 @@
    "department": "Engineering & Information Technology",
    "id": "283352",
    "location": "East Attica Regional Unit",
-   "title": "Optimus Powertrain Internship"
+   "title": "Optimus Data Analysis Internship"
   },
   {
    "department": "Tesla SI",
@@ -1219,7 +1219,7 @@
    "department": "Engineering & Information Technology",
    "id": "283546",
    "location": "East Attica Regional Unit",
-   "title": "Optimus Data Analysis Internship"
+   "title": "Optimus Powertrain Internship"
   },
   {
    "department": "Tesla SI",
@@ -1720,12 +1720,6 @@
    "title": "Internship, Software Engineer, Build & Simulation Platform (Winter/Spring 2027)"
   },
   {
-   "department": "Supply Chain",
-   "id": "285885",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Supplier Chargeback Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
    "department": "People",
    "id": "286085",
    "location": "Palo Alto, California",
@@ -1742,12 +1736,6 @@
    "id": "286287",
    "location": "Amsterdam, Noord-holland",
    "title": "Internship, Service Engineering - HV battery"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "286289",
-   "location": "Amsterdam, Noord-holland",
-   "title": "Internship, Service Engineering - Thermal systems"
   },
   {
    "department": "Construction & Facilities",
@@ -2099,12 +2087,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "288993",
-   "location": "Parsdorf, Bayern",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - München Parsdorf"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "288996",
    "location": "Nürnberg, Bavaria",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Nürnberg"
@@ -2348,12 +2330,6 @@
    "id": "289780",
    "location": "Austin, Texas",
    "title": "Internship, HR Compliance (Winter/Spring 2027)"
-  },
-  {
-   "department": "Operations & Business Support",
-   "id": "289839",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Workplace Projects Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Operations & Business Support",
@@ -3106,6 +3082,18 @@
    "title": "Project Management Internship in Mechanical Construction  (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
+   "department": "People",
+   "id": "291816",
+   "location": "London, England",
+   "title": "Intern, Software Engineer - London"
+  },
+  {
+   "department": "People",
+   "id": "291817",
+   "location": "London, England",
+   "title": "Intern, Data Analyst - London"
+  },
+  {
    "department": "Construction & Facilities",
    "id": "291828",
    "location": "Grünheide (mark), Brandenburg",
@@ -3400,6 +3388,12 @@
    "title": "Cadet Tesla Advisor (Entry-Level), Sydney"
   },
   {
+   "department": "Construction & Facilities",
+   "id": "292365",
+   "location": "Austin, Texas",
+   "title": "Internship, Construction Project Management, Infrastructure (Summer 2027)"
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "292370",
    "location": "Fremont, California",
@@ -3608,6 +3602,12 @@
    "id": "292887",
    "location": "Fremont, California",
    "title": "Internship, Launch Engineer, Manufacturing (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292967",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Kooperatives Masterstudium Wirtschaftsinformatik und Digitale Transformation (M.Sc.) (m/w/d) – Universität Potsdam - Gigafactory Berlin-Brandenburg "
   }
  ]
 }
