@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T15:41:48.155Z",
- "board_total": 8533,
+ "generated_at": "2026-12-14T17:41:48.825Z",
+ "board_total": 8546,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1025,6 +1025,12 @@
   },
   {
    "department": "Vehicle Software",
+   "id": "282227",
+   "location": "Palo Alto, California",
+   "title": "Internship, Embedded Software Engineer, High Voltage Systems (Winter/Spring 2027)"
+  },
+  {
+   "department": "Vehicle Software",
    "id": "282246",
    "location": "Palo Alto, California",
    "title": "Internship, Software Validation Engineer, Vehicle Firmware (Winter/Spring 2027)"
@@ -1256,6 +1262,12 @@
    "id": "283849",
    "location": "Palo Alto, California",
    "title": "Internship, Software Firmware Technical Program Manager (Winter/Spring 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "283996",
+   "location": "Palo Alto, California",
+   "title": "Internship, Embedded Software Engineer, High Voltage Systems (Summer 2027)"
   },
   {
    "department": "Tesla SI",
@@ -1697,27 +1709,15 @@
   },
   {
    "department": "Vehicle Software",
-   "id": "285777",
-   "location": "Palo Alto, California",
-   "title": "Internship, Validation Engineer, Crash Safety (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "285779",
-   "location": "Palo Alto, California",
-   "title": "Internship, Systems Integration Engineer, Thermal Systems (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "285797",
-   "location": "Palo Alto, California",
-   "title": "Internship, Embedded Software Engineer, Thermal Systems (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
    "id": "285801",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, Build & Simulation Platform (Winter/Spring 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "285811",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Build & Simulation Platform (Summer 2027)"
   },
   {
    "department": "People",
@@ -3404,6 +3404,12 @@
    "id": "292388",
    "location": "Palo Alto, California",
    "title": "Internship, Product Support Engineer, Service Engineering (Summer 2027)"
+  },
+  {
+   "department": "Manufacturing",
+   "id": "292405",
+   "location": "Tilburg, Noord-brabant",
+   "title": "Internship, Service Manufacturing Engineering - HV Battery"
   },
   {
    "department": "Engineering & Information Technology",
