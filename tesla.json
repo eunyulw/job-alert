@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T17:41:48.825Z",
- "board_total": 8546,
+ "generated_at": "2026-12-14T18:11:50.046Z",
+ "board_total": 8535,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -737,12 +737,6 @@
   },
   {
    "department": "Engineering & Information Technology",
-   "id": "281473",
-   "location": "Bellevue, Washington",
-   "title": "Internship, Software Engineer, Information Security (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
    "id": "281482",
    "location": "Fremont, California",
    "title": "Internship, Site Reliability Engineer, Infrastructure Engineering (Winter/Spring 2027)"
@@ -1144,22 +1138,10 @@
    "title": "Internship, Equipment Engineer, Terafab (Winter/Spring 2027)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "282916",
-   "location": "Fremont, California",
-   "title": "Internship, Machine Learning Engineer, Factory Software (Winter/Spring 2027)"
-  },
-  {
    "department": "Tesla SI",
    "id": "283008",
    "location": "Bengaluru Urban, Ka",
    "title": "Tesla SI Software — Embedded Systems Internship"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "283117",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, Data Platforms (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
@@ -3026,12 +3008,6 @@
    "id": "291706",
    "location": "Palo Alto, California",
    "title": "Internship, Manufacturing Test Engineering, Software (Summer 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "291709",
-   "location": "Fremont, California",
-   "title": "Internship, Launch Test Engineer, Manufacturing Testing (Summer 2027) "
   },
   {
    "department": "Engineering & Information Technology",
