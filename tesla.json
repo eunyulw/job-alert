@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T22:51:47.711Z",
- "board_total": 8498,
+ "generated_at": "2026-12-14T23:31:49.932Z",
+ "board_total": 8502,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3344,6 +3344,18 @@
    "id": "292405",
    "location": "Tilburg, Noord-brabant",
    "title": "Internship, Service Manufacturing Engineering - HV Battery"
+  },
+  {
+   "department": "Manufacturing",
+   "id": "292421",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Electrical Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292432",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Data Engineer Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Engineering & Information Technology",
