@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T19:21:49.567Z",
- "board_total": 8506,
+ "generated_at": "2026-12-14T19:46:04.665Z",
+ "board_total": 8499,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -722,18 +722,6 @@
    "id": "281271",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, Maps & Navigation Validation (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "281462",
-   "location": "Fremont, California",
-   "title": "Internship, Fullstack Engineer, Infrastructure Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "281467",
-   "location": "Fremont, California",
-   "title": "Internship, Backend Engineer, Infrastructure Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
