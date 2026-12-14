@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T19:46:04.665Z",
- "board_total": 8499,
+ "generated_at": "2026-12-14T22:21:48.088Z",
+ "board_total": 8497,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1762,12 +1762,6 @@
    "title": "Internship, Environmental, Health, Safety & Security (Winter/Spring 2027)"
   },
   {
-   "department": "Finance",
-   "id": "286701",
-   "location": "Draper, Utah",
-   "title": "Internship, Stock Administrator (Winter/Spring 2027)"
-  },
-  {
    "department": "Energy Engineering",
    "id": "286768",
    "location": "Amsterdam, Noord-holland",
@@ -3511,7 +3505,7 @@
    "department": "Vehicle Software",
    "id": "292625",
    "location": "Palo Alto, California",
-   "title": "Technical Program Management Intern, Fleet Operations (Summer 2027)"
+   "title": "Internship, Technical Program Management, Fleet Operations (Summer 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -3568,10 +3562,64 @@
    "title": "Internship, Launch Engineer, Manufacturing (Summer 2027)"
   },
   {
+   "department": "Vehicle Service",
+   "id": "292906",
+   "location": "Dallas, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292907",
+   "location": "Fort Worth, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292908",
+   "location": "Flower Mound, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292909",
+   "location": "Plano, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292914",
+   "location": "Plano, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292915",
+   "location": "Tyler, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292916",
+   "location": "Lubbock, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "292967",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Kooperatives Masterstudium Wirtschaftsinformatik und Digitale Transformation (M.Sc.) (m/w/d) – Universität Potsdam - Gigafactory Berlin-Brandenburg "
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "292993",
+   "location": "Palo Alto, California",
+   "title": "Internship, Content Integration Engineer, Vehicle Firmware (Summer 2027)"
+  },
+  {
+   "department": "Tesla SI",
+   "id": "293008",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, SI ML Platform (Summer 2027)"
   }
  ]
 }
