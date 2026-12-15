@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T23:31:49.932Z",
- "board_total": 8502,
+ "generated_at": "2026-12-15T02:06:08.986Z",
+ "board_total": 8505,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -712,6 +712,30 @@
    "title": "Internship, Software Engineer, Maps & Navigation Validation (Winter/Spring 2027)"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "281462",
+   "location": "Fremont, California",
+   "title": "Internship, Fullstack Engineer, Infrastructure Engineering (Winter/Spring 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "281467",
+   "location": "Fremont, California",
+   "title": "Internship, Backend Engineer, Infrastructure Engineering (Winter/Spring 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "281476",
+   "location": "Fremont, California",
+   "title": "Internship, Network Engineer, Infrastructure Engineering (Winter/Spring 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "281482",
+   "location": "Fremont, California",
+   "title": "Internship, Site Reliability Engineer, Infrastructure Engineering (Winter/Spring 2027)"
+  },
+  {
    "department": "Vehicle Software",
    "id": "281623",
    "location": "Palo Alto, California",
@@ -1096,6 +1120,12 @@
    "title": "Internship, Software Engineer, IT Apps (Winter/Spring 2027)"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "282777",
+   "location": "Palo Alto, California",
+   "title": "Internship, Audio Visual Technician, Infrastructure Engineering (Winter/Spring 2027)"
+  },
+  {
    "department": "Tesla SI",
    "id": "282825",
    "location": "Palo Alto, California",
@@ -1346,6 +1376,12 @@
    "id": "284489",
    "location": "Palo Alto, California",
    "title": "Internship, Solar Hardware Engineer, PV Cell, Energy Engineering (Winter/Spring 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "284490",
+   "location": "Fremont, California",
+   "title": "Internship, IT Support Technician, Infrastructure Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -3218,6 +3254,12 @@
    "id": "292185",
    "location": "Palo Alto, California",
    "title": "Internship, Mechanical Design Engineer, Drive Inverter (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292186",
+   "location": "Palo Alto, California",
+   "title": " Internship, New Technology, Cell Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
