@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T02:06:08.986Z",
- "board_total": 8505,
+ "generated_at": "2026-12-16T03:21:48.206Z",
+ "board_total": 8503,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -152,18 +152,6 @@
    "id": "270108",
    "location": "台北市, Taipei City",
    "title": "Service Intern 電動車維修實習生"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "270744",
-   "location": "Berlin, Be",
-   "title": "Cell Qualification Testing Engineer Internship, Berlin Tesla Engineering Center (m/w/d)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "270745",
-   "location": "Berlin, Be",
-   "title": "Test Equipment Mechanical Design Engineer Internship, Berlin Tesla Engineering Center (m/w/d)"
   },
   {
    "department": "People",
@@ -713,27 +701,9 @@
   },
   {
    "department": "Engineering & Information Technology",
-   "id": "281462",
-   "location": "Fremont, California",
-   "title": "Internship, Fullstack Engineer, Infrastructure Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "281467",
-   "location": "Fremont, California",
-   "title": "Internship, Backend Engineer, Infrastructure Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "281476",
-   "location": "Fremont, California",
-   "title": "Internship, Network Engineer, Infrastructure Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "281482",
-   "location": "Fremont, California",
-   "title": "Internship, Site Reliability Engineer, Infrastructure Engineering (Winter/Spring 2027)"
+   "id": "281473",
+   "location": "Bellevue, Washington",
+   "title": "Internship, Software Engineer, Information Security (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -1013,12 +983,6 @@
   },
   {
    "department": "Vehicle Software",
-   "id": "282227",
-   "location": "Palo Alto, California",
-   "title": "Internship, Embedded Software Engineer, High Voltage Systems (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
    "id": "282246",
    "location": "Palo Alto, California",
    "title": "Internship, Software Validation Engineer, Vehicle Firmware (Winter/Spring 2027)"
@@ -1114,28 +1078,10 @@
    "title": "Trainee Automotive Mechanic / Service Technician – Park Royal"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "282774",
-   "location": "Fremont, California",
-   "title": "Internship, Software Engineer, IT Apps (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "282777",
-   "location": "Palo Alto, California",
-   "title": "Internship, Audio Visual Technician, Infrastructure Engineering (Winter/Spring 2027)"
-  },
-  {
    "department": "Tesla SI",
    "id": "282825",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, Autonomy Systems Foundations (Winter/Spring 2027)"
-  },
-  {
-   "department": "Terafab",
-   "id": "282846",
-   "location": "Austin, Texas",
-   "title": "Internship, Equipment Engineer, Terafab (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
@@ -1220,12 +1166,6 @@
    "id": "283635",
    "location": "Langley, British Columbia",
    "title": "Internship, Robotics Test Automation Engineer, Optimus (Winter/Spring 2027)"
-  },
-  {
-   "department": "Supply Chain",
-   "id": "283704",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Material Flow Engineering Internship (m/f/d) - Gigafactory Berlin - Brandenburg "
   },
   {
    "department": "Charging",
@@ -1376,12 +1316,6 @@
    "id": "284489",
    "location": "Palo Alto, California",
    "title": "Internship, Solar Hardware Engineer, PV Cell, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "284490",
-   "location": "Fremont, California",
-   "title": "Internship, IT Support Technician, Infrastructure Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -1697,12 +1631,6 @@
   },
   {
    "department": "Vehicle Software",
-   "id": "285801",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, Build & Simulation Platform (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
    "id": "285811",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, Build & Simulation Platform (Summer 2027)"
@@ -1715,12 +1643,6 @@
   },
   {
    "department": "Vehicle Software",
-   "id": "286261",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, Infotainment Platforms Validation (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
    "id": "286287",
    "location": "Amsterdam, Noord-holland",
    "title": "Internship, Service Engineering - HV battery"
@@ -1730,12 +1652,6 @@
    "id": "286342",
    "location": "Saint-ouen-sur-seine, Ile-de-france",
    "title": "Stagiaire Immobilier - West / Real Estate Intern - West (H/F) - Saint-Ouen"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "286371",
-   "location": "Glen Allen, Virginia",
-   "title": "Internship, Service Technician Trainee (Fall 2026)"
   },
   {
    "department": "Sales & Customer Support",
@@ -1920,7 +1836,7 @@
   {
    "department": "Engineering & Information Technology",
    "id": "287766",
-   "location": "Kreisfreie Stadt Berlin",
+   "location": "Berlin, Be",
    "title": "Internship Mechanical Design Engineer, Electronic Devices & LV Architecture (m/w/d)"
   },
   {
@@ -1958,12 +1874,6 @@
    "id": "288153",
    "location": "Toa Payoh",
    "title": "Leads Generation Intern"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "288162",
-   "location": "Ribe",
-   "title": "Personvognsmekaniker Lærling - Ribe"
   },
   {
    "department": "People",
@@ -2045,12 +1955,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "288984",
-   "location": "Magdeburg, Sachsen-anhalt",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Magdeburg"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "288985",
    "location": "Gersthofen, Bayern",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Augsburg"
@@ -2119,12 +2023,6 @@
    "department": "Vehicle Service",
    "id": "289027",
    "location": "Temecula, California",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289032",
-   "location": "Hawthorne, California",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
@@ -2266,12 +2164,6 @@
    "title": "Internship, Software Engineer, SI ML Platform (Winter/Spring 2027)"
   },
   {
-   "department": "Tesla SI",
-   "id": "289480",
-   "location": "Palo Alto, California",
-   "title": " Internship, Mobile Developer, Optimus (Winter/Spring 2027)"
-  },
-  {
    "department": "Engineering & Information Technology",
    "id": "289583",
    "location": "Berlin, Be",
@@ -2294,12 +2186,6 @@
    "id": "289745",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Factory Layout Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "289755",
-   "location": "Berlin, Be",
-   "title": "Engineering Facility Layout Design, Internship, Berlin Tesla Engineering Center (m/w/d)"
   },
   {
    "department": "People",
@@ -2533,25 +2419,25 @@
    "department": "Vehicle Service",
    "id": "290874",
    "location": "Torrance, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290875",
    "location": "Los Angeles, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290876",
    "location": "Santa Monica, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290878",
    "location": "Honolulu, Hawaii",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -2563,25 +2449,25 @@
    "department": "Vehicle Service",
    "id": "290892",
    "location": "North Hollywood, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290897",
    "location": "Irvine, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290899",
    "location": "Buena Park, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
    "id": "290900",
    "location": "Anaheim, California",
-   "title": "Internship, Service Technician Trainee (Spring 2026)"
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -2642,12 +2528,6 @@
    "id": "290994",
    "location": "Prüm, Rhineland-palatinate",
    "title": "Werkstudent Vision / Bildverarbeitung (w/m/d)"
-  },
-  {
-   "department": "Construction & Facilities",
-   "id": "290999",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Architecture and Integrated Planning Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Vehicle Service",
@@ -3197,8 +3077,20 @@
   },
   {
    "department": "Vehicle Service",
+   "id": "292077",
+   "location": "Akron, Ohio",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
    "id": "292078",
    "location": "Miami, Florida",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292079",
+   "location": "Indianapolis, Indiana",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
@@ -3380,12 +3272,6 @@
    "id": "292388",
    "location": "Palo Alto, California",
    "title": "Internship, Product Support Engineer, Service Engineering (Summer 2027)"
-  },
-  {
-   "department": "Manufacturing",
-   "id": "292405",
-   "location": "Tilburg, Noord-brabant",
-   "title": "Internship, Service Manufacturing Engineering - HV Battery"
   },
   {
    "department": "Manufacturing",
@@ -3580,6 +3466,18 @@
    "title": "Internship, Engineering & Operations, Robotaxi (Summer 2027) "
   },
   {
+   "department": "People",
+   "id": "292834",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Qualifizierung & Trainingsprozesse Praktikum (m/w/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Construction & Facilities",
+   "id": "292849",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Wastewater Treatment Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
    "department": "Vehicle Service",
    "id": "292874",
    "location": "Portland, Oregon",
@@ -3589,6 +3487,12 @@
    "department": "Vehicle Service",
    "id": "292875",
    "location": "Meridian, Idaho",
+   "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292878",
+   "location": "Santa Clarita, California",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
@@ -3640,6 +3544,30 @@
    "title": "Internship, Service Technician Trainee (Spring 2027)"
   },
   {
+   "department": "Vehicle Service",
+   "id": "292917",
+   "location": "Houston, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292918",
+   "location": "Houston, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292919",
+   "location": "Richmond, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292922",
+   "location": "The Woodlands, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "292967",
    "location": "Grünheide (mark), Brandenburg",
@@ -3652,10 +3580,64 @@
    "title": "Internship, Content Integration Engineer, Vehicle Firmware (Summer 2027)"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "292995",
+   "location": "Reutlingen, Baden-württemberg",
+   "title": "Bachelorarbeit Mechanical Engineering"
+  },
+  {
    "department": "Tesla SI",
    "id": "293008",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, SI ML Platform (Summer 2027)"
+  },
+  {
+   "department": "Tesla SI",
+   "id": "293013",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, SI Infrastructure (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293070",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Manufacturing Engineering Internship, Electrode Mixing, Battery Cell (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Terafab",
+   "id": "293103",
+   "location": "Austin, Texas",
+   "title": "Internship, Process Engineer, Mask, Terafab (Summer 2027) "
+  },
+  {
+   "department": "Terafab",
+   "id": "293104",
+   "location": "Austin, Texas",
+   "title": "Internship, Process Engineer, Metal Deposition, Terafab (Summer 2027) "
+  },
+  {
+   "department": "Terafab",
+   "id": "293105",
+   "location": "Austin, Texas",
+   "title": "Internship, Process Engineer, Lithography, Terafab (Summer 2027)  "
+  },
+  {
+   "department": "Terafab",
+   "id": "293108",
+   "location": "Austin, Texas",
+   "title": "Internship, Process Engineer, Wet Etch, Terafab (Summer 2027)  "
+  },
+  {
+   "department": "Manufacturing",
+   "id": "293115",
+   "location": "Reno, Nevada",
+   "title": "Manufacturing Development Program"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "293135",
+   "location": "Waco, Texas",
+   "title": "START Service Technician (Fall 2026)"
   }
  ]
 }
