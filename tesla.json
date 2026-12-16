@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T09:31:51.844Z",
- "board_total": 8495,
+ "generated_at": "2026-12-16T14:01:49.617Z",
+ "board_total": 8488,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -188,12 +188,6 @@
    "id": "274488",
    "location": "Langley, British Columbia",
    "title": "Internship, Robotics Motor Design Engineer, Optimus (Winter/Spring 2027)"
-  },
-  {
-   "department": "Finance",
-   "id": "274521",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Finance Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Tesla SI",
@@ -1607,12 +1601,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "285617",
-   "location": "Dornbirn",
-   "title": "Lehrstelle als Kraftfahrzeugtechniker inkl. Hochvolttechnik (m/w/d) - Dornbirn"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "285723",
    "location": "Hengelo",
    "title": "Service Technician Apprenticeship – Hengelo"
@@ -2132,12 +2120,6 @@
    "id": "289434",
    "location": "Berlin, Be",
    "title": "Exterior & Lighting Engineering Internship (m/w/d)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "289458",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Tesla SI",
