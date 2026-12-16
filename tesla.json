@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T03:21:48.206Z",
- "board_total": 8503,
+ "generated_at": "2026-12-16T09:31:51.844Z",
+ "board_total": 8495,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -232,12 +232,6 @@
    "title": "Ausbildung Industriemechanik (m/w/d) "
   },
   {
-   "department": "Manufacturing",
-   "id": "277253",
-   "location": "Neutraubling, Bavaria",
-   "title": " Ausbildung Elektronik für Betriebstechnik (m/w/d)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "277713",
    "location": "Oakleigh South",
@@ -332,12 +326,6 @@
    "id": "278482",
    "location": "Neutraubling, Bavaria",
    "title": "Ausbildung Mechatronik (m/w/d)"
-  },
-  {
-   "department": "Manufacturing",
-   "id": "278489",
-   "location": "Neutraubling, Bavaria",
-   "title": "Ausbildung Zerspanungsmechanik (m/w/d)"
   },
   {
    "department": "Manufacturing",
@@ -1967,12 +1955,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "288996",
-   "location": "Nürnberg, Bavaria",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Nürnberg"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "288998",
    "location": "Obertraubling, Bayern",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Regensburg"
@@ -3578,12 +3560,6 @@
    "id": "292993",
    "location": "Palo Alto, California",
    "title": "Internship, Content Integration Engineer, Vehicle Firmware (Summer 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "292995",
-   "location": "Reutlingen, Baden-württemberg",
-   "title": "Bachelorarbeit Mechanical Engineering"
   },
   {
    "department": "Tesla SI",
