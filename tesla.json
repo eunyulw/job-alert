@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T00:11:46.632Z",
- "board_total": 8467,
+ "generated_at": "2026-12-17T00:31:44.703Z",
+ "board_total": 8466,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -944,12 +944,6 @@
    "id": "282246",
    "location": "Palo Alto, California",
    "title": "Internship, Software Validation Engineer, Vehicle Firmware (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "282250",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Validation Engineer, Steering, Chassis Systems (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
