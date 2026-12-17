@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T14:01:49.617Z",
- "board_total": 8488,
+ "generated_at": "2026-12-17T00:11:46.632Z",
+ "board_total": 8467,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -182,12 +182,6 @@
    "id": "274322",
    "location": "Kastrup, Hovedstaden",
    "title": "Personvognsmekaniker Lærling - Kastrup"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "274488",
-   "location": "Langley, British Columbia",
-   "title": "Internship, Robotics Motor Design Engineer, Optimus (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
@@ -398,12 +392,6 @@
    "id": "278538",
    "location": "Prüm, Rhineland-palatinate",
    "title": "Ausbildung Mechatronik (m/w/d)"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "278578",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, SI Infrastructure (Fall 2026/Winter 2027)"
   },
   {
    "department": "Manufacturing",
@@ -674,18 +662,6 @@
    "id": "281233",
    "location": "Palo Alto, California",
    "title": "Internship, SI Hardware Physical Design Engineer, SI Hardware (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "281271",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, Maps & Navigation Validation (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "281473",
-   "location": "Bellevue, Washington",
-   "title": "Internship, Software Engineer, Information Security (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -1013,12 +989,6 @@
   },
   {
    "department": "Tesla SI",
-   "id": "282340",
-   "location": "Palo Alto, California",
-   "title": " Internship, Embedded Software Engineer, Optimus (Winter/Spring 2027)"
-  },
-  {
-   "department": "Tesla SI",
    "id": "282342",
    "location": "Palo Alto, California",
    "title": "Internship, Software Integration Engineer, Optimus (Winter/Spring 2027)"
@@ -1094,12 +1064,6 @@
    "id": "283265",
    "location": "Brookshire, Texas",
    "title": "START Manufacturing Trainee, Megapack"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "283298",
-   "location": "Fremont, California",
-   "title": "Internship, Product Engineer, Applications Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -1288,18 +1252,6 @@
    "title": "Internship, Recruiting (Winter/Spring 2027)"
   },
   {
-   "department": "Energy Engineering",
-   "id": "284448",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer Industrial Firmware, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "284489",
-   "location": "Palo Alto, California",
-   "title": "Internship, Solar Hardware Engineer, PV Cell, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "284509",
    "location": "White Plains, New York",
@@ -1364,12 +1316,6 @@
    "id": "284757",
    "location": "Austin, Texas",
    "title": "Internship, Graphic Design (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "284776",
-   "location": "Palo Alto, California",
-   "title": "Internship, Mobile Application Software Engineer, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -1480,12 +1426,6 @@
    "title": "Internship, Organization Development (Winter/Spring 2027)"
   },
   {
-   "department": "Vehicle Software",
-   "id": "284924",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Developer, Integration Tools (Winter/Spring 2027)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "284990",
    "location": "Landquart",
@@ -1508,12 +1448,6 @@
    "id": "285076",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, SI Hardware Infrastructure (Winter/Spring 2027) "
-  },
-  {
-   "department": "Tesla SI",
-   "id": "285085",
-   "location": "Palo Alto, California",
-   "title": "Internship, SI Software Engineer, Core Infrastructure (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
@@ -2128,6 +2062,12 @@
    "title": "Internship, Software Engineer, SI ML Platform (Winter/Spring 2027)"
   },
   {
+   "department": "Tesla SI",
+   "id": "289496",
+   "location": "Palo Alto, California",
+   "title": "Internship, Embedded Software Engineer, Silicon Development (Summer 2027)"
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "289583",
    "location": "Berlin, Be",
@@ -2252,12 +2192,6 @@
    "id": "290307",
    "location": "Freiburg Im Breisgau",
    "title": "Firmware Engineering Internship – Power Electronics (m/f/d)"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "290425",
-   "location": "Palo Alto, California",
-   "title": "Internship, Robotics Technical Program Manager, Optimus Hardware (Summer 2027)"
   },
   {
    "department": "Energy - Solar & Storage",
@@ -2480,12 +2414,6 @@
    "id": "290983",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Testing and Balancing Engineer Internship – Technical Services (m/f/d) Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Energy - Solar & Storage",
-   "id": "290986",
-   "location": "Amsterdam, Noord-holland",
-   "title": "Trading Analyst Internship - Autobidder Operations"
   },
   {
    "department": "Engineering & Information Technology",
@@ -2828,12 +2756,6 @@
    "id": "291635",
    "location": "Fremont, California",
    "title": "Internship, Mechanical Design Engineer, Thermal Engineering (Summer 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "291638",
-   "location": "Palo Alto, California",
-   "title": "Internship, Hardware Validation Engineer, Optimus (Summer 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -3286,12 +3208,6 @@
    "title": "Internship, Mechanical Design Engineer, Structures, Drive Systems (Summer 2027)"
   },
   {
-   "department": "Vehicle Software",
-   "id": "292511",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, Automated Diagnostics Intern (Summer 2027)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "292535",
    "location": "Ann Arbor, Michigan",
@@ -3442,6 +3358,12 @@
    "title": "Wastewater Treatment Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "292855",
+   "location": "Richmond Hill, Ontario",
+   "title": "Internship, Program Management Administration (Summer 2027)"
+  },
+  {
    "department": "Vehicle Service",
    "id": "292874",
    "location": "Portland, Oregon",
@@ -3464,6 +3386,24 @@
    "id": "292887",
    "location": "Fremont, California",
    "title": "Internship, Launch Engineer, Manufacturing (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292893",
+   "location": "Fremont, California",
+   "title": "Internship, Controls Engineer, Manufacturing (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292894",
+   "location": "Fremont, California",
+   "title": "Internship, Materials Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292895",
+   "location": "Fremont, California",
+   "title": "Internship, Quality Engineer, Manufacturing (Summer 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -3562,6 +3502,12 @@
    "title": "Manufacturing Engineering Internship, Electrode Mixing, Battery Cell (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
+   "department": "Construction & Facilities",
+   "id": "293074",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Water and Utilities Engineering Internship (m/w/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
    "department": "Terafab",
    "id": "293103",
    "location": "Austin, Texas",
@@ -3581,6 +3527,18 @@
   },
   {
    "department": "Terafab",
+   "id": "293106",
+   "location": "Austin, Texas",
+   "title": "Internship, Process Engineer, Dielectric Deposition, Terafab (Summer 2027)  "
+  },
+  {
+   "department": "Terafab",
+   "id": "293107",
+   "location": "Austin, Texas",
+   "title": "Internship, Process Engineer, Dry Etch, Terafab (Summer 2027)  "
+  },
+  {
+   "department": "Terafab",
    "id": "293108",
    "location": "Austin, Texas",
    "title": "Internship, Process Engineer, Wet Etch, Terafab (Summer 2027)  "
@@ -3596,6 +3554,78 @@
    "id": "293135",
    "location": "Waco, Texas",
    "title": "START Service Technician (Fall 2026)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293156",
+   "location": "Palo Alto, California",
+   "title": "Knowledge Engineer Intern, Diagnostic Content  (Summer 2027)"
+  },
+  {
+   "department": "Terafab",
+   "id": "293157",
+   "location": "Austin, Texas",
+   "title": "Internship, Equipment Engineer, Terafab (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293221",
+   "location": "Palo Alto, California",
+   "title": "Internship, Vehicle Dynamics Controls Engineer, Vehicle Controls (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293224",
+   "location": "Palo Alto, California",
+   "title": "Internship, Motor Controls Engineer, Vehicle Controls (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293228",
+   "location": "Palo Alto, California",
+   "title": "Internship, Mechanical Test Equipment Design Engineer, Cell Qualification (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293229",
+   "location": "Austin, Texas",
+   "title": "Internship, Industrial Security Engineer, Information Security (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293230",
+   "location": "Austin, Texas",
+   "title": "Internship, Security Analyst, Security & Intelligence (Winter/Spring 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293233",
+   "location": "Palo Alto, California",
+   "title": "Internship, Cell Engineer, Cell Qualification (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293237",
+   "location": "Hayward, California",
+   "title": "Internship, Security Engineer Designer, Technical Security and Intel (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293239",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Service Engineering Toolbox Team (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293242",
+   "location": "Bellevue, Washington",
+   "title": "Internship, Machine Learning Software Engineer, Information Security (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293257",
+   "location": "Hawthorne, California",
+   "title": "Internship, Electrical Systems Integration Engineer, New Programs Engineering (Summer 2027)"
   }
  ]
 }
