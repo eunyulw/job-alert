@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T00:31:44.703Z",
- "board_total": 8466,
+ "generated_at": "2026-12-17T00:51:50.623Z",
+ "board_total": 8467,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -278,12 +278,6 @@
    "id": "278461",
    "location": "Upper Mount Gravatt, Queensland",
    "title": "Apprentice Vehicle Technician, Mount Gravatt | January 2027 Intake "
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "278463",
-   "location": "Adelaide Airport, South Australia",
-   "title": "Apprentice Vehicle Technician, Adelaide | January 2027 Intake "
   },
   {
    "department": "Vehicle Service",
@@ -3620,6 +3614,12 @@
    "id": "293257",
    "location": "Hawthorne, California",
    "title": "Internship, Electrical Systems Integration Engineer, New Programs Engineering (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "293295",
+   "location": "Adelaide Airport, South Australia",
+   "title": "Apprentice Vehicle Technician, Adelaide | January 2027 Intake "
   }
  ]
 }
