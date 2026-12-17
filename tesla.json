@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T00:51:50.623Z",
- "board_total": 8467,
+ "generated_at": "2026-12-17T21:42:01.369Z",
+ "board_total": 8447,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -767,51 +767,15 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "281809",
-   "location": "Bristol, England",
-   "title": "Trainee Automotive Mechanic / Service Technician – Bristol"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "281810",
-   "location": "Dartford, London",
-   "title": "Trainee Automotive Mechanic / Service Technician – Dartford"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "281811",
-   "location": "London",
-   "title": "Trainee Automotive Mechanic / Service Technician – Tottenham"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "281813",
    "location": "Dublin, Dublin",
    "title": "Trainee Automotive Mechanic / Service Technician – Dublin"
   },
   {
    "department": "Vehicle Service",
-   "id": "281814",
-   "location": "Manchester",
-   "title": "Trainee Automotive Mechanic / Service Technician – Manchester"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "281815",
-   "location": "Aberdeen, Aberdeenshire",
-   "title": "Trainee Automotive Mechanic / Service Technician – Aberdeen"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "281816",
    "location": "Belfast",
    "title": "Trainee Automotive Mechanic / Service Technician – Belfast"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "281817",
-   "location": "Chester, Cheshire",
-   "title": "Trainee Automotive Mechanic / Service Technician – Chester"
   },
   {
    "department": "Vehicle Service",
@@ -827,39 +791,9 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "281820",
-   "location": "Leeds, West Yorkshire",
-   "title": "Trainee Automotive Mechanic / Service Technician – Leeds"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "281821",
-   "location": "Liverpool",
-   "title": "Trainee Automotive Mechanic / Service Technician – Liverpool"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "281822",
    "location": "Newcastle",
    "title": "Trainee Automotive Mechanic / Service Technician – Newcastle"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "281823",
-   "location": "Sheffield",
-   "title": "Trainee Automotive Mechanic / Service Technician – Sheffield"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "281824",
-   "location": "Chelmsford, Essex",
-   "title": "Trainee Automotive Mechanic / Service Technician – Chelmsford"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "281825",
-   "location": "St Albans",
-   "title": "Trainee Automotive Mechanic / Service Technician – St Albans"
   },
   {
    "department": "Vehicle Service",
@@ -893,12 +827,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "281831",
-   "location": "Cardiff",
-   "title": "Trainee Automotive Mechanic / Service Technician – Cardiff"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "281832",
    "location": "Exeter",
    "title": "Trainee Automotive Mechanic / Service Technician – Exeter"
@@ -911,12 +839,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "281835",
-   "location": "Lincoln",
-   "title": "Trainee Automotive Mechanic / Service Technician – Lincoln"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "281836",
    "location": "Northampton, England",
    "title": "Trainee Automotive Mechanic / Service Technician – Northampton"
@@ -926,18 +848,6 @@
    "id": "281837",
    "location": "Nottingham, Nottinghamshire",
    "title": "Trainee Automotive Mechanic / Service Technician – Nottingham"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "281838",
-   "location": "Solihull",
-   "title": "Trainee Automotive Mechanic / Service Technician – Solihull"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "282246",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Validation Engineer, Vehicle Firmware (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -1004,18 +914,6 @@
    "id": "282600",
    "location": "Sparks, Nevada",
    "title": "Internship, Recruiting (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "282648",
-   "location": "West Drayton",
-   "title": "Trainee Automotive Mechanic / Service Technician – Heathrow"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "282649",
-   "location": "London",
-   "title": "Trainee Automotive Mechanic / Service Technician – Park Royal"
   },
   {
    "department": "Tesla SI",
@@ -1094,12 +992,6 @@
    "id": "283634",
    "location": "Langley, British Columbia",
    "title": "Internship, Actuator Test Engineer, Optimus (Winter/Spring 2027)"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "283635",
-   "location": "Langley, British Columbia",
-   "title": "Internship, Robotics Test Automation Engineer, Optimus (Winter/Spring 2027)"
   },
   {
    "department": "Charging",
@@ -1246,12 +1138,6 @@
    "title": "Internship, Service Technician Trainee (Fall 2026)"
   },
   {
-   "department": "Tesla SI",
-   "id": "284551",
-   "location": "Palo Alto, California",
-   "title": "Internship, Robotics Mechanical Design Engineer, Optimus (Winter/Spring 2027)"
-  },
-  {
    "department": "Energy Engineering",
    "id": "284643",
    "location": "Fremont, California",
@@ -1324,12 +1210,6 @@
    "title": " Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Winter/Spring 2027)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "284818",
-   "location": "Palo Alto, California",
-   "title": "Internship, Actuator Mechanical Design Engineer, Optimus (Winter/Spring 2027)"
-  },
-  {
    "department": "Tesla SI",
    "id": "284819",
    "location": "Palo Alto, California",
@@ -1340,12 +1220,6 @@
    "id": "284820",
    "location": "Palo Alto, California",
    "title": "Internship, Robotics Thermal Design Engineer, Optimus (Winter/Spring 2027)"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "284821",
-   "location": "Palo Alto, California",
-   "title": "Internship, SI Hardware Silicon Validation Engineer, SI Hardware (Winter/Spring 2027)"
   },
   {
    "department": "Energy Engineering",
@@ -1376,12 +1250,6 @@
    "id": "284885",
    "location": "Palo Alto, California",
    "title": "Internship, HR Partner, HR & Legal (Winter/Spring 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "284889",
-   "location": "Buffalo, New York",
-   "title": "Internship, Service Technician Trainee (Fall 2026)"
   },
   {
    "department": "People",
@@ -1460,12 +1328,6 @@
    "id": "285102",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Battery Equipment Engineering Internship, German Speaker (m/w/d) – Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "285120",
-   "location": "Palo Alto, California",
-   "title": "Internship, SI Hardware Signal & Power Integrity Engineer, SI Hardware (Summer 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -2027,12 +1889,6 @@
   },
   {
    "department": "Tesla SI",
-   "id": "289240",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, SI Reinforcement Learning (Winter/Spring 2027)"
-  },
-  {
-   "department": "Tesla SI",
    "id": "289241",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, SI Reinforcement Learning (Summer 2027)"
@@ -2042,12 +1898,6 @@
    "id": "289434",
    "location": "Berlin, Be",
    "title": "Exterior & Lighting Engineering Internship (m/w/d)"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "289478",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, SI ML Platform (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
@@ -2827,7 +2677,7 @@
    "department": "Engineering & Information Technology",
    "id": "291829",
    "location": "Grünheide (mark), Brandenburg",
-   "title": "Dual Master Business Administration and Engineering, Specialization in Automotive Management (M.Eng.) (m/w/d) – Gigafactory Berlin Brandenburg  "
+   "title": "Master of Business Administration and Engineering, Specialization in Industrial Operations & Supply Networks (m/w/d) – Gigafactory Berlin Brandenburg  "
   },
   {
    "department": "Engineering & Information Technology",
@@ -3196,6 +3046,12 @@
    "title": "Internship, Mechanical Design Engineer, Structures, Drive Systems (Summer 2027)"
   },
   {
+   "department": "Engineering & Information Technology",
+   "id": "292512",
+   "location": "Palo Alto, California",
+   "title": " Internship, Mobile Applications, Automated Diagnostics (Summer 2027)"
+  },
+  {
    "department": "Vehicle Service",
    "id": "292535",
    "location": "Ann Arbor, Michigan",
@@ -3350,6 +3206,12 @@
    "id": "292855",
    "location": "Richmond Hill, Ontario",
    "title": "Internship, Program Management Administration (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292857",
+   "location": "Markham, Ontario",
+   "title": "Internship, Automation Controls Engineer (Summer 2027)"
   },
   {
    "department": "Vehicle Service",
@@ -3569,6 +3431,12 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "293227",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Cell Data Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "293228",
    "location": "Palo Alto, California",
    "title": "Internship, Mechanical Test Equipment Design Engineer, Cell Qualification (Summer 2027)"
@@ -3616,10 +3484,40 @@
    "title": "Internship, Electrical Systems Integration Engineer, New Programs Engineering (Summer 2027)"
   },
   {
+   "department": "Tesla SI",
+   "id": "293283",
+   "location": "Palo Alto, California",
+   "title": "Internship, SI Software Engineer, Core Infrastructure (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293285",
+   "location": "Palo Alto, California",
+   "title": "Internship, System Validation Engineer, Vehicle Software (Summer 2027)"
+  },
+  {
    "department": "Vehicle Service",
    "id": "293295",
    "location": "Adelaide Airport, South Australia",
    "title": "Apprentice Vehicle Technician, Adelaide | January 2027 Intake "
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293377",
+   "location": "Palo Alto, California",
+   "title": "Internship, Powertrain Controls Engineer, Vehicle Controls (Summer 2027)"
+  },
+  {
+   "department": "Terafab",
+   "id": "293401",
+   "location": "Austin, Texas",
+   "title": "Internship, Software Engineer, Module Infrastructure, Terafab (Summer 2027) "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293402",
+   "location": "Austin, Texas",
+   "title": "Internship, Mechanical Engineer, Global Body Repair Business & Technical Operations (Summer 2027)"
   }
  ]
 }
