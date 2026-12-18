@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T21:42:01.369Z",
- "board_total": 8447,
+ "generated_at": "2026-12-18T04:01:50.072Z",
+ "board_total": 8433,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -869,24 +869,6 @@
   },
   {
    "department": "Tesla SI",
-   "id": "282291",
-   "location": "Palo Alto, California",
-   "title": "Internship, Fullstack Engineer, SI Tooling (Winter/Spring 2027)"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "282292",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, SI Data Infrastructure (Winter/Spring 2027)"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "282331",
-   "location": "Palo Alto, California",
-   "title": " Internship, Embedded Systems Software Engineer, SI Platforms (Winter/Spring 2027)"
-  },
-  {
-   "department": "Tesla SI",
    "id": "282342",
    "location": "Palo Alto, California",
    "title": "Internship, Software Integration Engineer, Optimus (Winter/Spring 2027)"
@@ -896,12 +878,6 @@
    "id": "282597",
    "location": "Austin, Texas",
    "title": "Internship, Recruiting (Winter/Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "282598",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, Code Hardening & Framework Resilience, Robotaxi (Winter/Spring 2027)"
   },
   {
    "department": "People",
@@ -917,21 +893,9 @@
   },
   {
    "department": "Tesla SI",
-   "id": "282825",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, Autonomy Systems Foundations (Winter/Spring 2027)"
-  },
-  {
-   "department": "Tesla SI",
    "id": "283008",
    "location": "Bengaluru Urban, Ka",
    "title": "Tesla SI Software — Embedded Systems Internship"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "283128",
-   "location": "Palo Alto, California",
-   "title": "Internship, Robotics Physics Modeling Engineer, Model Based Design, Optimus (Winter/Spring 2027)"
   },
   {
    "department": "Energy Engineering",
@@ -1132,12 +1096,6 @@
    "title": "Internship, Recruiting (Winter/Spring 2027)"
   },
   {
-   "department": "Vehicle Service",
-   "id": "284509",
-   "location": "White Plains, New York",
-   "title": "Internship, Service Technician Trainee (Fall 2026)"
-  },
-  {
    "department": "Energy Engineering",
    "id": "284643",
    "location": "Fremont, California",
@@ -1298,12 +1256,6 @@
    "id": "285057",
    "location": "Palo Alto, California",
    "title": "Internship, Thermofluids Analyst Engineer, Energy Engineering (Winter/Spring 2027)"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "285076",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, SI Hardware Infrastructure (Winter/Spring 2027) "
   },
   {
    "department": "Tesla SI",
@@ -1642,12 +1594,6 @@
    "title": "Internship, Accommodations (Winter/Spring 2027)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "288232",
-   "location": "Palo Alto, California",
-   "title": "Internship, Actuator Mechanical Design Engineer, Optimus (Summer 2027)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "288380",
    "location": "Carle Place, New York",
@@ -1855,12 +1801,6 @@
    "department": "Vehicle Service",
    "id": "289211",
    "location": "Carle Place, New York",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289216",
-   "location": "Frederick, Colorado",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
@@ -2120,12 +2060,6 @@
    "id": "290741",
    "location": "Fremont, California",
    "title": "START Optimus Service Technician (Spring 2027)"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "290756",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Engineer, SI Hardware Architecture Simulation (Winter/Spring 2027) "
   },
   {
    "department": "Energy Engineering",
@@ -2938,6 +2872,12 @@
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
+   "department": "Tesla SI",
+   "id": "292290",
+   "location": "Palo Alto, California",
+   "title": "Internship, Robotics CAE Mechanical Design Engineer, Optimus (Summer 2027)"
+  },
+  {
    "department": "Vehicle Service",
    "id": "292302",
    "location": "Mechanicsburg, Pennsylvania",
@@ -3508,6 +3448,18 @@
    "title": "Internship, Powertrain Controls Engineer, Vehicle Controls (Summer 2027)"
   },
   {
+   "department": "Vehicle Software",
+   "id": "293379",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Infotainment Platform Validation (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293380",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Maps & Navigation Validation (Summer 2027)"
+  },
+  {
    "department": "Terafab",
    "id": "293401",
    "location": "Austin, Texas",
@@ -3518,6 +3470,12 @@
    "id": "293402",
    "location": "Austin, Texas",
    "title": "Internship, Mechanical Engineer, Global Body Repair Business & Technical Operations (Summer 2027)"
+  },
+  {
+   "department": "Sales & Customer Support",
+   "id": "293413",
+   "location": "New York, New York",
+   "title": "Internship, Program Manager, Service (Summer 2027)"
   }
  ]
 }
