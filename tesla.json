@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T04:01:50.072Z",
- "board_total": 8433,
+ "generated_at": "2026-12-18T04:41:50.886Z",
+ "board_total": 8435,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3476,6 +3476,12 @@
    "id": "293413",
    "location": "New York, New York",
    "title": "Internship, Program Manager, Service (Summer 2027)"
+  },
+  {
+   "department": "Sales & Customer Support",
+   "id": "293464",
+   "location": "O'connor",
+   "title": "Sales Customer Support Advisor (Entry-Level), Perth - Expression of Interest"
   }
  ]
 }
