@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T04:41:50.886Z",
- "board_total": 8435,
+ "generated_at": "2026-12-18T20:21:53.189Z",
+ "board_total": 8463,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -538,12 +538,6 @@
    "title": "Apprentice Body Repair Spray Painter, Auckland South| January 2027 Intake "
   },
   {
-   "department": "Construction & Facilities",
-   "id": "279877",
-   "location": "Berlin",
-   "title": "Real Estate Internship (m/w/d)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "280668",
    "location": "Marietta, Georgia",
@@ -919,7 +913,7 @@
    "department": "Engineering & Information Technology",
    "id": "283352",
    "location": "East Attica Regional Unit",
-   "title": "Optimus Data Analysis Internship"
+   "title": "Optimus Powertrain Internship"
   },
   {
    "department": "Tesla SI",
@@ -944,12 +938,6 @@
    "id": "283511",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Manufacturing Engineering Internship, Electrode Mixing, Battery Cell (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "283546",
-   "location": "East Attica Regional Unit",
-   "title": "Optimus Powertrain Internship"
   },
   {
    "department": "Tesla SI",
@@ -1064,12 +1052,6 @@
    "id": "284356",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Production Engineering Internship, Cell (m/f/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "284398",
-   "location": "Cham",
-   "title": "Ausbildung zum Automobil-Mechatroniker EFZ System- und Hochvolttechnik (m/w/d) - Cham"
   },
   {
    "department": "Vehicle Service",
@@ -1322,12 +1304,6 @@
    "id": "285605",
    "location": "Tilburg, Noord-brabant",
    "title": "Internship, Service Engineering - Low voltage, chassis"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "285609",
-   "location": "Sankt Pölten",
-   "title": "Lehrstelle als Kraftfahrzeugtechniker inkl. Hochvolttechnik (m/w/d) - Sankt Pölten"
   },
   {
    "department": "Vehicle Service",
@@ -1661,15 +1637,15 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "288985",
-   "location": "Gersthofen, Bayern",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Augsburg"
+   "id": "288980",
+   "location": "Rostock, Mecklenburg-vorpommern",
+   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Rostock"
   },
   {
    "department": "Vehicle Service",
-   "id": "288987",
-   "location": "München, Bavaria",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - München Freiham"
+   "id": "288985",
+   "location": "Gersthofen, Bayern",
+   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Augsburg"
   },
   {
    "department": "Vehicle Service",
@@ -1700,12 +1676,6 @@
    "id": "289007",
    "location": "Neu-ulm, Bayern",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Neu-Ulm"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289009",
-   "location": "Stuttgart",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Stuttgart"
   },
   {
    "department": "Vehicle Service",
@@ -3263,6 +3233,12 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "292933",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Paint Manufacturing Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "292967",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Kooperatives Masterstudium Wirtschaftsinformatik und Digitale Transformation (M.Sc.) (m/w/d) – Universität Potsdam - Gigafactory Berlin-Brandenburg "
@@ -3296,6 +3272,12 @@
    "id": "293074",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Water and Utilities Engineering Internship (m/w/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
+   "department": "Operations & Business Support",
+   "id": "293081",
+   "location": "Køge",
+   "title": "System Coordinator Internship"
   },
   {
    "department": "Terafab",
@@ -3449,6 +3431,12 @@
   },
   {
    "department": "Vehicle Software",
+   "id": "293378",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Torque Path & Chassis Controls (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
    "id": "293379",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, Infotainment Platform Validation (Summer 2027)"
@@ -3458,6 +3446,12 @@
    "id": "293380",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, Maps & Navigation Validation (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293388",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Linux Update Systems (Summer 2027)"
   },
   {
    "department": "Terafab",
@@ -3476,6 +3470,12 @@
    "id": "293413",
    "location": "New York, New York",
    "title": "Internship, Program Manager, Service (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293427",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Robotaxi Experience (Summer 2027)"
   },
   {
    "department": "Sales & Customer Support",
