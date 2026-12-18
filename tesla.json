@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T20:41:49.474Z",
- "board_total": 8461,
+ "generated_at": "2026-12-18T21:11:48.515Z",
+ "board_total": 8459,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -962,6 +962,12 @@
    "id": "283849",
    "location": "Palo Alto, California",
    "title": "Internship, Software Firmware Technical Program Manager (Winter/Spring 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "283995",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Vehicle UI Development (Summer 2027)"
   },
   {
    "department": "Vehicle Software",
