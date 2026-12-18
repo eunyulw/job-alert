@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T20:21:53.189Z",
- "board_total": 8463,
+ "generated_at": "2026-12-18T20:41:49.474Z",
+ "board_total": 8461,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1142,12 +1142,6 @@
    "id": "284800",
    "location": "Zug, Zg",
    "title": "Data Engineering Internship"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "284817",
-   "location": "Palo Alto, California",
-   "title": " Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Winter/Spring 2027)"
   },
   {
    "department": "Tesla SI",
