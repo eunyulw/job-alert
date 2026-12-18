@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T21:11:48.515Z",
- "board_total": 8459,
+ "generated_at": "2026-12-18T21:31:48.923Z",
+ "board_total": 8460,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -2894,6 +2894,12 @@
    "id": "292365",
    "location": "Austin, Texas",
    "title": "Internship, Construction Project Management, Infrastructure (Summer 2027)"
+  },
+  {
+   "department": "Tesla SI",
+   "id": "292366",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Integration Engineer, Optimus (Summer 2027)"
   },
   {
    "department": "Engineering & Information Technology",
