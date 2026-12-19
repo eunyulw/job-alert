@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-18T21:31:48.923Z",
- "board_total": 8460,
+ "generated_at": "2026-12-19T01:12:34.707Z",
+ "board_total": 8449,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -550,12 +550,6 @@
    "title": "START Service Technician (Winter 2026)"
   },
   {
-   "department": "Engineering & Information Technology",
-   "id": "280820",
-   "location": "Fremont, California",
-   "title": "Internship, Fullstack Engineer, Applications Engineering (Winter/Spring 2027)"
-  },
-  {
    "department": "Manufacturing",
    "id": "281024",
    "location": "Grünheide (mark), Brandenburg",
@@ -860,12 +854,6 @@
    "id": "282266",
    "location": "Palo Alto, California",
    "title": "Internship, Motor Controls Engineer, Vehicle Controls (Winter/Spring 2027)"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "282342",
-   "location": "Palo Alto, California",
-   "title": "Internship, Software Integration Engineer, Optimus (Winter/Spring 2027)"
   },
   {
    "department": "People",
@@ -2024,12 +2012,6 @@
    "id": "290716",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Safety Specialist Internship / Praktikum im Bereich Arbeitssicherheit (m/w/d) -  Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Tesla SI",
-   "id": "290741",
-   "location": "Fremont, California",
-   "title": "START Optimus Service Technician (Spring 2027)"
   },
   {
    "department": "Energy Engineering",
@@ -3389,9 +3371,15 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "293236",
+   "location": "Palo Alto, California",
+   "title": "Internship, Computer Vision Engineer, Cell Qualification (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "293237",
    "location": "Hayward, California",
-   "title": "Internship, Security Engineer Designer, Technical Security and Intel (Summer 2027)"
+   "title": "Internship, Security Engineer Designer, Technical Security & Intel (Summer 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -3428,6 +3416,12 @@
    "id": "293295",
    "location": "Adelaide Airport, South Australia",
    "title": "Apprentice Vehicle Technician, Adelaide | January 2027 Intake "
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293366",
+   "location": "Palo Alto, California",
+   "title": "Internship, Reliability Engineer, Cell Qualification (Summer 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -3488,6 +3482,12 @@
    "id": "293464",
    "location": "O'connor",
    "title": "Sales Customer Support Advisor (Entry-Level), Perth - Expression of Interest"
+  },
+  {
+   "department": "Terafab",
+   "id": "293501",
+   "location": "Austin, Texas",
+   "title": "Internship, Equipment Engineer, Implant, Terafab (Summer 2027)"
   }
  ]
 }
