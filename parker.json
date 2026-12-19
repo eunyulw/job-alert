@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-18T23:42:45.351Z",
- "declared_total": 107,
+ "generated_at": "2026-12-19T06:02:47.214Z",
+ "declared_total": 106,
  "jobs": [
   {
    "id": "17350209",
@@ -619,13 +619,6 @@
    "posted": "2026-12-03T00:00:00.000Z",
    "title": "University Intern, Lean Operations",
    "url": "https://parkercareers.ttcportals.com/jobs/18541847-university-intern-lean-operations"
-  },
-  {
-   "id": "18542209",
-   "location": "Akron, OH, United States",
-   "posted": "2026-12-03T00:00:00.000Z",
-   "title": "Intern Finance & Accounting",
-   "url": "https://parkercareers.ttcportals.com/jobs/18542209-intern-finance-and-accounting"
   },
   {
    "id": "18544331",
