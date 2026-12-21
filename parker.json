@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-21T03:56:53.057Z",
- "declared_total": 106,
+ "generated_at": "2026-12-21T15:06:55.263Z",
+ "declared_total": 107,
  "jobs": [
   {
    "id": "17350209",
@@ -745,6 +745,13 @@
    "posted": "2026-12-18T00:00:00.000Z",
    "title": "Intern - Quality Engineer",
    "url": "https://parkercareers.ttcportals.com/jobs/18595746-intern-quality-engineer"
+  },
+  {
+   "id": "18596817",
+   "location": "FOREST CITY, NC, United States",
+   "posted": "2026-12-21T00:00:00.000Z",
+   "title": "Engineering Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18596817-engineering-intern"
   }
  ]
 }
