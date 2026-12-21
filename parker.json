@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-21T15:06:55.263Z",
- "declared_total": 107,
+ "generated_at": "2026-12-21T15:46:55.427Z",
+ "declared_total": 106,
  "jobs": [
   {
    "id": "17350209",
@@ -185,13 +185,6 @@
    "posted": "2026-10-26T00:00:00.000Z",
    "title": "Intern Product Development",
    "url": "https://parkercareers.ttcportals.com/jobs/18403955-intern-product-development"
-  },
-  {
-   "id": "18405070",
-   "location": "FORT WORTH, TX, United States",
-   "posted": "2026-11-11T00:00:00.000Z",
-   "title": "Secondary Operator B",
-   "url": "https://parkercareers.ttcportals.com/jobs/18405070-secondary-operator-b"
   },
   {
    "id": "18406100",
