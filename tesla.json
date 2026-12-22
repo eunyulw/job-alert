@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T01:12:34.707Z",
- "board_total": 8449,
+ "generated_at": "2026-12-22T20:47:39.827Z",
+ "board_total": 8419,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -172,12 +172,6 @@
    "title": "Werkstudent für den Bereich Systems Concept Development/ Layout – und Konzepterstellung (m/w/d)"
   },
   {
-   "department": "Manufacturing",
-   "id": "273355",
-   "location": "Reno, Nevada",
-   "title": "Manufacturing Development Program"
-  },
-  {
    "department": "Vehicle Service",
    "id": "274322",
    "location": "Kastrup, Hovedstaden",
@@ -250,12 +244,6 @@
    "title": "Wastewater Treatment Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
-   "department": "Vehicle Service",
-   "id": "277856",
-   "location": "Aalborg",
-   "title": "Personvognsmekaniker Lærling - Aalborg"
-  },
-  {
    "department": "Manufacturing",
    "id": "278021",
    "location": "Grünheide (mark), Brandenburg",
@@ -272,12 +260,6 @@
    "id": "278121",
    "location": "Mumbai Suburban, Maharashtra",
    "title": "Management Trainee - South"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "278461",
-   "location": "Upper Mount Gravatt, Queensland",
-   "title": "Apprentice Vehicle Technician, Mount Gravatt | January 2027 Intake "
   },
   {
    "department": "Vehicle Service",
@@ -566,12 +548,6 @@
    "id": "281027",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Schülerpraktikum im September 2027 (m/w/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "281033",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Systems & Data Engineering Internship, Intralogistics (m/w/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Vehicle Software",
@@ -1066,12 +1042,6 @@
    "title": "Internship, Robotics Modeling & Simulation Engineer, Optimus (Winter/Spring 2027)"
   },
   {
-   "department": "People",
-   "id": "284446",
-   "location": "Brookshire, Texas",
-   "title": "Internship, Recruiting (Winter/Spring 2027)"
-  },
-  {
    "department": "Energy Engineering",
    "id": "284643",
    "location": "Fremont, California",
@@ -1088,12 +1058,6 @@
    "id": "284734",
    "location": "Austin, Texas",
    "title": "Internship, Compensation Project Manager (Winter/Spring 2027)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "284737",
-   "location": "Austin, Texas",
-   "title": "Internship, Technical Construction Project Manager, Energy Engineering (Winter/Spring 2027)"
   },
   {
    "department": "People",
@@ -1240,18 +1204,6 @@
    "title": "Internship, SI Hardware RTL Design Engineer, SI Hardware (Winter/Spring 2027)"
   },
   {
-   "department": "Manufacturing",
-   "id": "285099",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Battery Equipment Engineering Internship (m/f/d) – Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Manufacturing",
-   "id": "285102",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Battery Equipment Engineering Internship, German Speaker (m/w/d) – Gigafactory Berlin-Brandenburg"
-  },
-  {
    "department": "Vehicle Service",
    "id": "285127",
    "location": "Cincinnati, Ohio",
@@ -1312,6 +1264,12 @@
    "title": "Internship, Software Engineer, Build & Simulation Platform (Summer 2027)"
   },
   {
+   "department": "Construction & Facilities",
+   "id": "285879",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Architecture & Integrated Planning Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
    "department": "People",
    "id": "286085",
    "location": "Palo Alto, California",
@@ -1322,12 +1280,6 @@
    "id": "286287",
    "location": "Amsterdam, Noord-holland",
    "title": "Internship, Service Engineering - HV battery"
-  },
-  {
-   "department": "Construction & Facilities",
-   "id": "286342",
-   "location": "Saint-ouen-sur-seine, Ile-de-france",
-   "title": "Stagiaire Immobilier - West / Real Estate Intern - West (H/F) - Saint-Ouen"
   },
   {
    "department": "Sales & Customer Support",
@@ -1438,12 +1390,6 @@
    "title": "Mechanical Design Engineering Internship, Battery Engineering, Berlin Tesla Engineering Center (m/f/d)"
   },
   {
-   "department": "Sales & Customer Support",
-   "id": "287322",
-   "location": "Amsterdam, Noord-holland",
-   "title": "Content & Communications Internship"
-  },
-  {
    "department": "People",
    "id": "287343",
    "location": "Palo Alto, California",
@@ -1496,12 +1442,6 @@
    "id": "287750",
    "location": "Grünheide (mark), Brandenburg",
    "title": "QC Electrical Internship (m/w/d) - Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Construction & Facilities",
-   "id": "287754",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Intern Quality Control CSA (m/w/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Engineering & Information Technology",
@@ -1619,6 +1559,12 @@
   },
   {
    "department": "Vehicle Service",
+   "id": "288973",
+   "location": "Gießen",
+   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Gießen"
+  },
+  {
+   "department": "Vehicle Service",
    "id": "288974",
    "location": "Mülheim-kärlich, Rheinland-pfalz",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Koblenz"
@@ -1655,12 +1601,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "289004",
-   "location": "Karlsruhe, Baden-wuerttemberg",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Karlsruhe"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "289007",
    "location": "Neu-ulm, Bayern",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Neu-Ulm"
@@ -1693,12 +1633,6 @@
    "department": "Vehicle Service",
    "id": "289049",
    "location": "Orlando, Florida",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289086",
-   "location": "Nashville, Tennessee",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
@@ -1741,12 +1675,6 @@
    "department": "Vehicle Service",
    "id": "289207",
    "location": "Sunnyvale, California",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289208",
-   "location": "Portland, Oregon",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
@@ -1874,6 +1802,12 @@
    "id": "290015",
    "location": "Amsterdam, Noord-holland",
    "title": "B2B Customer Journey Manager Internship"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "290144",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Factory Planning Intelligence - Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
   },
   {
    "department": "Vehicle Service",
@@ -2554,6 +2488,12 @@
    "title": "Intern, Data Analyst - London"
   },
   {
+   "department": "Legal & Government Affairs",
+   "id": "291818",
+   "location": "Madrid, Madrid",
+   "title": "Public Policy Intern, EMEA - Spanish & Arabic Speaker"
+  },
+  {
    "department": "Construction & Facilities",
    "id": "291828",
    "location": "Grünheide (mark), Brandenburg",
@@ -2870,6 +2810,24 @@
    "id": "292313",
    "location": "Alexandria, New South Wales",
    "title": "Cadet Tesla Advisor (Entry-Level), Sydney"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "292325",
+   "location": "Santa Oliva",
+   "title": "Internship NVH Attributes Engineering "
+  },
+  {
+   "department": "Construction & Facilities",
+   "id": "292362",
+   "location": "Austin, Texas",
+   "title": "Internship, Factory Engineering, Infrastructure (Summer 2027)"
+  },
+  {
+   "department": "Construction & Facilities",
+   "id": "292363",
+   "location": "Austin, Texas",
+   "title": "Internship, Architecture & Structural Engineer, Infrastructure (Summer 2027)"
   },
   {
    "department": "Construction & Facilities",
@@ -3361,7 +3319,7 @@
    "department": "Engineering & Information Technology",
    "id": "293230",
    "location": "Austin, Texas",
-   "title": "Internship, Security Analyst, Security & Intelligence (Winter/Spring 2027)"
+   "title": "Internship, Security Analyst, Security & Intelligence (Summer 2027)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -3472,10 +3430,22 @@
    "title": "Internship, Program Manager, Service (Summer 2027)"
   },
   {
+   "department": "Terafab",
+   "id": "293423",
+   "location": "Austin, Texas",
+   "title": "Internship, Equipment Engineer, Diffusion, Terafab (Summer 2027) "
+  },
+  {
    "department": "Vehicle Software",
    "id": "293427",
    "location": "Palo Alto, California",
    "title": "Internship, Software Engineer, Robotaxi Experience (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293429",
+   "location": "Palo Alto, California",
+   "title": "Internship, Cell Engineer, Cell Qualification, Fleet Analysis (Summer 2027)"
   },
   {
    "department": "Sales & Customer Support",
@@ -3484,10 +3454,106 @@
    "title": "Sales Customer Support Advisor (Entry-Level), Perth - Expression of Interest"
   },
   {
+   "department": "Operations & Business Support",
+   "id": "293479",
+   "location": "Zug, Zg",
+   "title": "Business Planning Internship"
+  },
+  {
    "department": "Terafab",
    "id": "293501",
    "location": "Austin, Texas",
    "title": "Internship, Equipment Engineer, Implant, Terafab (Summer 2027)"
+  },
+  {
+   "department": "Tesla SI",
+   "id": "293527",
+   "location": "Palo Alto, California",
+   "title": "Internship, Data Engineer, Fleet Data, Self-Driving (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293543",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Engineer, Integration Tools (Summer 2027)"
+  },
+  {
+   "department": "Tesla SI",
+   "id": "293546",
+   "location": "Palo Alto, California",
+   "title": " Internship, Embedded Software Engineer, Optimus (Summer 2027)"
+  },
+  {
+   "department": "Legal & Government Affairs",
+   "id": "293599",
+   "location": "Zaventem, Brussels",
+   "title": "Public Policy Intern, EMEA - Arabic Speaker"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293627",
+   "location": "Austin, Texas",
+   "title": " Internship, Process Engineering, Cell Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293628",
+   "location": "Fremont, California",
+   "title": " Internship, Mechanical Engineer, Cell Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293629",
+   "location": "Austin, Texas",
+   "title": " Internship, BIM Engineering, Cell Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293630",
+   "location": "Hutto, Texas",
+   "title": " Internship, Materials Engineer, Cell Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293632",
+   "location": "Fremont, California",
+   "title": " Internship, Mechanical Engineer, Cell Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293635",
+   "location": "Fremont, California",
+   "title": " Internship, Inline Metrology Systems Design, Engineer, Cell Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293636",
+   "location": "Austin, Texas",
+   "title": "Internship, Controls & Software Automation Engineer, Cell Manufacturing (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293637",
+   "location": "Austin, Texas",
+   "title": "Internship, Engineer, Cell Manufacturing (Summer 2027)"
+  },
+  {
+   "department": "Terafab",
+   "id": "293661",
+   "location": "Austin, Texas",
+   "title": "Internship, Metrology Engineer, Terafab (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "293718",
+   "location": "Upper Mount Gravatt, Queensland",
+   "title": "Apprentice Vehicle Technician, Mount Gravatt | January 2027 Intake "
+  },
+  {
+   "department": "Terafab",
+   "id": "293775",
+   "location": "Austin, Texas",
+   "title": "Internship, Equipment Engineer, Subfab Systems, Terafab (Summer 2027)"
   }
  ]
 }
