@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-22T10:41:41.336Z",
- "declared_total": 105,
+ "generated_at": "2026-12-22T20:47:59.775Z",
+ "declared_total": 104,
  "jobs": [
   {
    "id": "17350209",
@@ -49,9 +49,9 @@
   {
    "id": "18025632",
    "location": "RICHMOND, CA, United States",
-   "posted": "2026-11-13T00:00:00.000Z",
-   "title": "Intern - Engineering",
-   "url": "https://parkercareers.ttcportals.com/jobs/18025632-intern-engineering"
+   "posted": "2026-12-22T00:00:00.000Z",
+   "title": "Engineering Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18025632-engineering-intern"
   },
   {
    "id": "18029907",
@@ -103,13 +103,6 @@
    "url": "https://parkercareers.ttcportals.com/jobs/18224103-intern-ehs"
   },
   {
-   "id": "18226913",
-   "location": "ERIE, PA, United States",
-   "posted": "2026-11-20T00:00:00.000Z",
-   "title": "Elastomer Adhesives and Coatings Application Engineering Intern - Summer 2027 - Erie,PA",
-   "url": "https://parkercareers.ttcportals.com/jobs/18226913-elastomer-adhesives-and-coatings-application-engineering-intern-summer-2027-erie-pa"
-  },
-  {
    "id": "18239892",
    "location": "KEARNEY, NE, United States",
    "posted": "2026-09-14T00:00:00.000Z",
@@ -129,13 +122,6 @@
    "posted": "2026-11-30T00:00:00.000Z",
    "title": "Spring EHS Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18277105-spring-ehs-intern"
-  },
-  {
-   "id": "18300599",
-   "location": "ERIE, PA, United States",
-   "posted": "2026-10-01T00:00:00.000Z",
-   "title": "Elastomer Adhesives and Coatings Chemical Research Technology Internship - Summer 2027 - Erie, PA",
-   "url": "https://parkercareers.ttcportals.com/jobs/18300599-elastomer-adhesives-and-coatings-chemical-research-technology-internship-summer-2027-erie-pa"
   },
   {
    "id": "18305949",
@@ -378,7 +364,7 @@
   {
    "id": "18477590",
    "location": "TUCSON, AZ, United States",
-   "posted": "2026-11-12T00:00:00.000Z",
+   "posted": "2026-12-22T00:00:00.000Z",
    "title": "Engineering Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18477590-engineering-intern"
   },
@@ -738,6 +724,13 @@
    "posted": "2026-12-21T00:00:00.000Z",
    "title": "Customer Support Engineer Intern (SSO Division - Simi Valley, CA)",
    "url": "https://parkercareers.ttcportals.com/jobs/18598307-customer-support-engineer-intern-sso-division-simi-valley-ca"
+  },
+  {
+   "id": "18601268",
+   "location": "DEVENS, MA, United States",
+   "posted": "2026-12-22T00:00:00.000Z",
+   "title": "Summer Intern Lean Operations May - August 2027",
+   "url": "https://parkercareers.ttcportals.com/jobs/18601268-summer-intern-lean-operations-may-august-2027"
   }
  ]
 }
