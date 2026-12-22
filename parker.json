@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-21T15:46:55.427Z",
- "declared_total": 106,
+ "generated_at": "2026-12-22T10:41:41.336Z",
+ "declared_total": 105,
  "jobs": [
   {
    "id": "17350209",
@@ -94,13 +94,6 @@
    "posted": "2026-09-08T00:00:00.000Z",
    "title": "R&D Lab Engineering Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18215527-r-and-d-lab-engineering-intern"
-  },
-  {
-   "id": "18222815",
-   "location": "ERIE, PA, United States",
-   "posted": "2026-11-09T00:00:00.000Z",
-   "title": "Supply Chain Intern - Summer 2027 - Erie, PA",
-   "url": "https://parkercareers.ttcportals.com/jobs/18222815-supply-chain-intern-summer-2027-erie-pa"
   },
   {
    "id": "18224103",
@@ -607,13 +600,6 @@
    "url": "https://parkercareers.ttcportals.com/jobs/18534263-quality-engineering-intern"
   },
   {
-   "id": "18541847",
-   "location": "DEVENS, MA, United States",
-   "posted": "2026-12-03T00:00:00.000Z",
-   "title": "University Intern, Lean Operations",
-   "url": "https://parkercareers.ttcportals.com/jobs/18541847-university-intern-lean-operations"
-  },
-  {
    "id": "18544331",
    "location": "JEFFERSONVILLE, IN, United States",
    "posted": "2026-12-03T00:00:00.000Z",
@@ -721,7 +707,7 @@
   {
    "id": "18594543",
    "location": "IRVINE, CA, United States",
-   "posted": "2026-12-18T00:00:00.000Z",
+   "posted": "2026-12-21T00:00:00.000Z",
    "title": "Test Engineer Intern - Military Flight Controls Division",
    "url": "https://parkercareers.ttcportals.com/jobs/18594543-test-engineer-intern-military-flight-controls-division"
   },
@@ -745,6 +731,13 @@
    "posted": "2026-12-21T00:00:00.000Z",
    "title": "Engineering Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18596817-engineering-intern"
+  },
+  {
+   "id": "18598307",
+   "location": "Simi Valley, CA, United States",
+   "posted": "2026-12-21T00:00:00.000Z",
+   "title": "Customer Support Engineer Intern (SSO Division - Simi Valley, CA)",
+   "url": "https://parkercareers.ttcportals.com/jobs/18598307-customer-support-engineer-intern-sso-division-simi-valley-ca"
   }
  ]
 }
