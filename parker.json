@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-23T16:06:18.224Z",
- "declared_total": 108,
+ "generated_at": "2026-12-23T16:36:16.472Z",
+ "declared_total": 109,
  "jobs": [
   {
    "id": "17350209",
@@ -759,6 +759,13 @@
    "posted": "2026-12-23T00:00:00.000Z",
    "title": "Manufacturing Engineering Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18603100-manufacturing-engineering-intern"
+  },
+  {
+   "id": "18603365",
+   "location": "HOLLY SPRINGS, MS, United States",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "title": "Intern Manufacturing Eng",
+   "url": "https://parkercareers.ttcportals.com/jobs/18603365-intern-manufacturing-eng"
   }
  ]
 }
