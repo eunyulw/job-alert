@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-23T09:27:20.301Z",
- "declared_total": 104,
+ "generated_at": "2026-12-23T16:06:18.224Z",
+ "declared_total": 108,
  "jobs": [
   {
    "id": "17350209",
@@ -731,6 +731,34 @@
    "posted": "2026-12-22T00:00:00.000Z",
    "title": "Summer Intern Lean Operations May - August 2027",
    "url": "https://parkercareers.ttcportals.com/jobs/18601268-summer-intern-lean-operations-may-august-2027"
+  },
+  {
+   "id": "18603097",
+   "location": "HAUPPAUGE, NY, United States",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "title": "Software Engineering Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18603097-software-engineering-intern"
+  },
+  {
+   "id": "18603098",
+   "location": "HAUPPAUGE, NY, United States",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "title": "Hardware Engineering Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18603098-hardware-engineering-intern"
+  },
+  {
+   "id": "18603099",
+   "location": "HAUPPAUGE, NY, United States",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "title": "Mechanical Engineering Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18603099-mechanical-engineering-intern"
+  },
+  {
+   "id": "18603100",
+   "location": "HAUPPAUGE, NY, United States",
+   "posted": "2026-12-23T00:00:00.000Z",
+   "title": "Manufacturing Engineering Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18603100-manufacturing-engineering-intern"
   }
  ]
 }
