@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T20:47:39.827Z",
- "board_total": 8419,
+ "generated_at": "2026-12-23T00:05:58.241Z",
+ "board_total": 8430,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -3554,6 +3554,12 @@
    "id": "293775",
    "location": "Austin, Texas",
    "title": "Internship, Equipment Engineer, Subfab Systems, Terafab (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "293800",
+   "location": "Palo Alto, California",
+   "title": " Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Summer 2027)"
   }
  ]
 }
