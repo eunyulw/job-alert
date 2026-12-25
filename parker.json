@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-25T00:32:49.064Z",
- "declared_total": 109,
+ "generated_at": "2026-12-25T05:56:21.108Z",
+ "declared_total": 108,
  "jobs": [
   {
    "id": "17350209",
@@ -689,13 +689,6 @@
    "posted": "2026-12-17T00:00:00.000Z",
    "title": "Mechanical Engineering Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18591527-mechanical-engineering-intern"
-  },
-  {
-   "id": "18594543",
-   "location": "IRVINE, CA, United States",
-   "posted": "2026-12-21T00:00:00.000Z",
-   "title": "Test Engineer Intern - Military Flight Controls Division",
-   "url": "https://parkercareers.ttcportals.com/jobs/18594543-test-engineer-intern-military-flight-controls-division"
   },
   {
    "id": "18595533",
