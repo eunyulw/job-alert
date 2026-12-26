@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T02:25:58.088Z",
- "board_total": 8432,
+ "generated_at": "2026-12-26T11:06:52.129Z",
+ "board_total": 8409,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -320,12 +320,6 @@
    "id": "278508",
    "location": "Prüm, Rhineland-palatinate",
    "title": "Ausbildungsintegriertes duales Studium Maschinenbau (m/w/d) - Schwerpunkt Konstruktion"
-  },
-  {
-   "department": "Engineering & Information Technology",
-   "id": "278509",
-   "location": "Reutlingen, Baden-württemberg",
-   "title": "Ausbildungsintegriertes duales Studium Maschinenbau (m/w/d)"
   },
   {
    "department": "Engineering & Information Technology",
@@ -1189,7 +1183,7 @@
    "department": "Tesla SI",
    "id": "285088",
    "location": "Palo Alto, California",
-   "title": "Internship, SI Hardware Design Verification Engineer, SI Hardware (Winter/Spring 2027)"
+   "title": "Internship, SI Hardware Design Verification Engineer, SI Hardware (Summer 2027)"
   },
   {
    "department": "Tesla SI",
@@ -1553,12 +1547,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "288973",
-   "location": "Gießen",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Gießen"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "288974",
    "location": "Mülheim-kärlich, Rheinland-pfalz",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Koblenz"
@@ -1619,12 +1607,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "289043",
-   "location": "Santa Monica, California",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "289049",
    "location": "Orlando, Florida",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
@@ -1639,12 +1621,6 @@
    "department": "Vehicle Service",
    "id": "289091",
    "location": "Plano, Texas",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289200",
-   "location": "Houston, Texas",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
@@ -1673,12 +1649,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "289210",
-   "location": "Renton, Washington",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "289211",
    "location": "Carle Place, New York",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
@@ -1687,18 +1657,6 @@
    "department": "Vehicle Service",
    "id": "289217",
    "location": "Las Vegas, Nevada",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289220",
-   "location": "Phoenix, Arizona",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289223",
-   "location": "Tempe, Arizona",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
@@ -1850,12 +1808,6 @@
    "id": "290306",
    "location": "Freiburg Im Breisgau",
    "title": "Controls Engineering Internship – Power Electronics (m/f/d)"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "290307",
-   "location": "Freiburg Im Breisgau",
-   "title": "Firmware Engineering Internship – Power Electronics (m/f/d)"
   },
   {
    "department": "Energy - Solar & Storage",
@@ -2119,6 +2071,12 @@
    "department": "Vehicle Service",
    "id": "291182",
    "location": "Cincinnati, Ohio",
+   "title": "Pathway to START Program (Spring 2027) "
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "291195",
+   "location": "Houston, Texas",
    "title": "Pathway to START Program (Spring 2027) "
   },
   {
@@ -3022,6 +2980,12 @@
    "title": "Internship, Material Planning, Cell Manufacturing (Summer 2027) "
   },
   {
+   "department": "Construction & Facilities",
+   "id": "292703",
+   "location": "Amsterdam, Noord-holland",
+   "title": "Architectural Design & BIM Technical Specialist Internship "
+  },
+  {
    "department": "Vehicle Software",
    "id": "292723",
    "location": "Palo Alto, California",
@@ -3182,6 +3146,12 @@
    "id": "292967",
    "location": "Grünheide (mark), Brandenburg",
    "title": "Kooperatives Masterstudium Wirtschaftsinformatik und Digitale Transformation (M.Sc.) (m/w/d) – Universität Potsdam - Gigafactory Berlin-Brandenburg "
+  },
+  {
+   "department": "Environmental, Health, Safety & Security",
+   "id": "292970",
+   "location": "Amsterdam, Noord-holland",
+   "title": "Data Scientist Internship"
   },
   {
    "department": "Vehicle Software",
@@ -3418,6 +3388,12 @@
    "title": "Internship, Mechanical Engineer, Global Body Repair Business & Technical Operations (Summer 2027)"
   },
   {
+   "department": "Terafab",
+   "id": "293404",
+   "location": "Austin, Texas",
+   "title": "Internship, Equipment & Process Engineer, Chemical Mechanical Planarization, Terafab (Summer 2027) "
+  },
+  {
    "department": "Sales & Customer Support",
    "id": "293413",
    "location": "New York, New York",
@@ -3440,6 +3416,12 @@
    "id": "293429",
    "location": "Palo Alto, California",
    "title": "Internship, Cell Engineer, Cell Qualification, Fleet Analysis (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Software",
+   "id": "293439",
+   "location": "Palo Alto, California",
+   "title": "Internship, Software Validation Engineer, Steering, Chassis Systems (Summer 2027)"
   },
   {
    "department": "Sales & Customer Support",
@@ -3550,10 +3532,22 @@
    "title": "Internship, Equipment Engineer, Subfab Systems, Terafab (Summer 2027)"
   },
   {
+   "department": "Terafab",
+   "id": "293776",
+   "location": "Austin, Texas",
+   "title": "Internship, Materials Engineer, Terafab (Summer 2027)"
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "293800",
    "location": "Palo Alto, California",
    "title": " Internship, Electric Motor Mechanical Modeling Engineer, Motor Design (Summer 2027)"
+  },
+  {
+   "department": "Terafab",
+   "id": "293825",
+   "location": "Austin, Texas",
+   "title": "Internship, Equipment Engineer, Lithography, Terafab (Summer 2027)  "
   }
  ]
 }
