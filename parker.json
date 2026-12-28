@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-28T00:47:08.268Z",
- "declared_total": 108,
+ "generated_at": "2026-12-28T05:30:50.800Z",
+ "declared_total": 107,
  "jobs": [
   {
    "id": "17350209",
@@ -213,13 +213,6 @@
    "posted": "2026-10-29T00:00:00.000Z",
    "title": "Finance & Accounting Summer 2027 Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18422198-finance-and-accounting-summer-2027-intern"
-  },
-  {
-   "id": "18425664",
-   "location": "NORTH HOLLYWOOD, CA, United States",
-   "posted": "2026-10-29T00:00:00.000Z",
-   "title": "Quality Engineering Intern",
-   "url": "https://parkercareers.ttcportals.com/jobs/18425664-quality-engineering-intern"
   },
   {
    "id": "18427535",
