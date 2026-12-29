@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-29T14:30:48.338Z",
- "declared_total": 105,
+ "generated_at": "2026-12-29T21:41:34.044Z",
+ "declared_total": 107,
  "jobs": [
   {
    "id": "17350209",
@@ -87,13 +87,6 @@
    "posted": "2026-10-20T00:00:00.000Z",
    "title": "AI/ML Engineering Co-op",
    "url": "https://parkercareers.ttcportals.com/jobs/18215526-ai-slash-ml-engineering-co-op"
-  },
-  {
-   "id": "18215527",
-   "location": "ELYRIA, OH, United States",
-   "posted": "2026-09-08T00:00:00.000Z",
-   "title": "R&D Lab Engineering Intern",
-   "url": "https://parkercareers.ttcportals.com/jobs/18215527-r-and-d-lab-engineering-intern"
   },
   {
    "id": "18224103",
@@ -738,6 +731,27 @@
    "posted": "2026-12-23T00:00:00.000Z",
    "title": "Intern Manufacturing Eng",
    "url": "https://parkercareers.ttcportals.com/jobs/18603365-intern-manufacturing-eng"
+  },
+  {
+   "id": "18609376",
+   "location": "SLATER, MO, United States",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "title": "Engineer Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18609376-engineer-intern"
+  },
+  {
+   "id": "18609377",
+   "location": "SLATER, MO, United States",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "title": "Manufacturing Engineer Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18609377-manufacturing-engineer-intern"
+  },
+  {
+   "id": "18609378",
+   "location": "SLATER, MO, United States",
+   "posted": "2026-12-29T00:00:00.000Z",
+   "title": "Engineer Intern",
+   "url": "https://parkercareers.ttcportals.com/jobs/18609378-engineer-intern"
   }
  ]
 }
