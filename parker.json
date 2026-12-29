@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-29T13:20:48.501Z",
- "declared_total": 107,
+ "generated_at": "2026-12-29T14:30:48.338Z",
+ "declared_total": 105,
  "jobs": [
   {
    "id": "17350209",
@@ -222,13 +222,6 @@
    "url": "https://parkercareers.ttcportals.com/jobs/18427535-manufacturing-eng-co-op"
   },
   {
-   "id": "18428609",
-   "location": "MONCKS CORNER, SC, United States",
-   "posted": "2026-10-30T00:00:00.000Z",
-   "title": "Manufacturing Engineering Intern",
-   "url": "https://parkercareers.ttcportals.com/jobs/18428609-manufacturing-engineering-intern"
-  },
-  {
    "id": "18431496",
    "location": "ELYRIA, OH, United States",
    "posted": "2026-11-02T00:00:00.000Z",
@@ -318,13 +311,6 @@
    "posted": "2026-11-18T00:00:00.000Z",
    "title": "Fall 2026: Manufacturing Engineer Internship (Parker HAF - Triad Dr)",
    "url": "https://parkercareers.ttcportals.com/jobs/18461293-fall-2026-manufacturing-engineer-internship-parker-haf-triad-dr"
-  },
-  {
-   "id": "18469506",
-   "location": "MONCKS CORNER, SC, United States",
-   "posted": "2026-11-12T00:00:00.000Z",
-   "title": "Business Development Intern",
-   "url": "https://parkercareers.ttcportals.com/jobs/18469506-business-development-intern"
   },
   {
    "id": "18471199",
