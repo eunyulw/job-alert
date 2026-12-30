@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-27T14:06:50.932Z",
- "board_total": 8410,
+ "generated_at": "2026-12-30T00:21:26.176Z",
+ "board_total": 8423,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -1026,7 +1026,7 @@
   {
    "department": "Vehicle Service",
    "id": "284402",
-   "location": "Buchs",
+   "location": "Winterthur, Zurich",
    "title": "Ausbildung zum Automobil-Mechatroniker EFZ System- und Hochvolttechnik (m/w/d)- Zurich, Winterthur"
   },
   {
@@ -1577,12 +1577,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "289003",
-   "location": "Heilbronn, Baden-wuerttemberg",
-   "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Heilbronn"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "289007",
    "location": "Neu-ulm, Bayern",
    "title": "Ausbildung zum Kfz-Mechatroniker (m/w/d) System inkl. Hochvolttechnik - Neu-Ulm"
@@ -1607,12 +1601,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "289049",
-   "location": "Orlando, Florida",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "289090",
    "location": "Dallas, Texas",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
@@ -1621,12 +1609,6 @@
    "department": "Vehicle Service",
    "id": "289091",
    "location": "Plano, Texas",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289203",
-   "location": "Mcclellan Park, California",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
@@ -1651,12 +1633,6 @@
    "department": "Vehicle Service",
    "id": "289211",
    "location": "Carle Place, New York",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
-   "id": "289217",
-   "location": "Las Vegas, Nevada",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
   },
   {
@@ -2614,22 +2590,16 @@
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
-   "department": "Supply Chain",
-   "id": "292122",
-   "location": "Fremont, California",
-   "title": "Internship, Supply Chain (Summer 2027)"
-  },
-  {
-   "department": "Supply Chain",
-   "id": "292124",
-   "location": "Fremont, California",
-   "title": "Internship, Engineering, Supply Chain (Summer 2027)"
-  },
-  {
    "department": "Vehicle Service",
    "id": "292125",
    "location": "Providence, Rhode Island",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Supply Chain",
+   "id": "292128",
+   "location": "Fremont, California",
+   "title": "Internship, Packaging Engineer, Supply Chain (Summer 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -3491,6 +3461,12 @@
   },
   {
    "department": "Engineering & Information Technology",
+   "id": "293631",
+   "location": "Fremont, California",
+   "title": " Internship, Chemical Engineer, Cell Engineering (Summer 2027)"
+  },
+  {
+   "department": "Engineering & Information Technology",
    "id": "293632",
    "location": "Fremont, California",
    "title": " Internship, Mechanical Engineer, Cell Engineering (Summer 2027)"
@@ -3526,6 +3502,12 @@
    "title": "Apprentice Vehicle Technician, Mount Gravatt | January 2027 Intake "
   },
   {
+   "department": "Supply Chain",
+   "id": "293765",
+   "location": "Grünheide (mark), Brandenburg",
+   "title": "Inbound Transports Internship (m/f/d) - Gigafactory Berlin-Brandenburg"
+  },
+  {
    "department": "Terafab",
    "id": "293775",
    "location": "Austin, Texas",
@@ -3548,6 +3530,24 @@
    "id": "293825",
    "location": "Austin, Texas",
    "title": "Internship, Equipment Engineer, Lithography, Terafab (Summer 2027)  "
+  },
+  {
+   "department": "Terafab",
+   "id": "293945",
+   "location": "Hawthorne, California",
+   "title": "Internship, Controls Engineer, Terafab (Summer 2027)"
+  },
+  {
+   "department": "Terafab",
+   "id": "293946",
+   "location": "Hawthorne, California",
+   "title": "Internship, Mechanical Design Engineer, Terafab (Summer 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "293958",
+   "location": "Cyberjaya, Selangor",
+   "title": "Service Apprentice"
   }
  ]
 }
