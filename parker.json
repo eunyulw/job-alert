@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-30T16:45:08.034Z",
- "declared_total": 107,
+ "generated_at": "2026-12-30T18:35:09.817Z",
+ "declared_total": 108,
  "jobs": [
   {
    "id": "17350209",
@@ -752,6 +752,13 @@
    "posted": "2026-12-29T00:00:00.000Z",
    "title": "Engineer Intern",
    "url": "https://parkercareers.ttcportals.com/jobs/18609378-engineer-intern"
+  },
+  {
+   "id": "18611735",
+   "location": "DEVENS, MA, United States",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "title": "Summer University Intern, Supply Chain",
+   "url": "https://parkercareers.ttcportals.com/jobs/18611735-summer-university-intern-supply-chain"
   }
  ]
 }
