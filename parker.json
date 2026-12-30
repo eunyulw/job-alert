@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-30T18:35:09.817Z",
- "declared_total": 108,
+ "generated_at": "2026-12-30T22:47:33.793Z",
+ "declared_total": 110,
  "jobs": [
   {
    "id": "17350209",
@@ -759,6 +759,20 @@
    "posted": "2026-12-30T00:00:00.000Z",
    "title": "Summer University Intern, Supply Chain",
    "url": "https://parkercareers.ttcportals.com/jobs/18611735-summer-university-intern-supply-chain"
+  },
+  {
+   "id": "18612599",
+   "location": "OLIVE BRANCH, MS, United States",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "title": "Lean Intern - Olive Branch, MS",
+   "url": "https://parkercareers.ttcportals.com/jobs/18612599-lean-intern-olive-branch-ms"
+  },
+  {
+   "id": "18612600",
+   "location": "OLIVE BRANCH, MS, United States",
+   "posted": "2026-12-30T00:00:00.000Z",
+   "title": "Finance & Accounting Intern - Olive Branch, MS",
+   "url": "https://parkercareers.ttcportals.com/jobs/18612600-finance-and-accounting-intern-olive-branch-ms"
   }
  ]
 }
