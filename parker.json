@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "board": "parker",
- "generated_at": "2026-12-31T04:47:38.546Z",
- "declared_total": 110,
+ "generated_at": "2026-12-31T05:57:40.477Z",
+ "declared_total": 109,
  "jobs": [
   {
    "id": "17350209",
@@ -528,13 +528,6 @@
    "posted": "2026-12-01T00:00:00.000Z",
    "title": "Intern Lean Manufacturing (Spring 2027)",
    "url": "https://parkercareers.ttcportals.com/jobs/18530331-intern-lean-manufacturing-spring-2027"
-  },
-  {
-   "id": "18532773",
-   "location": "OXNARD, CA, United States",
-   "posted": "2026-12-01T00:00:00.000Z",
-   "title": "Intern Finance & Accounting",
-   "url": "https://parkercareers.ttcportals.com/jobs/18532773-intern-finance-and-accounting"
   },
   {
    "id": "18533104",
