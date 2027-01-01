@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated_at": "2026-12-30T00:21:26.176Z",
- "board_total": 8423,
+ "generated_at": "2027-01-01T07:17:36.087Z",
+ "board_total": 8413,
  "internships": [
   {
    "department": "Vehicle Service",
@@ -574,12 +574,6 @@
    "title": "Masterstudium Maschinenbau – Produktionssysteme (M.Eng.) (m/w/d) – BHT Berlin - Gigafactory Berlin-Brandenburg "
   },
   {
-   "department": "Supply Chain",
-   "id": "281175",
-   "location": "Grünheide (mark), Brandenburg",
-   "title": "Duales Studium Mobilität Umwelt Logistik (B.Sc.) – TH Wildau - Gigafactory Berlin-Brandenburg"
-  },
-  {
    "department": "Manufacturing",
    "id": "281176",
    "location": "Grünheide (mark), Brandenburg",
@@ -806,12 +800,6 @@
    "id": "281837",
    "location": "Nottingham, Nottinghamshire",
    "title": "Trainee Automotive Mechanic / Service Technician – Nottingham"
-  },
-  {
-   "department": "Vehicle Software",
-   "id": "282258",
-   "location": "Palo Alto, California",
-   "title": "Internship, Integration Engineer, Access Control Systems (Winter/Spring 2027)"
   },
   {
    "department": "Vehicle Software",
@@ -1235,12 +1223,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "285614",
-   "location": "Kalsdorf Bei Graz",
-   "title": "Lehrstelle als Kraftfahrzeugtechniker inkl. Hochvolttechnik (m/w/d) - Kalsdorf, Graz"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "285723",
    "location": "Hengelo",
    "title": "Service Technician Apprenticeship – Hengelo"
@@ -1613,12 +1595,6 @@
   },
   {
    "department": "Vehicle Service",
-   "id": "289204",
-   "location": "Reno, Nevada",
-   "title": "Internship, Collision Technician Trainee (Winter 2027)"
-  },
-  {
-   "department": "Vehicle Service",
    "id": "289206",
    "location": "San Rafael, California",
    "title": "Internship, Collision Technician Trainee (Winter 2027)"
@@ -1778,12 +1754,6 @@
    "id": "290303",
    "location": "Grünheide (mark), Brandenburg",
    "title": "AI Automation Internship, Sourcing/Recruiting Strategy, (m/w/d) – Gigafactory Berlin-Brandenburg"
-  },
-  {
-   "department": "Energy Engineering",
-   "id": "290306",
-   "location": "Freiburg Im Breisgau",
-   "title": "Controls Engineering Internship – Power Electronics (m/f/d)"
   },
   {
    "department": "Energy - Solar & Storage",
@@ -2407,13 +2377,13 @@
    "department": "People",
    "id": "291816",
    "location": "London, England",
-   "title": "Intern, Software Engineer - London"
+   "title": "Software Engineering Internship - London"
   },
   {
    "department": "People",
    "id": "291817",
    "location": "London, England",
-   "title": "Intern, Data Analyst - London"
+   "title": "Data Analyst Internship - London"
   },
   {
    "department": "Legal & Government Affairs",
@@ -2590,10 +2560,28 @@
    "title": "Internship, Service Technician Trainee (Winter 2027)"
   },
   {
+   "department": "Supply Chain",
+   "id": "292122",
+   "location": "Fremont, California",
+   "title": "Internship, Supply Chain (Summer 2027)"
+  },
+  {
+   "department": "Supply Chain",
+   "id": "292124",
+   "location": "Fremont, California",
+   "title": "Internship, Engineering, Supply Chain (Summer 2027)"
+  },
+  {
    "department": "Vehicle Service",
    "id": "292125",
    "location": "Providence, Rhode Island",
    "title": "Internship, Service Technician Trainee (Winter 2027)"
+  },
+  {
+   "department": "Supply Chain",
+   "id": "292127",
+   "location": "Fremont, California",
+   "title": "Internship, Program Manager, Supply Chain (Summer 2027)"
   },
   {
    "department": "Supply Chain",
@@ -2968,6 +2956,12 @@
    "title": "Internship, Product Engineer, Applications Engineering (Summer 2027)"
   },
   {
+   "department": "Supply Chain",
+   "id": "292731",
+   "location": "Palo Alto, California",
+   "title": "Internship, Electrical Engineer, Embedded Systems & Test Engineering, Supply Chain (Summer 2027)"
+  },
+  {
    "department": "Engineering & Information Technology",
    "id": "292795",
    "location": "Palo Alto, California",
@@ -3103,6 +3097,12 @@
    "department": "Vehicle Service",
    "id": "292922",
    "location": "The Woodlands, Texas",
+   "title": "Internship, Service Technician Trainee (Spring 2027)"
+  },
+  {
+   "department": "Vehicle Service",
+   "id": "292923",
+   "location": "League City, Texas",
    "title": "Internship, Service Technician Trainee (Spring 2027)"
   },
   {
@@ -3548,6 +3548,12 @@
    "id": "293958",
    "location": "Cyberjaya, Selangor",
    "title": "Service Apprentice"
+  },
+  {
+   "department": "Engineering & Information Technology",
+   "id": "294151",
+   "location": "Freiburg Im Breisgau",
+   "title": "Ausbildung Elektroniker/in für Geräte und Systeme (m/f/d) "
   }
  ]
 }
