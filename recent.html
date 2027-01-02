@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="300">
+<title>Last 24 Hours</title>
+<style>
+:root { --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --line: #e5e5ea; --accent: #0a66c2;
+  --match: #e8f3ff; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1c1c1e; --fg: #f2f2f7; --muted: #a1a1a6; --line: #38383a; --accent: #64a8ff;
+    --match: #1f2d3d; }
+}
+body { margin: 0; padding: 16px; background: var(--bg); color: var(--fg);
+  font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+h1 { font-size: 18px; margin: 0 0 4px; }
+p { margin: 0 0 8px; color: var(--muted); }
+label { display: inline-block; margin-bottom: 12px; cursor: pointer; }
+.wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line);
+  vertical-align: top; }
+th { font-weight: 600; color: var(--muted); white-space: nowrap; }
+td.ago { font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right;
+  color: var(--muted); }
+td.empty, .tag { color: var(--muted); }
+.tag { font-size: 12px; }
+tr.match { background: var(--match); }
+tr.closed { opacity: 0.55; }
+body.only-matches tbody tr:not(.match) { display: none; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<h1>Last 24 hours</h1>
+<p id="summary">69 postings detected in the last 24 hours, 2 matching your filters. Updated 2027-01-02 13:21 UTC.</p>
+<label><input type="checkbox" id="only"> Matches only</label>
+<div class="wrap"><table>
+<thead><tr><th>Ago</th><th>Company</th><th>Role</th><th>Location</th></tr></thead>
+<tbody>
+<tr class="" data-detected="2027-01-02T08:12:04.133174+00:00"><td class="ago">5h 09m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Lebanon-RFC-Technician-New-03766/1383120400/" rel="noopener noreferrer">RFC Technician</a></td><td>Lebanon, New Hampshire, United States, 03766</td></tr>
+<tr class="" data-detected="2027-01-02T08:12:04.133174+00:00"><td class="ago">5h 09m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Lebanon-Grind-Operator-New-03766/1383156300/" rel="noopener noreferrer">Grind Operator</a></td><td>Lebanon, New Hampshire, United States, 03766</td></tr>
+<tr class="" data-detected="2027-01-02T08:12:04.133174+00:00"><td class="ago">5h 09m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Montgomery-Assembler-1-2nd-Shift-Illi-60538/1417924200/" rel="noopener noreferrer">Assembler 1 - 2nd Shift</a></td><td>Montgomery, Illinois, United States, 60538</td></tr>
+<tr class="" data-detected="2027-01-02T08:12:04.133174+00:00"><td class="ago">5h 09m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Montgomery-Assembly-Machinist-1-2nd-Shift-Illi-60538/1417925600/" rel="noopener noreferrer">Assembly Machinist 1 - 2nd Shift</a></td><td>Montgomery, Illinois, United States, 60538</td></tr>
+<tr class="" data-detected="2027-01-02T08:12:04.133174+00:00"><td class="ago">5h 09m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Montgomery-Liner-Operator-1-2nd-Shift-Illi-60538/1417926900/" rel="noopener noreferrer">Liner Operator 1 - 2nd Shift</a></td><td>Montgomery, Illinois, United States, 60538</td></tr>
+<tr class="" data-detected="2027-01-02T08:12:04.133174+00:00"><td class="ago">5h 09m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Wadsworth-Warehouse-Worker-PHWP-Ohio-44281/1448093200/" rel="noopener noreferrer">Warehouse Worker PHWP</a></td><td>Wadsworth, Ohio, United States, 44281</td></tr>
+<tr class="" data-detected="2027-01-02T08:12:04.133174+00:00"><td class="ago">5h 09m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Ogden-Manufacturing-Associate-Level-2-Ogden-Utah-84401/1448287500/" rel="noopener noreferrer">Manufacturing Associate Level 2 - Ogden</a></td><td>Ogden, Utah, United States, 84401</td></tr>
+<tr class="" data-detected="2027-01-02T08:12:04.133174+00:00"><td class="ago">5h 09m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Houston-CNC-Machine-Operator-Weiler-E90-Texa-77032/1456125100/" rel="noopener noreferrer">CNC Machine Operator - Weiler E90</a></td><td>Houston, Texas, United States, 77032</td></tr>
+<tr class="" data-detected="2027-01-02T08:05:39.359282+00:00"><td class="ago">5h 15m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/San-Antonio%2C-TX-Product-Owner-%28Hybrid%29-28619-Texa/1391471300/" rel="noopener noreferrer">Product Owner (Hybrid) - 28619</a></td><td>San Antonio, TX, Texas, United States</td></tr>
+<tr class="" data-detected="2027-01-02T08:05:39.359282+00:00"><td class="ago">5h 15m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Hurlburt-Field%2C-FL-ISSE-%28Engineer-Info-Assurance-4%29-29776-Flor/1417978700/" rel="noopener noreferrer">ISSE (Engineer Info Assurance 4) - 29776</a></td><td>Hurlburt Field, FL, Florida, United States</td></tr>
+<tr class="" data-detected="2027-01-02T08:05:39.359282+00:00"><td class="ago">5h 15m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Fairfax%2C-VA-Accountant-%28Remote%29-%28Accountant-2%29-30160-Virg/1427338200/" rel="noopener noreferrer">Accountant (Remote) (Accountant 2) 30160</a></td><td>Fairfax, VA, Virginia, United States</td></tr>
+<tr class="" data-detected="2027-01-02T08:05:39.359282+00:00"><td class="ago">5h 15m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Virginia-Beach%2C-VA-WindowsVMWare-Systems-Administrator-%28Systems-Administrator-4%29-Virg/1437772800/" rel="noopener noreferrer">Windows/VMWare Systems Administrator (Systems Administrator 4)</a></td><td>Virginia Beach, VA, Virginia, United States</td></tr>
+<tr class="" data-detected="2027-01-02T08:05:39.359282+00:00"><td class="ago">5h 15m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Virginia-Beach%2C-VA-Network-AdministratorShip-Rider-%28Network-Communications-4%29-Virg/1437789500/" rel="noopener noreferrer">Network Administrator/Ship Rider (Network Communications 4)</a></td><td>Virginia Beach, VA, Virginia, United States</td></tr>
+<tr class="" data-detected="2027-01-02T08:05:39.359282+00:00"><td class="ago">5h 15m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Virginia-Beach%2C-VA-LinuxVMWare-Systems-Administrator-%28Systems-Administrator-5%29-Virg/1437789900/" rel="noopener noreferrer">Linux/VMWare Systems Administrator (Systems Administrator 5)</a></td><td>Virginia Beach, VA, Virginia, United States</td></tr>
+<tr class="" data-detected="2027-01-02T08:05:39.359282+00:00"><td class="ago">5h 15m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Annapolis-Junction%2C-MD-Software-Engineer-Mary/1437819300/" rel="noopener noreferrer">Software Engineer</a></td><td>Annapolis Junction, MD, Maryland, United States</td></tr>
+<tr class="" data-detected="2027-01-02T08:05:39.359282+00:00"><td class="ago">5h 15m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Virginia-Beach%2C-VA-Network-Administrator-%28Network-Communications-5%29-Virg/1437819500/" rel="noopener noreferrer">Network Administrator (Network Communications 5)</a></td><td>Virginia Beach, VA, Virginia, United States</td></tr>
+<tr class="" data-detected="2027-01-02T08:05:39.359282+00:00"><td class="ago">5h 15m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Nellis-AFB%2C-NV-C2-Integration-&amp;-Support-Engineer-30610-Neva/1441025400/" rel="noopener noreferrer">C2 Integration &amp; Support Engineer - 30610</a></td><td>Nellis AFB, NV, Nevada, United States</td></tr>
+<tr class="" data-detected="2027-01-02T08:05:39.359282+00:00"><td class="ago">5h 15m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Newport-News%2C-VA-Nuclear-Engineering-Technician-2-30992-Virg/1448168800/" rel="noopener noreferrer">Nuclear Engineering Technician 2 - 30992</a></td><td>Newport News, VA, Virginia, United States</td></tr>
+<tr class="" data-detected="2027-01-02T07:15:33.270715+00:00"><td class="ago">6h 06m</td><td>Albertsons</td><td><a href="https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/808218" rel="noopener noreferrer">Loss Prevention Specialist</a></td><td>Baton Rouge, LA, United States</td></tr>
+<tr class="" data-detected="2027-01-02T07:13:27.451865+00:00"><td class="ago">6h 08m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/d4ff307e-8ab3-472f-a7a7-6c416f07ae5d" rel="noopener noreferrer">VP, Defense &amp; Shipbuilding Partnerships</a></td><td>San Francisco, United States</td></tr>
+<tr class="" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/0386cbdb-d853-4c14-95fd-a54856102028" rel="noopener noreferrer">Simulation Engineer, Digital Twin</a></td><td>San Francisco, United States</td></tr>
+<tr class="" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/1251d621-d089-453e-b039-3720e46a9161" rel="noopener noreferrer">Capture Manager, Defense &amp; Government Programs</a></td><td>San Francisco, United States</td></tr>
+<tr class="" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/496dbf2b-139d-4e14-aedb-1cce2ceb8f0d" rel="noopener noreferrer">Director, Government Relations</a></td><td>San Francisco, United States</td></tr>
+<tr class="" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/5cd1d353-bba2-4d1c-bd7a-a4c60ac489d3" rel="noopener noreferrer">Senior Robotics Software Engineer, Runtime &amp; Reliability</a></td><td>San Francisco, United States</td></tr>
+<tr class="" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/6cb90952-2b9f-48fd-8037-d1f0d1e8c4b7" rel="noopener noreferrer">(LA) Account Executive, Shipbuilding &amp; Maritime</a></td><td>Louisiana</td></tr>
+<tr class="" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/9ac254f2-4ca7-4855-90b1-1964fb17f8a6" rel="noopener noreferrer">Machine Safety Engineer, Robotic Systems</a></td><td>San Francisco, United States</td></tr>
+<tr class="match" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/a87ee9bf-1080-4793-afb9-052b54230e88" rel="noopener noreferrer">Manufacturing Engineering Intern</a></td><td>San Francisco, United States</td></tr>
+<tr class="" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/b1b6aab8-42c4-45dc-a09c-ff2e5590a3b1" rel="noopener noreferrer">(LA) Controls Engineer, Shipyard Systems</a></td><td>Louisiana</td></tr>
+<tr class="" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/b390fadf-af61-4316-95a1-cd34153901fb" rel="noopener noreferrer">(LA) Electrical Technician, Shipyard Automation</a></td><td>Louisiana</td></tr>
+<tr class="" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/bf7842c8-5d3c-4236-9f15-1e87e4015826" rel="noopener noreferrer">(TX) Account Executive, Aerospace &amp; Defense</a></td><td>Dallas, United States</td></tr>
+<tr class="" data-detected="2027-01-02T07:07:22.900920+00:00"><td class="ago">6h 14m</td><td>Relling</td><td><a href="https://jobs.ashbyhq.com/Relling/d9c8fb63-a1b0-48fb-9704-35c8bd898a2c" rel="noopener noreferrer">Supply Chain Manager, Procurement &amp; Logistics</a></td><td>San Francisco, United States</td></tr>
+<tr class="closed" data-detected="2027-01-02T06:25:48.445409+00:00"><td class="ago">6h 55m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Newport-News%2C-VA-%28Welder%29-Mastertradesperson-2-29176-Virg/1404914900/" rel="noopener noreferrer">(Welder)- Mastertradesperson 2-29176</a> <span class="tag">closed</span></td><td>Newport News, VA, Virginia, United States</td></tr>
+<tr class="closed" data-detected="2027-01-02T06:25:48.445409+00:00"><td class="ago">6h 55m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Fort-Meade%2C-MD-DevOps-Engineer-%2420K-Sign-On-Bonus-31012-Mary/1447654800/" rel="noopener noreferrer">DevOps Engineer - $20K Sign On Bonus - 31012</a> <span class="tag">closed</span></td><td>Fort Meade, MD, Maryland, United States</td></tr>
+<tr class="closed" data-detected="2027-01-02T06:25:48.445409+00:00"><td class="ago">6h 55m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Fort-Meade%2C-MD-DevOps-Engineer-%28Hybrid%29-31013-Mary/1447661600/" rel="noopener noreferrer">DevOps Engineer (Hybrid) - 31013</a> <span class="tag">closed</span></td><td>Fort Meade, MD, Maryland, United States</td></tr>
+<tr class="closed" data-detected="2027-01-02T06:25:48.445409+00:00"><td class="ago">6h 55m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Lackland-AFB%2C-TX-DevOps-Engineer-%2420K-Sign-On-Bonus-31021-Texa/1447693600/" rel="noopener noreferrer">DevOps Engineer - $20K Sign On Bonus - 31021</a> <span class="tag">closed</span></td><td>Lackland AFB, TX, Texas, United States</td></tr>
+<tr class="closed" data-detected="2027-01-02T06:25:48.445409+00:00"><td class="ago">6h 55m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Dayton-Wright-Patterson-AFB%2C-O-Digital-Signal-Processing-%28DSP%29-Engineer-WPAFB-31030-Ohio/1447812900/" rel="noopener noreferrer">Digital Signal Processing (DSP) Engineer - WPAFB - 31030 *</a> <span class="tag">closed</span></td><td>Dayton Wright-Patterson AFB, O, Ohio, United States</td></tr>
+<tr class="closed" data-detected="2027-01-02T06:25:48.445409+00:00"><td class="ago">6h 55m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Fairfax%2C-VA-STINGRAI-Part-Time-Legislative-Analyst-31338-Virg/1455536400/" rel="noopener noreferrer">STINGRAI Part Time Legislative Analyst - 31338</a> <span class="tag">closed</span></td><td>Fairfax, VA, Virginia, United States</td></tr>
+<tr class="closed" data-detected="2027-01-02T06:25:48.445409+00:00"><td class="ago">6h 55m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Fort-Meade%2C-MD-Site-Reliability-Engineer-%2420K-Sign-On-Bonus-31349-Mary/1455800700/" rel="noopener noreferrer">Site Reliability Engineer - $20K Sign On Bonus - 31349</a> <span class="tag">closed</span></td><td>Fort Meade, MD, Maryland, United States</td></tr>
+<tr class="closed" data-detected="2027-01-02T06:25:48.445409+00:00"><td class="ago">6h 55m</td><td>HII Mission Technologies</td><td><a href="https://jobs.hii-tsd.com/job/Columbia%2C-MD-Cyber-Instructor-%28Hybrid%29-31343-Mary/1455814100/" rel="noopener noreferrer">Cyber Instructor (Hybrid) - 31343</a> <span class="tag">closed</span></td><td>Columbia, MD, Maryland, United States</td></tr>
+<tr class="match" data-detected="2027-01-02T05:40:22.825206+00:00"><td class="ago">7h 41m</td><td>UPS</td><td><a href="https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047221EXTERNALENGLOBAL" rel="noopener noreferrer">Summer 2027 Industrial Engineering Co-Op</a></td><td>825 LOTUS AVENUE, LOUISVILLE, KY 40213, United States of America</td></tr>
+<tr class="" data-detected="2027-01-02T05:15:15.832170+00:00"><td class="ago">8h 06m</td><td>HII (Huntington Ingalls Industries)</td><td><a href="https://careers.huntingtoningalls.com/job/Newport-News-ENGINEER-TEST-OPERATIONS-1-Virg/1460329800/" rel="noopener noreferrer">ENGINEER TEST OPERATIONS 1</a></td><td>Newport News, Virginia, United States</td></tr>
+<tr class="" data-detected="2027-01-02T05:15:15.832170+00:00"><td class="ago">8h 06m</td><td>HII (Huntington Ingalls Industries)</td><td><a href="https://careers.huntingtoningalls.com/job/Newport-News-ENGINEER-PLANNING-ANALYST-1-Virg/1460340200/" rel="noopener noreferrer">ENGINEER PLANNING ANALYST 1</a></td><td>Newport News, Virginia, United States</td></tr>
+<tr class="" data-detected="2027-01-02T02:12:00.759020+00:00"><td class="ago">11h 09m</td><td>L3Harris Technologies</td><td><a href="https://careers.l3harris.com/en/job/san-diego/sr-specialist-program-management-1/4832/104602895216" rel="noopener noreferrer">Sr Specialist, Program Management 1</a></td><td>San Diego, CA</td></tr>
+<tr class="" data-detected="2027-01-02T00:34:36.714851+00:00"><td class="ago">12h 46m</td><td>Anthropic</td><td><a href="https://job-boards.greenhouse.io/anthropic/jobs/5505693008" rel="noopener noreferrer">Finance &amp; Strategy, GTM AMER Sales</a></td><td>San Francisco, CA</td></tr>
+<tr class="" data-detected="2027-01-01T23:53:00.219800+00:00"><td class="ago">13h 28m</td><td>SpaceX</td><td><a href="https://boards.greenhouse.io/spacex/jobs/8990335002?gh_jid=8990335002" rel="noopener noreferrer">Sourcing Specialist, Indirect (Starlink)</a></td><td>Redmond, WA</td></tr>
+<tr class="" data-detected="2027-01-01T21:49:00.805445+00:00"><td class="ago">15h 32m</td><td>Axiom Space</td><td><a href="https://axiomspace.wd5.myworkdayjobs.com/External_Career_Site/job/Houston/Configuration-Management-Specialist_JR101008" rel="noopener noreferrer">Configuration Management Specialist</a></td><td>Houston</td></tr>
+<tr class="" data-detected="2027-01-01T21:31:53.610868+00:00"><td class="ago">15h 49m</td><td>Varda Space Industries</td><td><a href="https://job-boards.greenhouse.io/vardaspace/jobs/8246945003?gh_jid=8246945003" rel="noopener noreferrer">Payroll &amp; Benefits Administration Manager</a></td><td>El Segundo, California, United States; 225 S Aviation</td></tr>
+<tr class="" data-detected="2027-01-01T21:22:16.324260+00:00"><td class="ago">15h 59m</td><td>Anduril</td><td><a href="https://boards.greenhouse.io/andurilindustries/jobs/5339060007?gh_jid=5339060007" rel="noopener noreferrer">Head of Technical Publications</a></td><td>Costa Mesa, California, United States</td></tr>
+<tr class="" data-detected="2027-01-01T21:05:47.431988+00:00"><td class="ago">16h 15m</td><td>Cummins</td><td><a href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443154" rel="noopener noreferrer">Electronic Systems Product Engineer</a></td><td>Shoreview, MN, United States</td></tr>
+<tr class="" data-detected="2027-01-01T20:16:53.459502+00:00"><td class="ago">17h 04m</td><td>Gerdau North America</td><td><a href="https://jobs.gerdau.com/job/MIdlothian-Buyer-II-Indirect-&amp;-MRO-Texa-76065/1339412762/" rel="noopener noreferrer">Buyer II - Indirect &amp; MRO</a></td><td>MIdlothian, Texas, US, 76065</td></tr>
+<tr class="" data-detected="2027-01-01T19:32:59.392844+00:00"><td class="ago">17h 48m</td><td>Cummins</td><td><a href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2435070" rel="noopener noreferrer">Current Product Reliability Engineer</a></td><td>United States</td></tr>
+<tr class="" data-detected="2027-01-01T19:05:48.439867+00:00"><td class="ago">18h 15m</td><td>Nike</td><td><a href="https://nike.wd1.myworkdayjobs.com/nke2/job/Kissimmee-Florida/Retail-Associate--PT---Nike-Celebration_R-93001" rel="noopener noreferrer">Retail Associate, PT - Nike Celebration</a></td><td>Kissimmee, Florida</td></tr>
+<tr class="" data-detected="2027-01-01T18:36:15.108743+00:00"><td class="ago">18h 45m</td><td>Illinois Tool Works</td><td><a href="https://itw.wd5.myworkdayjobs.com/External/job/Glenview---60025---CCNA/Finance-Intern_JR11837-1" rel="noopener noreferrer">Finance Intern</a></td><td>Glenview - 60025 - CCNA</td></tr>
+<tr class="" data-detected="2027-01-01T18:10:52.615715+00:00"><td class="ago">19h 10m</td><td>Intuitive Surgical</td><td><a href="https://jobs.smartrecruiters.com/Intuitive/744000169635809" rel="noopener noreferrer">Territory Sales Associate - Boston, MA</a></td><td>Boston, MA, US</td></tr>
+<tr class="" data-detected="2027-01-01T17:19:53.645940+00:00"><td class="ago">20h 01m</td><td>Quantinuum</td><td><a href="https://jobs.eu.lever.co/quantinuum/37c83569-232b-41e8-a91b-70504a4de420" rel="noopener noreferrer">Senior Quality Inspector - 1029</a></td><td>US Broomfield, CO</td></tr>
+<tr class="" data-detected="2027-01-01T16:57:51.745594+00:00"><td class="ago">20h 23m</td><td>Cummins</td><td><a href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443238" rel="noopener noreferrer">Electronic Systems Product Engineer - Calibration Tuning</a></td><td>Columbus, IN, United States</td></tr>
+<tr class="" data-detected="2027-01-01T16:46:12.203885+00:00"><td class="ago">20h 35m</td><td>USAA</td><td><a href="https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Metro-TX-Home/Commercial-Insurance-Sales-Agent-I--Intermediate-_R0122731-1" rel="noopener noreferrer">Commercial Insurance Sales Agent I (Mid-Level)</a></td><td>San Antonio Metro, TX Home</td></tr>
+<tr class="" data-detected="2027-01-01T16:43:19.238884+00:00"><td class="ago">20h 38m</td><td>Humanoid</td><td><a href="https://jobs.ashbyhq.com/humanoid/47f9007b-acc3-4f6d-9fb0-3de2069436b4" rel="noopener noreferrer">Senior Connectivity Engineer – Wireless &amp; Linux</a></td><td>UK, London</td></tr>
+<tr class="" data-detected="2027-01-01T16:27:06.504348+00:00"><td class="ago">20h 54m</td><td>Cummins</td><td><a href="https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2436973" rel="noopener noreferrer">Customer Engineer</a></td><td>Minneapolis, MN, United States</td></tr>
+<tr class="closed" data-detected="2027-01-01T16:09:15.471787+00:00"><td class="ago">21h 12m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Iron-Station-Machine-Operator-Roller-Grind-Nort-28080/1462123400/" rel="noopener noreferrer">Machine Operator - Roller Grind</a> <span class="tag">closed</span></td><td>Iron Station, North Carolina, United States, 28080</td></tr>
+<tr class="" data-detected="2027-01-01T15:11:22.526338+00:00"><td class="ago">22h 10m</td><td>Anduril</td><td><a href="https://boards.greenhouse.io/andurilindustries/jobs/5341663007?gh_jid=5341663007" rel="noopener noreferrer">Senior Product Quality Engineer - Barracuda</a></td><td>Ashville, Ohio, United States</td></tr>
+<tr class="closed" data-detected="2027-01-01T15:06:15.332303+00:00"><td class="ago">22h 15m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Iron-Station-Manufacturing-Electrician-Nort-28080/1462123100/" rel="noopener noreferrer">Manufacturing Electrician</a> <span class="tag">closed</span></td><td>Iron Station, North Carolina, United States, 28080</td></tr>
+<tr class="closed" data-detected="2027-01-01T15:06:15.332303+00:00"><td class="ago">22h 15m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Iron-Station-Machine-Operator-TS-Green-Nort-28080/1462123200/" rel="noopener noreferrer">Machine Operator - TS Green</a> <span class="tag">closed</span></td><td>Iron Station, North Carolina, United States, 28080</td></tr>
+<tr class="closed" data-detected="2027-01-01T15:06:15.332303+00:00"><td class="ago">22h 15m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Iron-Station-Machine-Operator-TS-Grind-Nort-28080/1462123300/" rel="noopener noreferrer">Machine Operator - TS Grind</a> <span class="tag">closed</span></td><td>Iron Station, North Carolina, United States, 28080</td></tr>
+<tr class="closed" data-detected="2027-01-01T15:06:15.332303+00:00"><td class="ago">22h 15m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Iron-Station-Machine-Operator-Heat-Treat-Nort-28080/1462123500/" rel="noopener noreferrer">Machine Operator - Heat Treat</a> <span class="tag">closed</span></td><td>Iron Station, North Carolina, United States, 28080</td></tr>
+<tr class="closed" data-detected="2027-01-01T15:06:15.332303+00:00"><td class="ago">22h 15m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Iron-Station-Machine-Operator-Package-Bearings-Nort-28080/1462123600/" rel="noopener noreferrer">Machine Operator - Package Bearings</a> <span class="tag">closed</span></td><td>Iron Station, North Carolina, United States, 28080</td></tr>
+<tr class="closed" data-detected="2027-01-01T15:06:15.332303+00:00"><td class="ago">22h 15m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Iron-Station-Mechanical-Maintenance-Nort-28080/1462123700/" rel="noopener noreferrer">Mechanical Maintenance</a> <span class="tag">closed</span></td><td>Iron Station, North Carolina, United States, 28080</td></tr>
+<tr class="closed" data-detected="2027-01-01T15:06:15.332303+00:00"><td class="ago">22h 15m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Iron-Station-Logistics-Attendant-Nort-28080/1462123800/" rel="noopener noreferrer">Logistics Attendant</a> <span class="tag">closed</span></td><td>Iron Station, North Carolina, United States, 28080</td></tr>
+<tr class="closed" data-detected="2027-01-01T15:06:15.332303+00:00"><td class="ago">22h 15m</td><td>Timken</td><td><a href="https://careers.timken.com/job/Iron-Station-Forklift-Operator-Nort-28080/1462123900/" rel="noopener noreferrer">Forklift Operator</a> <span class="tag">closed</span></td><td>Iron Station, North Carolina, United States, 28080</td></tr>
+</tbody>
+</table></div>
+<script>
+(function () {
+  var only = document.getElementById("only");
+  try { only.checked = localStorage.getItem("onlyMatches") === "1"; } catch (e) {}
+  function apply() {
+    document.body.classList.toggle("only-matches", only.checked);
+    try { localStorage.setItem("onlyMatches", only.checked ? "1" : "0"); } catch (e) {}
+  }
+  only.addEventListener("change", apply);
+  apply();
+  function refresh() {
+    var now = Date.now();
+    document.querySelectorAll("tr[data-detected]").forEach(function (row) {
+      var minutes = Math.max(0, Math.floor((now - new Date(row.dataset.detected)) / 6e4));
+      row.querySelector("td.ago").textContent = minutes < 60 ? minutes + "m"
+        : Math.floor(minutes / 60) + "h " + String(minutes % 60).padStart(2, "0") + "m";
+    });
+  }
+  refresh();
+  setInterval(refresh, 60000);
+  var summary = document.getElementById("summary");
+  summary.textContent = summary.textContent.replace(/Updated .*$/,
+    "Updated " + new Date("2027-01-02T13:21:34.645144+00:00").toLocaleString() + ".");
+})();
+</script>
+</body>
+</html>
